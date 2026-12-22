@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 1665242794753497892}
   - component: {fileID: 7246337513655000428}
   - component: {fileID: 1846368326399029401}
+  - component: {fileID: 2952644244674435146}
   m_Layer: 0
   m_Name: Bundle
   m_TagString: Untagged
@@ -237,3 +238,20 @@ MonoBehaviour:
   _duration: 0.7
   _dropHeight: 1.2
   _squash: 0.3
+--- !u!114 &2952644244674435146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8815322413130301994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c600cb2559ed3148bb341abc583a7cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BundleOpenEffect
+  _visual: {fileID: 856798952171696536}
+  _spriteRenderer: {fileID: 5711692653839809607}
+  _duration: 0.4
+  _wobbleAngle: 14
+  _burstScale: 1.4

@@ -37,6 +37,12 @@ public class BundleAppearEffect : MonoBehaviour
         if (progress >= 1f) enabled = false;
     }
 
+    public void Finish()
+    {
+        Apply(1f);
+        enabled = false;
+    }
+
     private void Apply(float progress)
     {
         float height = _dropHeight * (1f - EaseOutBounce(progress));

@@ -10,6 +10,9 @@ public class LootyAttack : MonoBehaviour
     // 공격 클립에서 망치가 닿는 시점과 맞춘다
     [SerializeField] private float _impactDelay = 0.1f;
 
+    // 보따리처럼 클릭할 대상을 누른 클릭은 공격으로 치지 않는다
+    [SerializeField] private ClickInteractor _clickInteractor;
+
     private Looty _looty;
 
     private Camera _camera;
@@ -61,6 +64,8 @@ public class LootyAttack : MonoBehaviour
         {
             return;
         }
+
+        if (_clickInteractor != null && _clickInteractor.IsClickConsumed) return;
 
         // Detect target Collider in nearby
         Collider2D hitCollider = Physics2D.OverlapCircle(transform.position, _radius, _targetLayer);

@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16646428d1902e043b0b966692c43805, type: 3}
+  m_Name: ItemTable
+  m_EditorClassIdentifier: Assembly-CSharp::ItemTableSO
+  _items:
+  - Id: crayon
+    Name: "\uBC18\uCBE4 \uC4F4 \uBABD\uB2F9\uD06C\uB808\uC6A9"
+    Grade: 0
+    Price: 6
+  - Id: ugly_doll
+    Name: "\uBABB\uC0DD\uAE34 \uC778\uD615"
+    Grade: 0
+    Price: 6
+  - Id: broken_helmet
+    Name: "\uB9DD\uAC00\uC9C4 \uD22C\uAD6C"
+    Grade: 0
+    Price: 6
+  - Id: worn_cloak
+    Name: "\uD574\uC9C4 \uB9DD\uD1A0"
+    Grade: 0
+    Price: 6
+  - Id: bakery_coupon
+    Name: "\uB9C8\uC655\uC131 \uC81C\uACFC\uC810 \uCFE0\uD3F0"
+    Grade: 1
+    Price: 24
+  - Id: mended_doll
+    Name: "\uC218\uC120\uB41C \uC778\uD615"
+    Grade: 1
+    Price: 24
+  - Id: iron_helmet
+    Name: "\uCCA0\uC81C \uD22C\uAD6C"
+    Grade: 1
+    Price: 24
+  - Id: silk_cloak
+    Name: "\uBE44\uB2E8 \uB9DD\uD1A0"
+    Grade: 1
+    Price: 24
+  - Id: royal_gold_button
+    Name: "\uC655\uAC00\uC758 \uAE08\uB2E8\uCD94"
+    Grade: 2
+    Price: 120
+  - Id: golden_doll
+    Name: "\uD669\uAE08 \uC778\uD615"
+    Grade: 2
+    Price: 120
+  - Id: golden_helmet
+    Name: "\uD669\uAE08 \uD22C\uAD6C"
+    Grade: 2
+    Price: 120
+  - Id: golden_cloak
+    Name: "\uD669\uAE08 \uB9DD\uD1A0"
+    Grade: 2
+    Price: 120
+  - Id: forgotten_crown
+    Name: "\uC78A\uD600\uC9C4 \uC655\uAD00"
+    Grade: 3
+    Price: 1000
+  - Id: ancient_coin
+    Name: "\uACE0\uB300 \uD654\uD3D0"
+    Grade: 3
+    Price: 1000
+  - Id: ancient_bow
+    Name: "\uACE0\uB300 \uD65C"
+    Grade: 3
+    Price: 1000
+  - Id: flower_shoes
+    Name: "\uAF43\uC2E0"
+    Grade: 3
+    Price: 1000
+  - Id: fallen_lightning
+    Name: "\uC2E0\uC774 \uB5A8\uC5B4\uD2B8\uB9B0 \uBCBC\uB77D"
+    Grade: 4
+    Price: 15000
+  - Id: phoenix_feather
+    Name: "\uBD09\uD669\uC758 \uAE43\uD138"
+    Grade: 4
+    Price: 15000
+  - Id: mythic_sword
+    Name: "\uC2E0\uD654 \uC18D \uAC80"
+    Grade: 4
+    Price: 15000
+  - Id: red_cradle
+    Name: "\uBD89\uC740 \uC0C9 \uC694\uB78C"
+    Grade: 4
+    Price: 15000

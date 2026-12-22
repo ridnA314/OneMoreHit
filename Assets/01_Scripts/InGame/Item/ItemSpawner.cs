@@ -1,0 +1,70 @@
+using System.Collections;
+using UnityEngine;
+
+// 보따리가 열리면 그 등급의 아이템 하나를 보따리 자리에 생성한다
+public class ItemSpawner : MonoBehaviour
+{
+    [SerializeField] private BundleSpawner _bundleSpawner;
+    [SerializeField] private Item _itemPrefab;
+    [SerializeField] private ItemTableSO _localItemTable;
+    [SerializeField] private ItemSpriteTableSO _spriteTable;
+
+    // 보따리가 부풀어 터지는 시점과 맞춘다
+    [SerializeField] private float _spawnDelay = 0.26f;
+
+    private IItemTable _itemTable;
+
+    private void Awake()
+    {
+        // 서버 테이블이 먼저 들어왔다면 덮어쓰지 않는다
+        _itemTable ??= _localItemTable;
+    }
+
+    private void OnEnable()
+    {
+        _bundleSpawner.Spawned += Register;
+    }
+
+    private void OnDisable()
+    {
+        _bundleSpawner.Spawned -= Register;
+    }
+
+    // 서버에서 테이블을 받으면 이 메서드로 교체한다
+    public void SetItemTable(IItemTable itemTable)
+    {
+        if (itemTable == null) return;
+
+        _itemTable = itemTable;
+    }
+
+    private void Register(Bundle bundle)
+    {
+        bundle.Opened += SpawnItem;
+    }
+
+    private void SpawnItem(Bundle bundle)
+    {
+        // 보상은 여는 순간 한 번만 정한다
+        if (!ItemPicker.TryPick(_itemTable.Items, bundle.Grade, out ItemData data))
+        {
+            Debug.LogWarning($"ItemSpawner: {bundle.Grade} 등급의 아이템이 없습니다.");
+            return;
+        }
+
+        StartCoroutine(SpawnRoutine(data, bundle.transform.position));
+    }
+
+    private IEnumerator SpawnRoutine(ItemData data, Vector3 position)
+    {
+        yield return new WaitForSeconds(_spawnDelay);
+
+        if (!_spriteTable.TryGetSprite(data.Id, out Sprite sprite))
+        {
+            Debug.LogWarning($"ItemSpawner: {data.Id}의 스프라이트가 없습니다.");
+        }
+
+        Item item = Instantiate(_itemPrefab, position, Quaternion.identity);
+        item.Initialize(data, sprite);
+    }
+}

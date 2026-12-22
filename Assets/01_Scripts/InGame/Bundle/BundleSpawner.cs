@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -21,6 +22,8 @@ public class BundleSpawner : MonoBehaviour
     private const int MaxPositionTries = 20;
 
     private IBundleDropTable _dropTable;
+
+    public event Action<Bundle> Spawned;
 
     private void Awake()
     {
@@ -78,6 +81,7 @@ public class BundleSpawner : MonoBehaviour
 
         Bundle bundle = Instantiate(_bundlePrefab, GetSpawnPosition(), Quaternion.identity);
         bundle.Initialize(grade, sprite);
+        Spawned?.Invoke(bundle);
     }
 
     private Vector2 GetSpawnPosition()
@@ -86,8 +90,8 @@ public class BundleSpawner : MonoBehaviour
         for (int i = 0; i < MaxPositionTries; i++)
         {
             position = new Vector2(
-                Random.Range(_spawnArea.xMin, _spawnArea.xMax),
-                Random.Range(_spawnArea.yMin, _spawnArea.yMax));
+                UnityEngine.Random.Range(_spawnArea.xMin, _spawnArea.xMax),
+                UnityEngine.Random.Range(_spawnArea.yMin, _spawnArea.yMax));
 
             if (Physics2D.OverlapCircle(position, _clearance) == null) break;
         }
