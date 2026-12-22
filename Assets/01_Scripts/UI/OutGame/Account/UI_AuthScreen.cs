@@ -1,0 +1,72 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 타이틀의 계정 화면. 로그인 창과 회원가입 창 중 하나만 보이고, 로그인하면 게임 씬으로 넘어간다
+public class UI_AuthScreen : MonoBehaviour
+{
+    [SerializeField] private UI_AuthForm _logInForm;
+    [SerializeField] private UI_AuthForm _signUpForm;
+    [SerializeField] private string _nextSceneName = "GameScene";
+
+    private void Start()
+    {
+        _logInForm.SwitchClicked += ShowSignUp;
+        _logInForm.Submitted += LogIn;
+        _signUpForm.SwitchClicked += ShowLogIn;
+        _signUpForm.Submitted += SignUp;
+
+        ShowLogIn();
+    }
+
+    private void ShowLogIn()
+    {
+        ShowLogIn(string.Empty, string.Empty);
+    }
+
+    private void ShowLogIn(string email, string notice)
+    {
+        _signUpForm.Close();
+        _logInForm.Open(email, notice);
+    }
+
+    private void ShowSignUp()
+    {
+        _logInForm.Close();
+        _signUpForm.Open(string.Empty, string.Empty);
+    }
+
+    private async void LogIn()
+    {
+        // 응답을 기다리는 동안 두 번 제출하지 못하게 막는다
+        _logInForm.SetInteractable(false);
+        AuthResult result = await AccountManager.Instance.LogIn(_logInForm.Email, _logInForm.Password);
+
+        // 기다리는 사이 씬이 바뀌었으면 그만둔다
+        if (this == null) return;
+
+        if (result.IsSuccess)
+        {
+            SceneManager.LoadScene(_nextSceneName);
+            return;
+        }
+
+        _logInForm.SetInteractable(true);
+        _logInForm.ShowFail(result.FailReason.Value);
+    }
+
+    private async void SignUp()
+    {
+        _signUpForm.SetInteractable(false);
+        AuthResult result = await AccountManager.Instance.Register(_signUpForm.Email, _signUpForm.Password);
+        if (this == null) return;
+
+        if (result.IsSuccess)
+        {
+            ShowLogIn(result.Account.Email, AuthText.SignedUp);
+            return;
+        }
+
+        _signUpForm.SetInteractable(true);
+        _signUpForm.ShowFail(result.FailReason.Value);
+    }
+}
