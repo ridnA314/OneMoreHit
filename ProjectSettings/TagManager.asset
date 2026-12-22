@@ -41,7 +41,10 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Player
+  - name: Mamong
+    uniqueID: 2938526759
+    locked: 0
+  - name: Looty
     uniqueID: 1567231419
     locked: 0
   - name: Effect

@@ -84,9 +84,20 @@ public class LootyController : MonoBehaviour
         _animation.Refresh(StateType.Moving, facing, false);
     }
 
-    private void OnAttack()
+    private void OnAttack(Vector2 targetPosition)
     {
-        _animation.Refresh(StateType.Attacking, _move.CurrentFacingDirection, true);
+        _animation.Refresh(StateType.Attacking, GetFacingTo(targetPosition), true);
+    }
+
+    private FacingDirection GetFacingTo(Vector2 targetPosition)
+    {
+        Vector2 offset = targetPosition - (Vector2)transform.position;
+        if (Mathf.Abs(offset.x) >= Mathf.Abs(offset.y))
+        {
+            return offset.x < 0f ? FacingDirection.West : FacingDirection.East;
+        }
+
+        return offset.y < 0f ? FacingDirection.South : FacingDirection.North;
     }
 
     private void SetMoveAnimationEvent()

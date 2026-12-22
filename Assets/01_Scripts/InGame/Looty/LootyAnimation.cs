@@ -16,6 +16,11 @@ public class LootyAnimation : MonoBehaviour
     private bool _hasPlayed;
     private bool _isDead;
 
+    // 공격이 끝나면 돌아갈 대기 또는 이동 모션
+    private StateType _locomotionState = StateType.Idle;
+    private FacingDirection _locomotionFacing = FacingDirection.West;
+    private bool _isAttacking;
+
     private void Awake()
     {
         _animator = GetComponent<Animator>();
@@ -33,6 +38,18 @@ public class LootyAnimation : MonoBehaviour
     private void OnEnable()
     {
         _hasPlayed = false;
+        _isAttacking = false;
+    }
+
+    private void Update()
+    {
+        if (!_isAttacking || _isDead) return;
+
+        AnimatorStateInfo info = _animator.GetCurrentAnimatorStateInfo(0);
+        if (info.fullPathHash != _lastHash || info.normalizedTime < 1f) return;
+
+        _isAttacking = false;
+        Refresh(_locomotionState, _locomotionFacing, false);
     }
 
     public void Initialize(Looty looty, LootyMove move)
@@ -49,6 +66,20 @@ public class LootyAnimation : MonoBehaviour
     {
         if (state == StateType.Dead) PlayDie();
         if (_isDead) return;
+
+        if (isAttacking)
+        {
+            // 서서 공격했다면 끝난 뒤에도 같은 방향을 본다
+            if (_locomotionState != StateType.Moving) _locomotionFacing = facing;
+        }
+        else
+        {
+            _locomotionState = state;
+            _locomotionFacing = facing;
+
+            // 공격 모션은 이동 때문에 끊기지 않고 끝까지 재생한다
+            if (_isAttacking && (state is StateType.Idle or StateType.Moving)) return;
+        }
 
         LootyMotion locomotion = state == StateType.Moving ? LootyMotion.Walking : LootyMotion.Idle;
         LootyMotion motion = locomotion;
@@ -82,11 +113,17 @@ public class LootyAnimation : MonoBehaviour
             ? _looty.MoveSpeed / _looty.BaseMoveSpeed
             : 1f;
 
+        // 걷는 중 방향만 바뀌면 걸음을 이어 간다
         float normalizedTime = 0f;
+        if (_hasPlayed && motion == LootyMotion.Walking && _lastMotion == LootyMotion.Walking)
+        {
+            normalizedTime = Mathf.Repeat(_animator.GetCurrentAnimatorStateInfo(0).normalizedTime, 1f);
+        }
 
         _animator.Play(hash, 0, normalizedTime);
         _lastHash = hash;
         _lastMotion = motion;
+        _isAttacking = motion == LootyMotion.Attacking;
         _hasPlayed = true;
     }
 

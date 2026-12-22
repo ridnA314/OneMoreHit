@@ -2,16 +2,20 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(CharacterController))]
+[RequireComponent(typeof(Rigidbody2D))]
 public class LootyMove : MonoBehaviour
 {
-    private CharacterController _characterController;
+    [SerializeField] private float _acceleration = 30f;
+    [SerializeField] private float _deceleration = 40f;
+
     private Looty _looty;
     private LootyStateMachine _lootyStateMachine;
+    private Rigidbody2D _rigidbody;
 
     private bool _isMoving;
+    private Vector2 _direction;
 
-    private FacingDirection _currentFacingDirection;
+    private FacingDirection _currentFacingDirection = FacingDirection.West;
     public FacingDirection CurrentFacingDirection => _currentFacingDirection;
 
     public event Action<FacingDirection> StartMove;
@@ -20,12 +24,22 @@ public class LootyMove : MonoBehaviour
 
     private void Awake()
     {
-        _characterController = GetComponent<CharacterController>();
+        _rigidbody = GetComponent<Rigidbody2D>();
     }
 
     private void Update()
     {
+        _direction = Vector2.zero;
         Move();
+    }
+
+    private void FixedUpdate()
+    {
+        // 목표 속도까지 서서히 가감속한다
+        Vector2 targetVelocity = _direction * _looty.MoveSpeed;
+        float rate = _direction == Vector2.zero ? _deceleration : _acceleration;
+        _rigidbody.linearVelocity =
+            Vector2.MoveTowards(_rigidbody.linearVelocity, targetVelocity, rate * Time.fixedDeltaTime);
     }
 
     public void Initialize(Looty looty, LootyStateMachine lootyStateMachine)
@@ -39,7 +53,8 @@ public class LootyMove : MonoBehaviour
         Keyboard keyboard = Keyboard.current;
 
         direction = Vector2.zero;
-        FacingDirection facingDirection = FacingDirection.North;
+        FacingDirection facingDirection = _currentFacingDirection;
+        if (keyboard == null) return facingDirection;
 
         if (keyboard.wKey.isPressed)
         {
@@ -63,6 +78,8 @@ public class LootyMove : MonoBehaviour
             facingDirection = FacingDirection.East;
         }
 
+        // 대각선 이동이 더 빨라지지 않게 한다
+        direction.Normalize();
         return facingDirection;
     }
 
@@ -86,19 +103,20 @@ public class LootyMove : MonoBehaviour
         if (!_lootyStateMachine.TryChangeState(StateType.Moving)
             && _lootyStateMachine.CurrentState != StateType.Moving) return;
 
+        bool isFacingChanged = _currentFacingDirection != facingDirection;
+        _currentFacingDirection = facingDirection;
+
         if (!_isMoving)
         {
             _isMoving = true;
             StartMove?.Invoke(facingDirection);
         }
-
-        if (_currentFacingDirection != facingDirection)
+        else if (isFacingChanged)
         {
             ChangedFacing?.Invoke(facingDirection);
-            _currentFacingDirection = facingDirection;
         }
 
-        //Move Process
-        _characterController.Move(direction * (_looty.MoveSpeed * Time.deltaTime));
+        // 실제 이동은 FixedUpdate에서 처리한다
+        _direction = direction;
     }
 }

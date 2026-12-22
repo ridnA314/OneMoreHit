@@ -7,11 +7,20 @@ public class LootyAttack : MonoBehaviour
     [SerializeField] private LayerMask _targetLayer;
     [SerializeField] private float _radius;
 
+    // 공격 클립에서 망치가 닿는 시점과 맞춘다
+    [SerializeField] private float _impactDelay = 0.1f;
+
     private Looty _looty;
 
     private Camera _camera;
 
-    public event Action OnAttack;
+    private Mamong _target;
+    private ClickInfo _clickInfo;
+    private int _pendingHitCount;
+    private float _impactTime;
+
+    // 휘두르기 시작할 때 대상의 위치를 알린다
+    public event Action<Vector2> OnAttack;
 
     private void Start()
     {
@@ -20,12 +29,25 @@ public class LootyAttack : MonoBehaviour
 
     private void Update()
     {
+        HandleImpact();
         HandleClick();
     }
 
     public void Initialize(Looty looty)
     {
         _looty = looty;
+    }
+
+    private void HandleImpact()
+    {
+        if (_pendingHitCount == 0 || Time.time < _impactTime) return;
+
+        int hitCount = _pendingHitCount;
+        _pendingHitCount = 0;
+        for (int i = 0; i < hitCount && _target != null; i++)
+        {
+            _target.Hit(_clickInfo);
+        }
     }
 
     private void HandleClick()
@@ -50,14 +72,20 @@ public class LootyAttack : MonoBehaviour
         // Check Capybara and attack it
         if (hitCollider.TryGetComponent(out Mamong mamong))
         {
-            Vector2 screenPosition = pointer.position.ReadValue();
-            Vector2 worldPosition = _camera.ScreenToWorldPoint(screenPosition);
+            Vector2 hitPosition = pointer != null
+                ? _camera.ScreenToWorldPoint(pointer.position.ReadValue())
+                : mamong.transform.position;
 
-            // 누른 위치와 클릭 파워로 클릭 정보를 만들어 넘긴다
-            ClickInfo clickInfo = new ClickInfo(_looty.AttackPower, worldPosition, ClickType.Manul);
-            mamong.Hit(clickInfo);
+            // 누른 위치와 클릭 파워로 클릭 정보를 만들어 둔다
+            _target = mamong;
+            _clickInfo = new ClickInfo(_looty.AttackPower, hitPosition, ClickType.Manul);
+            _pendingHitCount++;
 
-            OnAttack?.Invoke();
+            // 이미 내려치는 중이면 모션을 다시 시작하지 않고 같은 타격에 합친다
+            if (_pendingHitCount > 1) return;
+
+            _impactTime = Time.time + _impactDelay;
+            OnAttack?.Invoke(mamong.transform.position);
         }
     }
 }
