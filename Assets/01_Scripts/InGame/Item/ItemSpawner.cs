@@ -55,6 +55,9 @@ public class ItemSpawner : MonoBehaviour
             return;
         }
 
+        // 판매가 강화는 아이템이 나오는 순간의 레벨로 정해진다
+        data.Price = Mathf.RoundToInt(data.Price * (1f + UpgradeManager.GetBonus(UpgradeEffect.ItemValue, data.Grade)));
+
         StartCoroutine(SpawnRoutine(data, bundle.transform.position));
     }
 

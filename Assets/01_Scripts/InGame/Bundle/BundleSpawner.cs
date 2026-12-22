@@ -63,12 +63,17 @@ public class BundleSpawner : MonoBehaviour
     private IEnumerator SpawnRoutine()
     {
         yield return new WaitForSeconds(_spawnDelay);
-        Spawn();
+
+        int count = 1 + Mathf.RoundToInt(UpgradeManager.GetBonus(UpgradeEffect.BundleCount));
+        for (int i = 0; i < count; i++)
+        {
+            Spawn();
+        }
     }
 
     private void Spawn()
     {
-        if (!BundleGradePicker.TryPick(_dropTable.DropRates, out BundleGrade grade))
+        if (!BundleGradePicker.TryPick(BundleDropRateBooster.Apply(_dropTable.DropRates), out BundleGrade grade))
         {
             Debug.LogWarning("BundleSpawner: 드랍 테이블에 뽑을 수 있는 등급이 없습니다.");
             return;

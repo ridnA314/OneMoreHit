@@ -8,8 +8,10 @@ public class Mamong : MonoBehaviour
     private IHitReaction[] _hitReactions;
     private int _tearGauge;
 
-    public int MaxTearGauge => _maxTearGauge;
-    public int TearGauge => _tearGauge;
+    public int MaxTearGauge =>
+        Mathf.Max(1, _maxTearGauge - Mathf.RoundToInt(UpgradeManager.GetBonus(UpgradeEffect.TearGaugeReduction)));
+
+    public int TearGauge => Mathf.Min(_tearGauge, MaxTearGauge);
 
     public event Action OnChargeTear;
     public event Action OnMaxTear;
@@ -17,6 +19,16 @@ public class Mamong : MonoBehaviour
     private void Awake()
     {
         _hitReactions = GetComponents<IHitReaction>();
+    }
+
+    private void OnEnable()
+    {
+        if (UpgradeManager.Instance != null) UpgradeManager.Instance.Changed += NotifyGauge;
+    }
+
+    private void OnDisable()
+    {
+        if (UpgradeManager.Instance != null) UpgradeManager.Instance.Changed -= NotifyGauge;
     }
 
     private void Start()
@@ -36,16 +48,20 @@ public class Mamong : MonoBehaviour
 
     private void ChargeTear()
     {
-        if (_tearGauge >= _maxTearGauge) return;
-
         _tearGauge++;
         OnChargeTear?.Invoke();
 
-        if (_tearGauge >= _maxTearGauge)
+        if (_tearGauge >= MaxTearGauge)
         {
             OnMaxTear?.Invoke();
             _tearGauge = 0;
             OnChargeTear?.Invoke();
         }
+    }
+
+    // 강화로 최대치가 바뀌면 게이지 표시를 갱신한다
+    private void NotifyGauge()
+    {
+        OnChargeTear?.Invoke();
     }
 }
