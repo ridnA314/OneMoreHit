@@ -44,6 +44,13 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
         ChangeState(GameState.Paused);
     }
 
+    public void Resume()
+    {
+        if (CurrentState != GameState.Paused) return;
+
+        ChangeState(GameState.Playing);
+    }
+
     public void GameOver()
     {
         ChangeState(GameState.GameOver);

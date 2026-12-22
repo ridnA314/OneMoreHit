@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
 public class LootyAttack : MonoBehaviour
@@ -56,11 +57,19 @@ public class LootyAttack : MonoBehaviour
     private void HandleClick()
     {
         if (_camera == null) return;
+        if (GameFlowManager.Instance != null && !GameFlowManager.Instance.IsPlaying) return;
 
         Pointer pointer = Pointer.current;
         Keyboard keyboard = Keyboard.current;
         if ((pointer == null || !pointer.press.wasReleasedThisFrame)
             && (keyboard == null || !keyboard.spaceKey.wasReleasedThisFrame))
+        {
+            return;
+        }
+
+        // 버튼 같은 UI를 누른 클릭은 공격으로 치지 않는다
+        if (pointer != null && pointer.press.wasReleasedThisFrame
+            && EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
         {
             return;
         }

@@ -56,6 +56,9 @@ public class LootyMove : MonoBehaviour
         FacingDirection facingDirection = _currentFacingDirection;
         if (keyboard == null) return facingDirection;
 
+        // 강화 화면처럼 게임이 멈춘 동안에는 멈춰 선다
+        if (GameFlowManager.Instance != null && !GameFlowManager.Instance.IsPlaying) return facingDirection;
+
         if (keyboard.wKey.isPressed)
         {
             direction.y = 1f;
