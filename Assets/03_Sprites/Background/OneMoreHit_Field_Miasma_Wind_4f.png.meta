@@ -1,25 +1,10 @@
 fileFormatVersion: 2
-guid: cefda8b806a816947a1574f5c8a772da
+guid: 65cc08d5d9162af4f8a596593b9a85e7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8824111197701179757
-    second: chibi_demon_idle_0
-  - first:
-      213: 5560820592325285485
-    second: chibi_demon_idle_1
-  - first:
-      213: 9147676762418993240
-    second: chibi_demon_idle_2
-  - first:
-      213: 6755540414433145919
-    second: chibi_demon_idle_3
-  - first:
-      213: -1605732872187859438
-    second: chibi_demon_idle_4
-  - first:
-      213: -2110204594461152237
-    second: chibi_demon_idle_5
+      213: -1512550842251923152
+    second: OneMoreHit_Field_Miasma_Wind_4f_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -125,7 +110,7 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: iOS
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -141,133 +126,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: chibi_demon_idle_0
+      name: OneMoreHit_Field_Miasma_Wind_4f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1080
+        width: 1980
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0313bd6d507520be0800000000000000
+      internalID: -1512550842251923152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Field_Miasma_Wind_4f_1
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 1080
+        width: 1980
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6e63383c19922c479fe34441e9d00e6
+      internalID: 497239457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Field_Miasma_Wind_4f_2
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 256
-        height: 256
+        width: 1980
+        height: 1080
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d698685d16a857a70800000000000000
-      internalID: 8824111197701179757
+      spriteID: ad23b9e9fdcf49c4caa1da399fa2ea21
+      internalID: 1921592568
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: chibi_demon_idle_1
+      name: OneMoreHit_Field_Miasma_Wind_4f_3
       rect:
         serializedVersion: 2
-        x: 256
+        x: 1980
         y: 0
-        width: 256
-        height: 256
+        width: 1980
+        height: 1080
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d66d931cdd00c2d40800000000000000
-      internalID: 5560820592325285485
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: chibi_demon_idle_2
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 0
-        width: 256
-        height: 256
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 85854188c8313fe70800000000000000
-      internalID: 9147676762418993240
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: chibi_demon_idle_3
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 256
-        height: 256
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f34351ce63080cd50800000000000000
-      internalID: 6755540414433145919
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: chibi_demon_idle_4
-      rect:
-        serializedVersion: 2
-        x: 1024
-        y: 0
-        width: 256
-        height: 256
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 21e2315d57a47b9e0800000000000000
-      internalID: -1605732872187859438
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: chibi_demon_idle_5
-      rect:
-        serializedVersion: 2
-        x: 1280
-        y: 0
-        width: 256
-        height: 256
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31ceeb70a1c07b2e0800000000000000
-      internalID: -2110204594461152237
+      spriteID: 194eeec0f1e33f54d8de5d1e9f293743
+      internalID: 1862516498
       vertices: []
       indices: 
       edges: []
@@ -276,7 +217,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e596f7504fe96814bb7aef1f1034a4a5
+    spriteID: 4337e908727943b47ae602685763b1b7
     internalID: 0
     vertices: []
     indices: 
@@ -286,14 +227,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":1980.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      chibi_demon_idle_0: 8824111197701179757
-      chibi_demon_idle_1: 5560820592325285485
-      chibi_demon_idle_2: 9147676762418993240
-      chibi_demon_idle_3: 6755540414433145919
-      chibi_demon_idle_4: -1605732872187859438
-      chibi_demon_idle_5: -2110204594461152237
+      OneMoreHit_Field_Miasma_Wind_4f_0: -1512550842251923152
+      OneMoreHit_Field_Miasma_Wind_4f_1: 497239457
+      OneMoreHit_Field_Miasma_Wind_4f_2: 1921592568
+      OneMoreHit_Field_Miasma_Wind_4f_3: 1862516498
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,103 +1,79 @@
 fileFormatVersion: 2
-guid: 7e621e3b07e1f454aaeaf39b88183a61
+guid: 22051612ab1e85a4795cdee2b0c077f2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2225326995065860753
-    second: hero_attack_4dir_0
+      213: 3876065109467938183
+    second: hero_walk_4dir_0
   - first:
-      213: 4617347849263067691
-    second: hero_attack_4dir_1
+      213: 2616279579506541778
+    second: hero_walk_4dir_1
   - first:
-      213: 8138482284166859688
-    second: hero_attack_4dir_2
+      213: 180151108059377716
+    second: hero_walk_4dir_2
   - first:
-      213: -8197802042526508009
-    second: hero_attack_4dir_3
+      213: 8247132083651943985
+    second: hero_walk_4dir_3
   - first:
-      213: -7011882323084294266
-    second: hero_attack_4dir_4
+      213: 3741686569015891813
+    second: hero_walk_4dir_4
   - first:
-      213: 492107581830451867
-    second: hero_attack_4dir_5
+      213: 5758798718691386546
+    second: hero_walk_4dir_5
   - first:
-      213: 6386993814540823784
-    second: hero_attack_4dir_6
+      213: 3704243315892602086
+    second: hero_walk_4dir_6
   - first:
-      213: -7672010618589255258
-    second: hero_attack_4dir_7
+      213: -3263075901923717334
+    second: hero_walk_4dir_7
   - first:
-      213: -4863245029973983576
-    second: hero_attack_4dir_8
+      213: -799549329804334506
+    second: hero_walk_4dir_8
   - first:
-      213: -4442436868320999055
-    second: hero_attack_4dir_9
+      213: -4937379556372425135
+    second: hero_walk_4dir_9
   - first:
-      213: -6214359178409907789
-    second: hero_attack_4dir_10
+      213: 7867379146339256971
+    second: hero_walk_4dir_10
   - first:
-      213: 6049305220886327971
-    second: hero_attack_4dir_11
+      213: -1834743147990463668
+    second: hero_walk_4dir_11
   - first:
-      213: 6000718065207153406
-    second: hero_attack_4dir_12
+      213: 913555780763605222
+    second: hero_walk_4dir_12
   - first:
-      213: 9148605917575543977
-    second: hero_attack_4dir_13
+      213: 1076985655425097287
+    second: hero_walk_4dir_13
   - first:
-      213: -3459820495053167252
-    second: hero_attack_4dir_14
+      213: 3915367516405253795
+    second: hero_walk_4dir_14
   - first:
-      213: 3322244727327034601
-    second: hero_attack_4dir_15
+      213: -8125816341987868320
+    second: hero_walk_4dir_15
   - first:
-      213: 1620235675142565624
-    second: hero_attack_4dir_16
+      213: -1838476908037634292
+    second: hero_walk_4dir_16
   - first:
-      213: -3044024024960715232
-    second: hero_attack_4dir_17
+      213: -741653143835419918
+    second: hero_walk_4dir_17
   - first:
-      213: -8541196206576100012
-    second: hero_attack_4dir_18
+      213: 4094140768534625152
+    second: hero_walk_4dir_18
   - first:
-      213: 1976087720562572690
-    second: hero_attack_4dir_19
+      213: 8795561884177963287
+    second: hero_walk_4dir_19
   - first:
-      213: -603170744290617659
-    second: hero_attack_4dir_20
+      213: -7664080946285616129
+    second: hero_walk_4dir_20
   - first:
-      213: 9077012011510078792
-    second: hero_attack_4dir_21
+      213: -5540298705792891636
+    second: hero_walk_4dir_21
   - first:
-      213: 4105279682189781581
-    second: hero_attack_4dir_22
+      213: 5568230007880682926
+    second: hero_walk_4dir_22
   - first:
-      213: -7929458717161177833
-    second: hero_attack_4dir_23
-  - first:
-      213: -1190188042873800332
-    second: hero_attack_4dir_24
-  - first:
-      213: -188936252011405802
-    second: hero_attack_4dir_25
-  - first:
-      213: -5557069560888065330
-    second: hero_attack_4dir_26
-  - first:
-      213: 6427965405787196763
-    second: hero_attack_4dir_27
-  - first:
-      213: 8190859720256024156
-    second: hero_attack_4dir_28
-  - first:
-      213: -8315078335854155428
-    second: hero_attack_4dir_29
-  - first:
-      213: 7085466703060362667
-    second: hero_attack_4dir_30
-  - first:
-      213: -5222745127627699911
-    second: hero_attack_4dir_31
+      213: -1099237799302174198
+    second: hero_walk_4dir_23
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -215,11 +191,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: hero_attack_4dir_0
+      name: hero_walk_4dir_0
       rect:
         serializedVersion: 2
         x: 0
@@ -234,14 +223,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 192fcf99c13f1ee10800000000000000
-      internalID: 2225326995065860753
+      spriteID: 78d3f184eac8ac530800000000000000
+      internalID: 3876065109467938183
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_1
+      name: hero_walk_4dir_1
       rect:
         serializedVersion: 2
         x: 256
@@ -256,14 +245,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b223db7b76d141040800000000000000
-      internalID: 4617347849263067691
+      spriteID: 2d488997a64ee4420800000000000000
+      internalID: 2616279579506541778
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_2
+      name: hero_walk_4dir_2
       rect:
         serializedVersion: 2
         x: 512
@@ -278,14 +267,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ab43969482b1f070800000000000000
-      internalID: 8138482284166859688
+      spriteID: 430b5c17a76008200800000000000000
+      internalID: 180151108059377716
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_3
+      name: hero_walk_4dir_3
       rect:
         serializedVersion: 2
         x: 768
@@ -300,14 +289,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71c5c34e97e8b3e80800000000000000
-      internalID: -8197802042526508009
+      spriteID: 13e1dc55fe2b37270800000000000000
+      internalID: 8247132083651943985
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_4
+      name: hero_walk_4dir_4
       rect:
         serializedVersion: 2
         x: 1024
@@ -322,14 +311,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 68748bd7d2ac0be90800000000000000
-      internalID: -7011882323084294266
+      spriteID: 567da073c142de330800000000000000
+      internalID: 3741686569015891813
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_5
+      name: hero_walk_4dir_5
       rect:
         serializedVersion: 2
         x: 1280
@@ -344,14 +333,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b92d7460d3154d600800000000000000
-      internalID: 492107581830451867
+      spriteID: 2b423985cec5bef40800000000000000
+      internalID: 5758798718691386546
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_6
+      name: hero_walk_4dir_6
       rect:
         serializedVersion: 2
         x: 0
@@ -366,14 +355,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8eca25ad80923a850800000000000000
-      internalID: 6386993814540823784
+      spriteID: 6e4c46d7bad186330800000000000000
+      internalID: 3704243315892602086
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_7
+      name: hero_walk_4dir_7
       rect:
         serializedVersion: 2
         x: 256
@@ -388,14 +377,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6a966fd8dfa878590800000000000000
-      internalID: -7672010618589255258
+      spriteID: a2f03b671c937b2d0800000000000000
+      internalID: -3263075901923717334
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_8
+      name: hero_walk_4dir_8
       rect:
         serializedVersion: 2
         x: 512
@@ -410,14 +399,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ae77bc6968428cb0800000000000000
-      internalID: -4863245029973983576
+      spriteID: 65a6c98ee1e67e4f0800000000000000
+      internalID: -799549329804334506
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_9
+      name: hero_walk_4dir_9
       rect:
         serializedVersion: 2
         x: 768
@@ -432,14 +421,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 179c0ae843b4952c0800000000000000
-      internalID: -4442436868320999055
+      spriteID: 156552de377ea7bb0800000000000000
+      internalID: -4937379556372425135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_10
+      name: hero_walk_4dir_10
       rect:
         serializedVersion: 2
         x: 1024
@@ -454,14 +443,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b96038904922c9a0800000000000000
-      internalID: -6214359178409907789
+      spriteID: b8a0ed286ab8e2d60800000000000000
+      internalID: 7867379146339256971
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_11
+      name: hero_walk_4dir_11
       rect:
         serializedVersion: 2
         x: 1280
@@ -476,14 +465,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3a278dc3c0373f350800000000000000
-      internalID: 6049305220886327971
+      spriteID: c4b42f9e3dea986e0800000000000000
+      internalID: -1834743147990463668
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_12
+      name: hero_walk_4dir_12
       rect:
         serializedVersion: 2
         x: 0
@@ -498,14 +487,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ef211f18945d64350800000000000000
-      internalID: 6000718065207153406
+      spriteID: 6e85be2742a9dac00800000000000000
+      internalID: 913555780763605222
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_13
+      name: hero_walk_4dir_13
       rect:
         serializedVersion: 2
         x: 256
@@ -520,14 +509,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9ac70235c9066fe70800000000000000
-      internalID: 9148605917575543977
+      spriteID: 74eddcb5fb832fe00800000000000000
+      internalID: 1076985655425097287
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_14
+      name: hero_walk_4dir_14
       rect:
         serializedVersion: 2
         x: 512
@@ -542,14 +531,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c656db5379f3cffc0800000000000000
-      internalID: -3459820495053167252
+      spriteID: 3a6407cf20e265630800000000000000
+      internalID: 3915367516405253795
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_15
+      name: hero_walk_4dir_15
       rect:
         serializedVersion: 2
         x: 768
@@ -564,14 +553,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9ec0e3d3afbfa1e20800000000000000
-      internalID: 3322244727327034601
+      spriteID: 061cfb1e61d4b3f80800000000000000
+      internalID: -8125816341987868320
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_16
+      name: hero_walk_4dir_16
       rect:
         serializedVersion: 2
         x: 1024
@@ -586,14 +575,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8fea94d13cb3c7610800000000000000
-      internalID: 1620235675142565624
+      spriteID: c0788a82efa6c76e0800000000000000
+      internalID: -1838476908037634292
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_17
+      name: hero_walk_4dir_17
       rect:
         serializedVersion: 2
         x: 1280
@@ -608,14 +597,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0263678f64471c5d0800000000000000
-      internalID: -3044024024960715232
+      spriteID: 2fa5327256e15b5f0800000000000000
+      internalID: -741653143835419918
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_18
+      name: hero_walk_4dir_18
       rect:
         serializedVersion: 2
         x: 0
@@ -630,14 +619,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 45d1e16ad43977980800000000000000
-      internalID: -8541196206576100012
+      spriteID: 08b73f8565f41d830800000000000000
+      internalID: 4094140768534625152
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_19
+      name: hero_walk_4dir_19
       rect:
         serializedVersion: 2
         x: 256
@@ -652,14 +641,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 29db425ef497c6b10800000000000000
-      internalID: 1976087720562572690
+      spriteID: 719946aceec101a70800000000000000
+      internalID: 8795561884177963287
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_20
+      name: hero_walk_4dir_20
       rect:
         serializedVersion: 2
         x: 512
@@ -674,14 +663,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5c656af576b11a7f0800000000000000
-      internalID: -603170744290617659
+      spriteID: ff36ec24cf6b3a590800000000000000
+      internalID: -7664080946285616129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_21
+      name: hero_walk_4dir_21
       rect:
         serializedVersion: 2
         x: 768
@@ -696,14 +685,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 84d1308155608fd70800000000000000
-      internalID: 9077012011510078792
+      spriteID: c0588ab4ea7ec13b0800000000000000
+      internalID: -5540298705792891636
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_22
+      name: hero_walk_4dir_22
       rect:
         serializedVersion: 2
         x: 1024
@@ -718,14 +707,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d4aec88ce12e8f830800000000000000
-      internalID: 4105279682189781581
+      spriteID: ead066fb0b3564d40800000000000000
+      internalID: 5568230007880682926
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hero_attack_4dir_23
+      name: hero_walk_4dir_23
       rect:
         serializedVersion: 2
         x: 1280
@@ -740,8 +729,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71dbb7e0f47e4f190800000000000000
-      internalID: -7929458717161177833
+      spriteID: a0a69e8ab09beb0f0800000000000000
+      internalID: -1099237799302174198
       vertices: []
       indices: 
       edges: []
@@ -750,7 +739,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 34e02af452304f74eb680c0278a893e5
+    spriteID: 9a533bbabe74f5d49a378d9b1ddb8638
     internalID: 0
     vertices: []
     indices: 
@@ -762,30 +751,30 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      hero_attack_4dir_0: 2225326995065860753
-      hero_attack_4dir_1: 4617347849263067691
-      hero_attack_4dir_10: -6214359178409907789
-      hero_attack_4dir_11: 6049305220886327971
-      hero_attack_4dir_12: 6000718065207153406
-      hero_attack_4dir_13: 9148605917575543977
-      hero_attack_4dir_14: -3459820495053167252
-      hero_attack_4dir_15: 3322244727327034601
-      hero_attack_4dir_16: 1620235675142565624
-      hero_attack_4dir_17: -3044024024960715232
-      hero_attack_4dir_18: -8541196206576100012
-      hero_attack_4dir_19: 1976087720562572690
-      hero_attack_4dir_2: 8138482284166859688
-      hero_attack_4dir_20: -603170744290617659
-      hero_attack_4dir_21: 9077012011510078792
-      hero_attack_4dir_22: 4105279682189781581
-      hero_attack_4dir_23: -7929458717161177833
-      hero_attack_4dir_3: -8197802042526508009
-      hero_attack_4dir_4: -7011882323084294266
-      hero_attack_4dir_5: 492107581830451867
-      hero_attack_4dir_6: 6386993814540823784
-      hero_attack_4dir_7: -7672010618589255258
-      hero_attack_4dir_8: -4863245029973983576
-      hero_attack_4dir_9: -4442436868320999055
+      hero_walk_4dir_0: 3876065109467938183
+      hero_walk_4dir_1: 2616279579506541778
+      hero_walk_4dir_10: 7867379146339256971
+      hero_walk_4dir_11: -1834743147990463668
+      hero_walk_4dir_12: 913555780763605222
+      hero_walk_4dir_13: 1076985655425097287
+      hero_walk_4dir_14: 3915367516405253795
+      hero_walk_4dir_15: -8125816341987868320
+      hero_walk_4dir_16: -1838476908037634292
+      hero_walk_4dir_17: -741653143835419918
+      hero_walk_4dir_18: 4094140768534625152
+      hero_walk_4dir_19: 8795561884177963287
+      hero_walk_4dir_2: 180151108059377716
+      hero_walk_4dir_20: -7664080946285616129
+      hero_walk_4dir_21: -5540298705792891636
+      hero_walk_4dir_22: 5568230007880682926
+      hero_walk_4dir_23: -1099237799302174198
+      hero_walk_4dir_3: 8247132083651943985
+      hero_walk_4dir_4: 3741686569015891813
+      hero_walk_4dir_5: 5758798718691386546
+      hero_walk_4dir_6: 3704243315892602086
+      hero_walk_4dir_7: -3263075901923717334
+      hero_walk_4dir_8: -799549329804334506
+      hero_walk_4dir_9: -4937379556372425135
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
