@@ -64,5 +64,35 @@ public class LootyController : MonoBehaviour
         _move.Initialize(_looty, _stateMachine);
         _attack.Initialize(_looty);
         _animation.Initialize(_looty, _move);
+
+        _attack.OnAttack += OnAttack;
+        SetMoveAnimationEvent();
+    }
+
+    private void StartMove(FacingDirection facing)
+    {
+        _animation.Refresh(StateType.Moving, facing, false);
+    }
+
+    private void StopMove()
+    {
+        _animation.Refresh(StateType.Idle, _move.CurrentFacingDirection, false);
+    }
+
+    private void ChangedFacing(FacingDirection facing)
+    {
+        _animation.Refresh(StateType.Moving, facing, false);
+    }
+
+    private void OnAttack()
+    {
+        _animation.Refresh(StateType.Attacking, _move.CurrentFacingDirection, true);
+    }
+
+    private void SetMoveAnimationEvent()
+    {
+        _move.StartMove += StartMove;
+        _move.StopMove += StopMove;
+        _move.ChangedFacing += ChangedFacing;
     }
 }

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -7,7 +8,10 @@ public class LootyAttack : MonoBehaviour
     [SerializeField] private float _radius;
 
     private Looty _looty;
+
     private Camera _camera;
+
+    public event Action OnAttack;
 
     private void Start()
     {
@@ -50,6 +54,8 @@ public class LootyAttack : MonoBehaviour
             // 누른 위치와 클릭 파워로 클릭 정보를 만들어 넘긴다
             ClickInfo clickInfo = new ClickInfo(_looty.AttackPower, worldPosition, ClickType.Manul);
             mamong.Hit(clickInfo);
+
+            OnAttack?.Invoke();
         }
     }
 }

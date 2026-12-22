@@ -4,7 +4,6 @@ using UnityEngine;
 public class LootyAnimation : MonoBehaviour
 {
     private Looty _looty;
-    private LootyMove _move;
 
     private const string BaseLayerName = "Base Layer";
     private Animator _animator;
@@ -19,9 +18,6 @@ public class LootyAnimation : MonoBehaviour
 
     private void Awake()
     {
-        _looty = GetComponent<Looty>();
-        _move = GetComponent<LootyMove>();
-
         _animator = GetComponent<Animator>();
         _animator.applyRootMotion = false;
 
@@ -42,36 +38,11 @@ public class LootyAnimation : MonoBehaviour
     public void Initialize(Looty looty, LootyMove move)
     {
         _looty = looty;
-        _move = move;
-
-        SetAnimationEvent();
-    }
-
-    private void SetAnimationEvent()
-    {
-        _move.StartMove += StartMove;
-        _move.StopMove += StopMove;
-        _move.ChangedFacing += ChangedFacing;
     }
 
     public void BeginInteraction()
     {
         _hasPlayed = false;
-    }
-
-    private void StartMove(FacingDirection facing)
-    {
-        Refresh(StateType.Moving, facing, false);
-    }
-
-    private void StopMove()
-    {
-        Refresh(StateType.Idle, _move.CurrentFacingDirection, false);
-    }
-
-    private void ChangedFacing(FacingDirection facing)
-    {
-        Refresh(StateType.Moving, facing, false);
     }
 
     public void Refresh(StateType state, FacingDirection facing, bool isAttacking)
@@ -108,19 +79,10 @@ public class LootyAnimation : MonoBehaviour
         }
 
         _animator.speed = (motion == LootyMotion.Walking) && (_looty != null && _looty.BaseMoveSpeed != 0f)
-            ? _looty.MoveSpeed / _looty.BaseMoveSpeed : 1f;
-
-        bool attackMotion = motion == LootyMotion.Attacking;
+            ? _looty.MoveSpeed / _looty.BaseMoveSpeed
+            : 1f;
 
         float normalizedTime = 0f;
-        bool wasAttackMotion = _lastMotion == LootyMotion.Attacking;
-        if (_hasPlayed && (motion == _lastMotion || (attackMotion && wasAttackMotion)))
-        {
-            AnimatorStateInfo info = _animator.GetCurrentAnimatorStateInfo(0);
-            normalizedTime = info.loop
-                ? Mathf.Repeat(info.normalizedTime, 1f)
-                : Mathf.Clamp01(info.normalizedTime);
-        }
 
         _animator.Play(hash, 0, normalizedTime);
         _lastHash = hash;
