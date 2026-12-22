@@ -4,7 +4,7 @@ using UnityEngine;
 public class ItemSeller : MonoBehaviour
 {
     [SerializeField] private ItemSpawner _itemSpawner;
-    [SerializeField] private GoldWallet _wallet;
+    [SerializeField] private CurrencyManager _wallet;
 
     private void OnEnable()
     {

@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 
 // 보유 골드
-public class GoldWallet : MonoBehaviour
+public class CurrencyManager : SingletonBehaviour<CurrencyManager>
 {
     public long Gold { get; private set; }
 
