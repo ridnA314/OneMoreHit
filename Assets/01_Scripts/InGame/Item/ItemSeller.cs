@@ -4,7 +4,6 @@ using UnityEngine;
 public class ItemSeller : MonoBehaviour
 {
     [SerializeField] private ItemSpawner _itemSpawner;
-    [SerializeField] private CurrencyManager _wallet;
 
     private void OnEnable()
     {
@@ -23,6 +22,6 @@ public class ItemSeller : MonoBehaviour
 
     private void PayGold(Item item)
     {
-        _wallet.Add(item.Data.Price);
+        CurrencyManager.Instance?.Add(item.Data.Price);
     }
 }
