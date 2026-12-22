@@ -100,6 +100,8 @@ $RECYCLE.BIN/
 # 린트 프로젝트 빌드 산출물
 /Tools/Lint/obj/
 /Tools/Lint/bin/
+# 린트 프로젝트 파일은 위 *.csproj 무시 규칙의 예외로 커밋한다
+!/Tools/Lint/Lint.csproj
 
 # 재배포 비허용 에셋을 추가할 시, 하단에 경로 추가
 # 예시)
