@@ -1,0 +1,856 @@
+fileFormatVersion: 2
+guid: 83c6ab9cda420974e8a895d3d7e22edc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -764235729264602369
+    second: OneMoreHit_Mallet_24f_0
+  - first:
+      213: 8974402646019891457
+    second: OneMoreHit_Mallet_24f_1
+  - first:
+      213: 7188699863128581833
+    second: OneMoreHit_Mallet_24f_2
+  - first:
+      213: 1599273274307384979
+    second: OneMoreHit_Mallet_24f_3
+  - first:
+      213: 3006192306084477751
+    second: OneMoreHit_Mallet_24f_4
+  - first:
+      213: -1116626219902888108
+    second: OneMoreHit_Mallet_24f_5
+  - first:
+      213: 5577143114767424885
+    second: OneMoreHit_Mallet_24f_6
+  - first:
+      213: 5360522553866942163
+    second: OneMoreHit_Mallet_24f_7
+  - first:
+      213: -1312855741886586111
+    second: OneMoreHit_Mallet_24f_8
+  - first:
+      213: 5646041098812336140
+    second: OneMoreHit_Mallet_24f_9
+  - first:
+      213: -121639860581395427
+    second: OneMoreHit_Mallet_24f_10
+  - first:
+      213: 2501216441599826307
+    second: OneMoreHit_Mallet_24f_11
+  - first:
+      213: 8200346926862888812
+    second: OneMoreHit_Mallet_24f_12
+  - first:
+      213: 175710540416903626
+    second: OneMoreHit_Mallet_24f_13
+  - first:
+      213: 8418931291041720611
+    second: OneMoreHit_Mallet_24f_14
+  - first:
+      213: -1776050643319631957
+    second: OneMoreHit_Mallet_24f_15
+  - first:
+      213: -2052154302429894490
+    second: OneMoreHit_Mallet_24f_16
+  - first:
+      213: -4330105052991696857
+    second: OneMoreHit_Mallet_24f_17
+  - first:
+      213: -3631576445772342859
+    second: OneMoreHit_Mallet_24f_18
+  - first:
+      213: 3337941511492294032
+    second: OneMoreHit_Mallet_24f_19
+  - first:
+      213: 3510883405650279792
+    second: OneMoreHit_Mallet_24f_20
+  - first:
+      213: -3756445869792939538
+    second: OneMoreHit_Mallet_24f_21
+  - first:
+      213: 4177724874961815010
+    second: OneMoreHit_Mallet_24f_22
+  - first:
+      213: 8778626536115664785
+    second: OneMoreHit_Mallet_24f_23
+  - first:
+      213: 760755143152163744
+    second: OneMoreHit_Mallet_24f_24
+  - first:
+      213: 1383652312758379672
+    second: OneMoreHit_Mallet_24f_25
+  - first:
+      213: 1525267391429992483
+    second: OneMoreHit_Mallet_24f_26
+  - first:
+      213: 2113238200316653365
+    second: OneMoreHit_Mallet_24f_27
+  - first:
+      213: 6580013344074028696
+    second: OneMoreHit_Mallet_24f_28
+  - first:
+      213: -5358642607260961374
+    second: OneMoreHit_Mallet_24f_29
+  - first:
+      213: 8672893385149197217
+    second: OneMoreHit_Mallet_24f_30
+  - first:
+      213: -9057012541714851745
+    second: OneMoreHit_Mallet_24f_31
+  - first:
+      213: 3805766155397172807
+    second: OneMoreHit_Mallet_24f_32
+  - first:
+      213: 3521765012102102816
+    second: OneMoreHit_Mallet_24f_33
+  - first:
+      213: 1363884255390937869
+    second: OneMoreHit_Mallet_24f_34
+  - first:
+      213: -7790682122665537583
+    second: OneMoreHit_Mallet_24f_35
+  - first:
+      213: -5624495418893618346
+    second: OneMoreHit_Mallet_24f_36
+  - first:
+      213: -6325653104714261165
+    second: OneMoreHit_Mallet_24f_37
+  - first:
+      213: 5074256308472788311
+    second: OneMoreHit_Mallet_24f_38
+  - first:
+      213: -1947996598302942292
+    second: OneMoreHit_Mallet_24f_39
+  - first:
+      213: -7938754508772067046
+    second: OneMoreHit_Mallet_24f_40
+  - first:
+      213: 1418406037650810343
+    second: OneMoreHit_Mallet_24f_41
+  - first:
+      213: 6815158886288301285
+    second: OneMoreHit_Mallet_24f_42
+  - first:
+      213: 7977537288671334218
+    second: OneMoreHit_Mallet_24f_43
+  - first:
+      213: -9107163760478041526
+    second: OneMoreHit_Mallet_24f_44
+  - first:
+      213: 8020535906278093285
+    second: OneMoreHit_Mallet_24f_45
+  - first:
+      213: 6973403571180844495
+    second: OneMoreHit_Mallet_24f_46
+  - first:
+      213: -6237671027495866368
+    second: OneMoreHit_Mallet_24f_47
+  - first:
+      213: 7824718359457033183
+    second: OneMoreHit_Mallet_24f_48
+  - first:
+      213: -3882628302301843996
+    second: OneMoreHit_Mallet_24f_49
+  - first:
+      213: 1295267699023872763
+    second: OneMoreHit_Mallet_24f_50
+  - first:
+      213: -7103702351476001313
+    second: OneMoreHit_Mallet_24f_51
+  - first:
+      213: 4908693991130543776
+    second: OneMoreHit_Mallet_24f_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3360
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2958047a3e465f0800000000000000
+      internalID: -764235729264602369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_1
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 3360
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101675b78ab7b8c70800000000000000
+      internalID: 8974402646019891457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_2
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 3360
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6adaa207463c360800000000000000
+      internalID: 7188699863128581833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_3
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 3360
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3961ed5d192c13610800000000000000
+      internalID: 1599273274307384979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2688
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b7da299f328b920800000000000000
+      internalID: 3006192306084477751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_5
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2688
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4571dcf7e52f080f0800000000000000
+      internalID: -1116626219902888108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_6
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2688
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d5a392d1ef56d40800000000000000
+      internalID: 5577143114767424885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_7
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 2688
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d675b98cd6646a40800000000000000
+      internalID: 5360522553866942163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2016
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103a48798acc7cde0800000000000000
+      internalID: -1312855741886586111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_9
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2016
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0827f12774ca5e40800000000000000
+      internalID: 5646041098812336140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_10
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2016
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d149487f039df4ef0800000000000000
+      internalID: -121639860581395427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_11
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 2016
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3899ce30a1b16b220800000000000000
+      internalID: 2501216441599826307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fe0aa251c7dc170800000000000000
+      internalID: 8200346926862888812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_13
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1344
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac967d83ecf307200800000000000000
+      internalID: 175710540416903626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_14
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1344
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32966fe576d06d470800000000000000
+      internalID: 8418931291041720611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_15
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 1344
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf44dd89533a57e0800000000000000
+      internalID: -1776050643319631957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a86063e8884583e0800000000000000
+      internalID: -2052154302429894490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_17
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 672
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7205e4c656068e3c0800000000000000
+      internalID: -4330105052991696857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_18
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 672
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b95017a67c0a9dc0800000000000000
+      internalID: -3631576445772342859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_19
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 672
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09557899e10c25e20800000000000000
+      internalID: 3337941511492294032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d39912bd929b030800000000000000
+      internalID: 3510883405650279792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_21
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee13209426c6edbc0800000000000000
+      internalID: -3756445869792939538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_22
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e58965a3a24af930800000000000000
+      internalID: 4177724874961815010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Mallet_24f_23
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 0
+        width: 864
+        height: 672
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197fdfcc252f3d970800000000000000
+      internalID: 8778626536115664785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5654794feb4657a458b718e33bf879f1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":6.0},"gridSpriteSize":{"x":864.0,"y":672.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      OneMoreHit_Mallet_24f_0: -764235729264602369
+      OneMoreHit_Mallet_24f_1: 8974402646019891457
+      OneMoreHit_Mallet_24f_10: -121639860581395427
+      OneMoreHit_Mallet_24f_11: 2501216441599826307
+      OneMoreHit_Mallet_24f_12: 8200346926862888812
+      OneMoreHit_Mallet_24f_13: 175710540416903626
+      OneMoreHit_Mallet_24f_14: 8418931291041720611
+      OneMoreHit_Mallet_24f_15: -1776050643319631957
+      OneMoreHit_Mallet_24f_16: -2052154302429894490
+      OneMoreHit_Mallet_24f_17: -4330105052991696857
+      OneMoreHit_Mallet_24f_18: -3631576445772342859
+      OneMoreHit_Mallet_24f_19: 3337941511492294032
+      OneMoreHit_Mallet_24f_2: 7188699863128581833
+      OneMoreHit_Mallet_24f_20: 3510883405650279792
+      OneMoreHit_Mallet_24f_21: -3756445869792939538
+      OneMoreHit_Mallet_24f_22: 4177724874961815010
+      OneMoreHit_Mallet_24f_23: 8778626536115664785
+      OneMoreHit_Mallet_24f_3: 1599273274307384979
+      OneMoreHit_Mallet_24f_4: 3006192306084477751
+      OneMoreHit_Mallet_24f_5: -1116626219902888108
+      OneMoreHit_Mallet_24f_6: 5577143114767424885
+      OneMoreHit_Mallet_24f_7: 5360522553866942163
+      OneMoreHit_Mallet_24f_8: -1312855741886586111
+      OneMoreHit_Mallet_24f_9: 5646041098812336140
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
