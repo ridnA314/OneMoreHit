@@ -1,0 +1,704 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a76ec7cd3d8b5248a870cd90b52d153, type: 3}
+  m_Name: UpgradeSpecTable
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeSpecTableSO
+  _specs:
+  - Type: 0
+    Stage: 1
+    Level: 1
+    Cost: 400
+    UnlockCondition:
+      Type: 1
+      Stage: 1
+      Level: 5
+    Effect: 0
+    Grade: 0
+    Value: 5
+    CombatEffect: 1
+    CombatValue: 0.2
+  - Type: 0
+    Stage: 2
+    Level: 2
+    Cost: 1000
+    UnlockCondition:
+      Type: 1
+      Stage: 2
+      Level: 3
+    Effect: 0
+    Grade: 0
+    Value: 5
+    CombatEffect: 1
+    CombatValue: 0.2
+  - Type: 0
+    Stage: 3
+    Level: 3
+    Cost: 6000
+    UnlockCondition:
+      Type: 1
+      Stage: 3
+      Level: 2
+    Effect: 0
+    Grade: 0
+    Value: 5
+    CombatEffect: 1
+    CombatValue: 0.2
+  - Type: 0
+    Stage: 4
+    Level: 4
+    Cost: 40000
+    UnlockCondition:
+      Type: 1
+      Stage: 4
+      Level: 1
+    Effect: 0
+    Grade: 0
+    Value: 5
+    CombatEffect: 1
+    CombatValue: 0.2
+  - Type: 0
+    Stage: 5
+    Level: 5
+    Cost: 200000
+    UnlockCondition:
+      Type: 1
+      Stage: 4
+      Level: 5
+    Effect: 0
+    Grade: 0
+    Value: 5
+    CombatEffect: 1
+    CombatValue: 0.2
+  - Type: 0
+    Stage: 6
+    Level: 6
+    Cost: 2000000
+    UnlockCondition:
+      Type: 1
+      Stage: 5
+      Level: 5
+    Effect: 0
+    Grade: 0
+    Value: 5
+    CombatEffect: 1
+    CombatValue: 0.2
+  - Type: 1
+    Stage: 1
+    Level: 1
+    Cost: 40
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 0
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.05
+  - Type: 1
+    Stage: 1
+    Level: 2
+    Cost: 60
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 0
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.05
+  - Type: 1
+    Stage: 1
+    Level: 3
+    Cost: 90
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 0
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.05
+  - Type: 1
+    Stage: 1
+    Level: 4
+    Cost: 150
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 0
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.1
+  - Type: 1
+    Stage: 1
+    Level: 5
+    Cost: 200
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 0
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.1
+  - Type: 1
+    Stage: 2
+    Level: 1
+    Cost: 400
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 1
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.1
+  - Type: 1
+    Stage: 2
+    Level: 2
+    Cost: 600
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 1
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.15
+  - Type: 1
+    Stage: 2
+    Level: 3
+    Cost: 900
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 1
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.15
+  - Type: 1
+    Stage: 2
+    Level: 4
+    Cost: 1300
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 1
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.15
+  - Type: 1
+    Stage: 2
+    Level: 5
+    Cost: 1900
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 1
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.2
+  - Type: 1
+    Stage: 3
+    Level: 1
+    Cost: 3800
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 2
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.2
+  - Type: 1
+    Stage: 3
+    Level: 2
+    Cost: 5700
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 2
+    Value: 0.1
+    CombatEffect: 2
+    CombatValue: 0.2
+  - Type: 1
+    Stage: 3
+    Level: 3
+    Cost: 8500
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 2
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.03
+  - Type: 1
+    Stage: 3
+    Level: 4
+    Cost: 12000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 2
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.03
+  - Type: 1
+    Stage: 3
+    Level: 5
+    Cost: 18000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 2
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.05
+  - Type: 1
+    Stage: 4
+    Level: 1
+    Cost: 35000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 3
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.05
+  - Type: 1
+    Stage: 4
+    Level: 2
+    Cost: 52000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 3
+    Value: 0.1
+    CombatEffect: 4
+    CombatValue: 0.2
+  - Type: 1
+    Stage: 4
+    Level: 3
+    Cost: 78000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 3
+    Value: 0.1
+    CombatEffect: 4
+    CombatValue: 0.3
+  - Type: 1
+    Stage: 4
+    Level: 4
+    Cost: 120000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 3
+    Value: 0.1
+    CombatEffect: 5
+    CombatValue: 0.2
+  - Type: 1
+    Stage: 4
+    Level: 5
+    Cost: 180000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 3
+    Value: 0.1
+    CombatEffect: 5
+    CombatValue: 0.3
+  - Type: 1
+    Stage: 5
+    Level: 1
+    Cost: 350000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 4
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.07
+  - Type: 1
+    Stage: 5
+    Level: 2
+    Cost: 520000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 4
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.07
+  - Type: 1
+    Stage: 5
+    Level: 3
+    Cost: 780000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 4
+    Value: 0.1
+    CombatEffect: 5
+    CombatValue: 0.5
+  - Type: 1
+    Stage: 5
+    Level: 4
+    Cost: 1200000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 4
+    Value: 0.1
+    CombatEffect: 4
+    CombatValue: 0.5
+  - Type: 1
+    Stage: 5
+    Level: 5
+    Cost: 1800000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 1
+    Grade: 4
+    Value: 0.1
+    CombatEffect: 3
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 1
+    Level: 1
+    Cost: 100
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 1
+    Value: 0.3
+    CombatEffect: 6
+    CombatValue: 0.05
+  - Type: 2
+    Stage: 1
+    Level: 2
+    Cost: 180
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 1
+    Value: 0.3
+    CombatEffect: 6
+    CombatValue: 0.05
+  - Type: 2
+    Stage: 1
+    Level: 3
+    Cost: 300
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 1
+    Value: 0.3
+    CombatEffect: 6
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 1
+    Level: 4
+    Cost: 600
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 1
+    Value: 0.3
+    CombatEffect: 7
+    CombatValue: 0.02
+  - Type: 2
+    Stage: 1
+    Level: 5
+    Cost: 1000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 1
+    Value: 0.3
+    CombatEffect: 7
+    CombatValue: 0.02
+  - Type: 2
+    Stage: 2
+    Level: 1
+    Cost: 1500
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 2
+    Value: 0.3
+    CombatEffect: 7
+    CombatValue: 0.02
+  - Type: 2
+    Stage: 2
+    Level: 2
+    Cost: 2700
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 2
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 2
+    Level: 3
+    Cost: 4800
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 2
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 2
+    Level: 4
+    Cost: 8600
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 2
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 2
+    Level: 5
+    Cost: 15000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 2
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 3
+    Level: 1
+    Cost: 22000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 3
+    Value: 0.3
+    CombatEffect: 6
+    CombatValue: 0.1
+  - Type: 2
+    Stage: 3
+    Level: 2
+    Cost: 40000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 3
+    Value: 0.3
+    CombatEffect: 6
+    CombatValue: 0.15
+  - Type: 2
+    Stage: 3
+    Level: 3
+    Cost: 72000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 3
+    Value: 0.3
+    CombatEffect: 6
+    CombatValue: 0.15
+  - Type: 2
+    Stage: 3
+    Level: 4
+    Cost: 130000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 3
+    Value: 0.3
+    CombatEffect: 7
+    CombatValue: 0.03
+  - Type: 2
+    Stage: 3
+    Level: 5
+    Cost: 230000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 3
+    Value: 0.3
+    CombatEffect: 7
+    CombatValue: 0.03
+  - Type: 2
+    Stage: 4
+    Level: 1
+    Cost: 410000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 4
+    Value: 0.3
+    CombatEffect: 7
+    CombatValue: 0.03
+  - Type: 2
+    Stage: 4
+    Level: 2
+    Cost: 740000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 4
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.15
+  - Type: 2
+    Stage: 4
+    Level: 3
+    Cost: 1300000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 4
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.15
+  - Type: 2
+    Stage: 4
+    Level: 4
+    Cost: 2300000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 4
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.15
+  - Type: 2
+    Stage: 4
+    Level: 5
+    Cost: 4100000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 2
+    Grade: 4
+    Value: 0.3
+    CombatEffect: 8
+    CombatValue: 0.15
+  - Type: 3
+    Stage: 1
+    Level: 1
+    Cost: 20000
+    UnlockCondition:
+      Type: 2
+      Stage: 2
+      Level: 5
+    Effect: 3
+    Grade: 0
+    Value: 1
+    CombatEffect: 9
+    CombatValue: 3
+  - Type: 3
+    Stage: 1
+    Level: 2
+    Cost: 450000
+    UnlockCondition:
+      Type: 2
+      Stage: 4
+      Level: 1
+    Effect: 3
+    Grade: 0
+    Value: 1
+    CombatEffect: 9
+    CombatValue: 7

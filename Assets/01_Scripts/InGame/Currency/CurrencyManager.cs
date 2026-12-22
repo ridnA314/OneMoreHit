@@ -18,4 +18,13 @@ public class CurrencyManager : SingletonBehaviour<CurrencyManager>
         AccumulatedGold += amount;
         Changed?.Invoke();
     }
+
+    public bool TrySpend(long amount)
+    {
+        if (amount < 0 || Gold < amount) return false;
+
+        Gold -= amount;
+        Changed?.Invoke();
+        return true;
+    }
 }
