@@ -1,0 +1,68 @@
+using UnityEngine;
+
+[RequireComponent(typeof(Looty))]
+[RequireComponent(typeof(LootyMove))]
+[RequireComponent(typeof(LootyAttack))]
+[RequireComponent(typeof(LootyAnimation))]
+[RequireComponent(typeof(LootyStateMachine))]
+public class LootyController : MonoBehaviour
+{
+    private Looty _looty;
+    private LootyMove _move;
+    private LootyAttack _attack;
+    private LootyAnimation _animation;
+    private LootyStateMachine _stateMachine;
+
+    private void Awake()
+    {
+        _looty = GetComponent<Looty>();
+        _move = GetComponent<LootyMove>();
+        _attack = GetComponent<LootyAttack>();
+        _animation = GetComponent<LootyAnimation>();
+        _stateMachine = GetComponent<LootyStateMachine>();
+
+        if (_looty == null)
+        {
+            Debug.LogError("No Looty component found on " + gameObject.name);
+            Destroy(this);
+            return;
+        }
+
+        if (_move == null)
+        {
+            Debug.LogError("No LootyMove component found on " + gameObject.name);
+            Destroy(this);
+            return;
+        }
+
+        if (_attack == null)
+        {
+            Debug.LogError("No LootyAttack component found on " + gameObject.name);
+            Destroy(this);
+            return;
+        }
+
+        if (_animation == null)
+        {
+            Debug.LogError("No LootyAnimation component found on " + gameObject.name);
+            Destroy(this);
+            return;
+        }
+
+        if (_stateMachine == null)
+        {
+            Debug.LogError("No LootyStateMahcine component found on " + gameObject.name);
+            Destroy(this);
+            return;
+        }
+
+        Initialize();
+    }
+
+    private void Initialize()
+    {
+        _move.Initialize(_looty, _stateMachine);
+        _attack.Initialize(_looty);
+        _animation.Initialize(_looty, _move);
+    }
+}

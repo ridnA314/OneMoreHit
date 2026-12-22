@@ -2,13 +2,18 @@ using UnityEngine;
 
 public class Mamong : MonoBehaviour
 {
-    private void Start()
-    {
+    private IHitReaction[] _hitReactions;
 
+    private void Awake()
+    {
+        _hitReactions = GetComponents<IHitReaction>();
     }
 
-    private void Update()
+    public void Hit(ClickInfo clickInfo)
     {
-
+        foreach (IHitReaction hitReaction in _hitReactions)
+        {
+            hitReaction.React(clickInfo);
+        }
     }
 }

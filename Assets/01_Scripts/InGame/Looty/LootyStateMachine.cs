@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class LootyStateMahcine : MonoBehaviour
+public class LootyStateMachine : MonoBehaviour
 {
     public StateType CurrentState { get; private set; } = StateType.Idle;
 
@@ -11,7 +11,8 @@ public class LootyStateMahcine : MonoBehaviour
     public bool IsDead => CurrentState == StateType.Dead;
     public bool IsStunned => CurrentState == StateType.Stunned;
     public bool CanInteract => !IsDead && !IsInteracting && !IsStunned && !IsCasting;
-    public bool CanMove => !IsDead && !IsStunned && (CurrentState is StateType.Idle or StateType.Attacking);
+    public bool CanMove => !IsDead && !IsStunned &&
+                           (CurrentState is StateType.Idle or StateType.Attacking or StateType.Moving);
 
     public event Action<StateType, StateType> StateChanged; //Next State가 Dead라면 GameFlow 및 UI 처리
 

@@ -3,33 +3,35 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(CharacterController))]
-[RequireComponent(typeof(Looty))]
 public class LootyMove : MonoBehaviour
 {
     private CharacterController _characterController;
     private Looty _looty;
-
-    private bool _canMove;
+    private LootyStateMachine _lootyStateMachine;
 
     private bool _isMoving;
 
     private FacingDirection _currentFacingDirection;
+    public FacingDirection CurrentFacingDirection => _currentFacingDirection;
 
     public event Action<FacingDirection> StartMove;
-    public event Action<FacingDirection> ChangedFacingDirection;
+    public event Action<FacingDirection> ChangedFacing;
     public event Action StopMove;
 
     private void Awake()
     {
         _characterController = GetComponent<CharacterController>();
-        _looty = GetComponent<Looty>();
-
-        SetActivationMove(true);
     }
 
     private void Update()
     {
         Move();
+    }
+
+    public void Initialize(Looty looty, LootyStateMachine lootyStateMachine)
+    {
+        _looty = looty;
+        _lootyStateMachine = lootyStateMachine;
     }
 
     private FacingDirection GetDirection(out Vector2 direction)
@@ -64,25 +66,25 @@ public class LootyMove : MonoBehaviour
         return facingDirection;
     }
 
-    public void SetActivationMove(bool activate)
-    {
-        _canMove = activate;
-    }
-
     private void Move()
     {
-        if (!_canMove) return;
+        if (!_lootyStateMachine.CanMove) return;
         //playing 중이 아니거나 장소가 field가 아니라면 불가
 
         FacingDirection facingDirection = GetDirection(out Vector2 direction);
         if (direction.sqrMagnitude <= 0.01f)
         {
             if (!_isMoving) return;
+            if (!_lootyStateMachine.TryChangeState(StateType.Idle)
+                && _lootyStateMachine.CurrentState != StateType.Idle) return;
 
             _isMoving = false;
             StopMove?.Invoke();
             return;
         }
+
+        if (!_lootyStateMachine.TryChangeState(StateType.Moving)
+            && _lootyStateMachine.CurrentState != StateType.Moving) return;
 
         if (!_isMoving)
         {
@@ -92,7 +94,7 @@ public class LootyMove : MonoBehaviour
 
         if (_currentFacingDirection != facingDirection)
         {
-            ChangedFacingDirection?.Invoke(facingDirection);
+            ChangedFacing?.Invoke(facingDirection);
             _currentFacingDirection = facingDirection;
         }
 

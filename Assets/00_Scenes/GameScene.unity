@@ -131,9 +131,13 @@ GameObject:
   - component: {fileID: 439390043}
   - component: {fileID: 439390042}
   - component: {fileID: 439390047}
+  - component: {fileID: 439390051}
   - component: {fileID: 439390046}
   - component: {fileID: 439390045}
+  - component: {fileID: 439390050}
+  - component: {fileID: 439390049}
   - component: {fileID: 439390048}
+  - component: {fileID: 439390052}
   m_Layer: 6
   m_Name: Looty
   m_TagString: Untagged
@@ -265,7 +269,7 @@ MonoBehaviour:
     CurrentHealth: 0
     MaxHealth: 100
     AttackPower: 1
-    MoveSpeed: 2.2
+    MoveSpeed: 3
 --- !u!143 &439390047
 CharacterController:
   m_ObjectHideFlags: 0
@@ -312,6 +316,58 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2, y: 2, z: 0.2}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &439390049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439390041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0a17645654a6a44aa9f0d003a36ab28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootyStateMahcine
+--- !u!114 &439390050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439390041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6f422106eda4844a62badbc769331fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootyAnimation
+--- !u!114 &439390051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439390041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eccbe5486dd64deea452fca29a33a7aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootyController
+--- !u!114 &439390052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439390041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621390ce8649c8349adc72c8782aabbc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootyAttack
+  _targetLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  _radius: 1.5
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -460,6 +516,10 @@ GameObject:
   - component: {fileID: 530088073}
   - component: {fileID: 530088072}
   - component: {fileID: 530088071}
+  - component: {fileID: 530088076}
+  - component: {fileID: 530088075}
+  - component: {fileID: 530088074}
+  - component: {fileID: 530088077}
   m_Layer: 7
   m_Name: Mamong
   m_TagString: Untagged
@@ -563,6 +623,90 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &530088074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530088070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8a035ce1cf749c4182430b638a94ce9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitTextSpawner
+  _hitTextPrefab: {fileID: 9033990286797465681, guid: 19443d8d802f83f40a26b2da85c19f59, type: 3}
+  _message: "\uD1A1"
+--- !u!114 &530088075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530088070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bfebab709addc4fa8eb415244ef4b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MamongHitAnimation
+--- !u!114 &530088076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530088070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce70ef3574fae2647bc7e72fbdb74f5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Mamong
+--- !u!61 &530088077
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530088070}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 2.56, y: 2.56}
+    newSize: {x: 2.56, y: 2.56}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.6, y: 1.6}
+  m_EdgeRadius: 0
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,10 +1,10 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Looty))]
 [RequireComponent(typeof(Animator))]
 public class LootyAnimation : MonoBehaviour
 {
     private Looty _looty;
+    private LootyMove _move;
 
     private const string BaseLayerName = "Base Layer";
     private Animator _animator;
@@ -16,16 +16,11 @@ public class LootyAnimation : MonoBehaviour
     private LootyMotion _lastMotion;
     private bool _hasPlayed;
     private bool _isDead;
-    [SerializeField] private float _recoilDistance = 0.045f;
-    [SerializeField] private float _recoilAngle = 16f;
-    [SerializeField] private float _recoilDuration = 0.08f;
-    private int _recoilShotSequence;
-    private float _recoilStartedAt = float.NegativeInfinity;
-    private bool _recoilApplied;
 
     private void Awake()
     {
         _looty = GetComponent<Looty>();
+        _move = GetComponent<LootyMove>();
 
         _animator = GetComponent<Animator>();
         _animator.applyRootMotion = false;
@@ -44,9 +39,39 @@ public class LootyAnimation : MonoBehaviour
         _hasPlayed = false;
     }
 
+    public void Initialize(Looty looty, LootyMove move)
+    {
+        _looty = looty;
+        _move = move;
+
+        SetAnimationEvent();
+    }
+
+    private void SetAnimationEvent()
+    {
+        _move.StartMove += StartMove;
+        _move.StopMove += StopMove;
+        _move.ChangedFacing += ChangedFacing;
+    }
+
     public void BeginInteraction()
     {
         _hasPlayed = false;
+    }
+
+    private void StartMove(FacingDirection facing)
+    {
+        Refresh(StateType.Moving, facing, false);
+    }
+
+    private void StopMove()
+    {
+        Refresh(StateType.Idle, _move.CurrentFacingDirection, false);
+    }
+
+    private void ChangedFacing(FacingDirection facing)
+    {
+        Refresh(StateType.Moving, facing, false);
     }
 
     public void Refresh(StateType state, FacingDirection facing, bool isAttacking)
