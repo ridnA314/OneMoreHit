@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 896dfc1524da578409942e724317b4e8, type: 3}
+  m_Name: RivetSpeechTable
+  m_EditorClassIdentifier: Assembly-CSharp::RivetSpeechTableSO
+  _entries:
+  - Situation: 0
+    Lines:
+    - "\uC190 \uB9DB \uC548 \uB098\uC9C0?\n\uB0B4\uAC00 \uC190\uBD10 \uC904\uAE4C?"
+    - "\uC5B4\uC11C \uC640!\n\uBB50\uBD80\uD130 \uB450\uB4E4\uACA8 \uC904\uAE4C?"
+  - Situation: 1
+    Lines:
+    - "\uC5B4\uC11C \uC640!\n\uAD6C\uACBD\uC740 \uACF5\uC9DC\uC57C."
+    - "\uACE8\uB4DC \uC880 \uBAA8\uC544 \uC624\uBA74\n\uB05D\uB0B4\uC8FC\uAC8C \uB9CC\uB4E4\uC5B4
+      \uC904\uAC8C!"
+  - Situation: 2
+    Lines:
+    - "\uAE61! \uAE61!\n\uD6E8\uC52C \uBB35\uC9C1\uD574\uC84C\uC9C0?"
+    - "\uC88B\uC558\uC5B4,\n\uBC14\uB85C \uC368 \uBD10!"
+    - "\uC774 \uB9DB\uC5D0\n\uB300\uC7A5\uC7A5\uC774 \uD55C\uB2E4\uB2C8\uAE4C!"
+  - Situation: 3
+    Lines:
+    - "\uC644\uBCBD\uD574!\n\uC774\uC81C \uB2E4\uC74C \uB2E8\uACC4\uB3C4 \uB9CC\uB4E4
+      \uC218 \uC788\uC5B4."
+    - "\uC774 \uB2E8\uACC4\uB294 \uB05D!\n\uB354 \uC88B\uC740 \uAC78 \uB9CC\uB4E4\uC5B4
+      \uBCFC\uAE4C?"
+  - Situation: 4
+    Lines:
+    - "\uC804\uBD80 \uB05D\uB0C8\uC5B4!\n\uC774\uC81C \uB9C8\uC655\uB3C4 \uC548 \uBB34\uC12D\uACA0\uB294\uAC78?"
+  - Situation: 5
+    Lines:
+    - "\uC74C... \uACE8\uB4DC\uAC00\n\uC870\uAE08 \uBAA8\uC790\uB780\uB370?"
+    - "\uC678\uC0C1\uC740 \uC548 \uB3FC!"
+  - Situation: 6
+    Lines:
+    - "\uC544\uC58F!"
+    - "\uBA38\uB9AC\uB294 \uB54C\uB9AC\uC9C0 \uB9C8!"
+    - "\uB09C \uB9C8\uBABD\uC774 \uC544\uB2C8\uB77C\uACE0!"
+  - Situation: 7
+    Lines:
+    - "\uC544\uC9C1\uC740 \uBABB \uB9CC\uB4E4\uC5B4!\n\uC870\uAC74\uBD80\uD130 \uCC44\uC6CC
+      \uC640."
+    - "\uC21C\uC11C\uAC00 \uC788\uB294 \uBC95\uC774\uC57C.\n\uC55E \uB2E8\uACC4\uBD80\uD130
+      \uB05D\uB0B4\uC790!"
