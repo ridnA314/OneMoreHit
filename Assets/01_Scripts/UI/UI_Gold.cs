@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class UI_Gold : MonoBehaviour
 {
-    [SerializeField] private CurrencyManager _wallet;
     [SerializeField] private TextMeshProUGUI _goldText;
 
     // 이 값부터는 단위를 붙여 줄여 쓴다
@@ -14,18 +13,18 @@ public class UI_Gold : MonoBehaviour
 
     private void OnEnable()
     {
-        _wallet.Changed += Refresh;
+        CurrencyManager.Instance.Changed += Refresh;
         Refresh();
     }
 
     private void OnDisable()
     {
-        _wallet.Changed -= Refresh;
+        CurrencyManager.Instance.Changed -= Refresh;
     }
 
     private void Refresh()
     {
-        _goldText.text = Format(_wallet.Gold);
+        _goldText.text = Format(CurrencyManager.Instance.Gold);
     }
 
     private static string Format(long gold)
