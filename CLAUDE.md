@@ -26,6 +26,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `.gitignore` 하단의 재배포 비허용 에셋 예시 경로는 `/Assets/99.ThirdParty/...`(점)인데 실제 폴더는 `99_ThirdParty`(밑줄)이다. 이 목록에 경로를 추가할 때는 실제 폴더명을 써야 한다.
 - 빈 폴더도 `.meta` 파일은 git에 커밋되어 있다.
 
+## 스크립트 구조
+
+`Assets/01_Scripts/`는 InGame과 OutGame을 구분한다. 새 스크립트도 이 기준에 맞춰 넣는다.
+
+- `InGame/`: 필드에서 플레이하는 동안의 로직(Looty, Mamong, 보따리, 아이템, 골드, 게임 흐름).
+- `OutGame/`: 필드 밖에서 성장시키는 로직(강화).
+- `UI/InGame/`: HUD. `UI/OutGame/`: 강화 화면 같은 메뉴 화면.
+- `Core/`: 양쪽에서 함께 쓰는 기반 코드.
+
 ## 씬
 
 - 유일한 게임 씬: `Assets/00_Scenes/GameScene.unity`. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `Canvas` 아래 `Text (TMP)`, `EventSystem`.
