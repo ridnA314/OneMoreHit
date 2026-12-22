@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BundleSpriteTableSO
   _entries:
   - Grade: 0
-    Sprite: {fileID: 21300000, guid: eba9d766182e74b4c9b54d2c8823e43a, type: 3}
+    Sprite: {fileID: -4110910455487634542, guid: 566929dc745db2d40b3e1bfdc32f1bc7, type: 3}
   - Grade: 1
-    Sprite: {fileID: 21300000, guid: c1208e7e450ea1844b610ae11b672b42, type: 3}
+    Sprite: {fileID: 1600325564595637049, guid: 1cbc0ced0d778024980ec23dddb5d0ad, type: 3}
   - Grade: 2
-    Sprite: {fileID: 21300000, guid: 79887310576223343a12073f96beaeb4, type: 3}
+    Sprite: {fileID: -177321373517274402, guid: d027bc3756a23cd46873fcc5719ce0d4, type: 3}
   - Grade: 3
-    Sprite: {fileID: 21300000, guid: 166928fed120743448e6b1b1145fef0e, type: 3}
+    Sprite: {fileID: -2832915915822173577, guid: 5a3bf75d1dc1ad04a8bd9997c4af65f3, type: 3}
   - Grade: 4
-    Sprite: {fileID: 21300000, guid: 7b7b7861bccc4c3489ab6146056a11af, type: 3}
+    Sprite: {fileID: -9018935985017975992, guid: 50b4dea18df990143981941804f2e6cd, type: 3}

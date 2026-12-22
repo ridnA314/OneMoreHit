@@ -1,0 +1,502 @@
+fileFormatVersion: 2
+guid: 14db67b311d77214787d296234d2df27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6114007250982922427
+    second: OneMoreHit_Blacksmith_Tap_6x_0
+  - first:
+      213: -8626580330102499328
+    second: OneMoreHit_Blacksmith_Tap_6x_1
+  - first:
+      213: -951352382668325740
+    second: OneMoreHit_Blacksmith_Tap_6x_2
+  - first:
+      213: 7787945955269150068
+    second: OneMoreHit_Blacksmith_Tap_6x_3
+  - first:
+      213: 2622136231002157273
+    second: OneMoreHit_Blacksmith_Tap_6x_4
+  - first:
+      213: -4745789525167619289
+    second: OneMoreHit_Blacksmith_Tap_6x_5
+  - first:
+      213: -2869183926320595591
+    second: OneMoreHit_Blacksmith_Tap_6x_6
+  - first:
+      213: -4703198857278823658
+    second: OneMoreHit_Blacksmith_Tap_6x_7
+  - first:
+      213: 1800226453039278702
+    second: OneMoreHit_Blacksmith_Tap_6x_8
+  - first:
+      213: -1551610614931045836
+    second: OneMoreHit_Blacksmith_Tap_6x_9
+  - first:
+      213: -7610673639422844753
+    second: OneMoreHit_Blacksmith_Tap_6x_10
+  - first:
+      213: -5769562993955279421
+    second: OneMoreHit_Blacksmith_Tap_6x_11
+  - first:
+      213: 7749574095834293551
+    second: OneMoreHit_Blacksmith_Tap_6x_12
+  - first:
+      213: -6644788820537629051
+    second: OneMoreHit_Blacksmith_Tap_6x_13
+  - first:
+      213: 5474689713831150789
+    second: OneMoreHit_Blacksmith_Tap_6x_14
+  - first:
+      213: 7615586973381358990
+    second: OneMoreHit_Blacksmith_Tap_6x_15
+  - first:
+      213: -2165025824647757718
+    second: OneMoreHit_Blacksmith_Tap_6x_16
+  - first:
+      213: 1133810692096093170
+    second: OneMoreHit_Blacksmith_Tap_6x_17
+  - first:
+      213: 7455796756022854135
+    second: OneMoreHit_Blacksmith_Tap_6x_18
+  - first:
+      213: 4769113273267105488
+    second: OneMoreHit_Blacksmith_Tap_6x_19
+  - first:
+      213: -3412966817583376207
+    second: OneMoreHit_Blacksmith_Tap_6x_20
+  - first:
+      213: -3275983877975776398
+    second: OneMoreHit_Blacksmith_Tap_6x_21
+  - first:
+      213: -6781059362791358546
+    second: OneMoreHit_Blacksmith_Tap_6x_22
+  - first:
+      213: 5672854212743576185
+    second: OneMoreHit_Blacksmith_Tap_6x_23
+  - first:
+      213: -5348313297093505289
+    second: OneMoreHit_Blacksmith_Tap_6x_24
+  - first:
+      213: -3236237170807333852
+    second: OneMoreHit_Blacksmith_Tap_6x_25
+  - first:
+      213: -6511060626055846338
+    second: OneMoreHit_Blacksmith_Tap_6x_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8effc833159d450800000000000000
+      internalID: 6114007250982922427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0085ed535ea384880800000000000000
+      internalID: -8626580330102499328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_2
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c35d66c0e1cc2f0800000000000000
+      internalID: -951352382668325740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_3
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47502c18597541c60800000000000000
+      internalID: 7787945955269150068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0b0996203b36420800000000000000
+      internalID: 2622136231002157273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_5
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7234d953291932eb0800000000000000
+      internalID: -4745789525167619289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d766cab6c9e28d0800000000000000
+      internalID: -2869183926320595591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_7
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6136fd3de81eabeb0800000000000000
+      internalID: -4703198857278823658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6aeaa8cb60bbf810800000000000000
+      internalID: 1800226453039278702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4324f43dd52977ae0800000000000000
+      internalID: -1551610614931045836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_10
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0a5c4e5a4716690800000000000000
+      internalID: -7610673639422844753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OneMoreHit_Blacksmith_Tap_6x_11
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd6e0486056eefa0800000000000000
+      internalID: -5769562993955279421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2f1c7f70ccc374a469a342e8e4a1a6c7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":768.0,"y":768.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      OneMoreHit_Blacksmith_Tap_6x_0: 6114007250982922427
+      OneMoreHit_Blacksmith_Tap_6x_1: -8626580330102499328
+      OneMoreHit_Blacksmith_Tap_6x_10: -7610673639422844753
+      OneMoreHit_Blacksmith_Tap_6x_11: -5769562993955279421
+      OneMoreHit_Blacksmith_Tap_6x_2: -951352382668325740
+      OneMoreHit_Blacksmith_Tap_6x_3: 7787945955269150068
+      OneMoreHit_Blacksmith_Tap_6x_4: 2622136231002157273
+      OneMoreHit_Blacksmith_Tap_6x_5: -4745789525167619289
+      OneMoreHit_Blacksmith_Tap_6x_6: -2869183926320595591
+      OneMoreHit_Blacksmith_Tap_6x_7: -4703198857278823658
+      OneMoreHit_Blacksmith_Tap_6x_8: 1800226453039278702
+      OneMoreHit_Blacksmith_Tap_6x_9: -1551610614931045836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
