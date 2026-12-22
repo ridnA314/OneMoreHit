@@ -1,0 +1,48 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## 프로젝트 개요
+
+- Unity 프로젝트 `OneMoreHit` (`ProjectSettings/ProjectSettings.asset`의 productName).
+- 에디터 버전: **Unity 6000.3.22f1** (`ProjectSettings/ProjectVersion.txt`).
+- 렌더 파이프라인: URP 2D (`Assets/Settings/UniversalRP.asset`, `Assets/Settings/Renderer2D.asset`, `com.unity.render-pipelines.universal` 17.3.0).
+- 입력: `activeInputHandler: 1` → 새 Input System 패키지(`com.unity.inputsystem` 1.20.0)만 사용. 프로젝트 전역 액션 에셋은 `Assets/Settings/InputSystem_Actions.inputactions`이며 `Player`(Move, Look, Attack, Interact, Crouch, Jump, Previous, Next, Sprint)와 `UI` 맵이 있다.
+- UI 텍스트: TextMesh Pro. TMP 에셋은 `Assets/99_ThirdParty/TextMesh Pro/`에 있다.
+- 기본 해상도 설정: 1920×1080.
+
+## 빌드 · 린트 · 테스트
+
+- 저장소에 빌드, 린트, 테스트용 스크립트나 설정이 없다. C# 스크립트도 아직 없다(`Assets/01_Scripts/`는 비어 있음).
+- `com.unity.test-framework` 1.6.0이 manifest에 들어 있지만 테스트 어셈블리(asmdef)나 테스트 코드는 없다.
+- `.gitignore`에 `/Tools/Lint/obj/`, `/Tools/Lint/bin/`이 있으나 `Tools/Lint/` 디렉터리는 저장소에 없다.
+- `*.csproj`, `*.sln`은 Unity가 생성하는 파일이고 git에서 제외된다.
+
+## 에셋 구조
+
+`Assets/` 최상위 폴더는 번호 접두사를 쓴다: `00_Scenes`, `01_Scripts`, `02_Prefabs`, `03_Sprites`, `04_Animations`, `05_Audio`, `06_Font`, `06_Fonts`, `99_ThirdParty`, 그리고 URP/Input 설정용 `Settings`.
+
+- `06_Font`와 `06_Fonts`가 둘 다 있고 둘 다 비어 있다. 어느 쪽을 쓸지는 정해지지 않았으므로 임의로 정하지 말고 사용자에게 확인할 것.
+- `.gitignore` 하단의 재배포 비허용 에셋 예시 경로는 `/Assets/99.ThirdParty/...`(점)인데 실제 폴더는 `99_ThirdParty`(밑줄)이다. 이 목록에 경로를 추가할 때는 실제 폴더명을 써야 한다.
+- 빈 폴더도 `.meta` 파일은 git에 커밋되어 있다.
+
+## 씬
+
+- 유일한 게임 씬: `Assets/00_Scenes/GameScene.unity`. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `Canvas` 아래 `Text (TMP)`, `EventSystem`.
+- **주의:** `ProjectSettings/EditorBuildSettings.asset`은 아직 삭제된 `Assets/Scenes/SampleScene.unity`(guid `8c9cfa26...`)를 가리키고 있다. `GameScene`(guid `e9e2eaca...`)은 Build Settings에 등록되어 있지 않다.
+
+## 캐릭터 · 애니메이션
+
+| 오브젝트 | 스프라이트 시트 (`03_Sprites`) | 컨트롤러 (`04_Animations`) | 클립 |
+|---|---|---|---|
+| Looty | `hero_idle_4dir`, `hero_walk_4dir`, `hero_attack_4dir` | `Looty/Looty.controller` | `Looty{Idle,Walk,Attack}{U,D,L,R}` (12개) |
+| Mamong | `chibi_demon_idle`, `chibi_demon_hit`, `chibi_demon_cry` | `Mamong/Mamong.controller` | `Mamong{Idle,Hit,Cry}` |
+
+- 스프라이트는 모두 Multiple 모드(`spriteMode: 2`)로 슬라이스되어 있고 PPU 100이다.
+- 두 Animator Controller 모두 **파라미터와 트랜지션이 하나도 없다**. 상태만 있고 기본 상태는 `LootyIdleL`, `MamongIdle`이다. 상태 전환 로직은 아직 구현되지 않았다.
+
+## Git
+
+- `.gitattributes`: `* text=auto`(LF 정규화).
+- `Library/`, `Temp/`, `Obj/`, `Logs/`, `UserSettings/`, `Build(s)/`, `.idea/`, `.vscode/`는 무시된다.
+- 지금까지의 커밋은 `Initial commit`, `asset: import base assets` 두 개뿐이다.
