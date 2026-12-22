@@ -45,4 +45,5 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - `.gitattributes`: `* text=auto`(LF 정규화).
 - `Library/`, `Temp/`, `Obj/`, `Logs/`, `UserSettings/`, `Build(s)/`, `.idea/`, `.vscode/`는 무시된다.
+- 커밋 메시지와 PR 본문에 Claude를 협력자로 표시하지 않는다. `Co-Authored-By: Claude ...`, `Generated with Claude Code` 같은 문구를 넣지 말 것.
 - 지금까지의 커밋은 `Initial commit`, `asset: import base assets` 두 개뿐이다.
