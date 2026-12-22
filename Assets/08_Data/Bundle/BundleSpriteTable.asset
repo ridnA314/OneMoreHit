@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fb1f74316f6dae4e911265c837586bb, type: 3}
+  m_Name: BundleSpriteTable
+  m_EditorClassIdentifier: Assembly-CSharp::BundleSpriteTableSO
+  _entries:
+  - Grade: 0
+    Sprite: {fileID: 21300000, guid: eba9d766182e74b4c9b54d2c8823e43a, type: 3}
+  - Grade: 1
+    Sprite: {fileID: 21300000, guid: c1208e7e450ea1844b610ae11b672b42, type: 3}
+  - Grade: 2
+    Sprite: {fileID: 21300000, guid: 79887310576223343a12073f96beaeb4, type: 3}
+  - Grade: 3
+    Sprite: {fileID: 21300000, guid: 166928fed120743448e6b1b1145fef0e, type: 3}
+  - Grade: 4
+    Sprite: {fileID: 21300000, guid: 7b7b7861bccc4c3489ab6146056a11af, type: 3}
