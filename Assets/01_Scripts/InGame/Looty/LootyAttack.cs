@@ -33,7 +33,9 @@ public class LootyAttack : MonoBehaviour
         if (_camera == null) return;
 
         Pointer pointer = Pointer.current;
-        if (pointer == null || !pointer.press.wasReleasedThisFrame)
+        Keyboard keyboard = Keyboard.current;
+        if ((pointer == null || !pointer.press.wasReleasedThisFrame)
+            && (keyboard == null || !keyboard.spaceKey.wasReleasedThisFrame))
         {
             return;
         }
