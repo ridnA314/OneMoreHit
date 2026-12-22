@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -13,6 +14,8 @@ public class ItemSpawner : MonoBehaviour
     [SerializeField] private float _spawnDelay = 0.26f;
 
     private IItemTable _itemTable;
+
+    public event Action<Item> Spawned;
 
     private void Awake()
     {
@@ -66,5 +69,6 @@ public class ItemSpawner : MonoBehaviour
 
         Item item = Instantiate(_itemPrefab, position, Quaternion.identity);
         item.Initialize(data, sprite);
+        Spawned?.Invoke(item);
     }
 }

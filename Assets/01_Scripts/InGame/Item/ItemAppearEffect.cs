@@ -34,4 +34,10 @@ public class ItemAppearEffect : MonoBehaviour
             : _floatHeight * Mathf.Sin((_elapsed - _duration) * _floatSpeed);
         _visual.localPosition = _restPosition + Vector3.up * height;
     }
+
+    public void Finish()
+    {
+        _visual.localScale = Vector3.one;
+        enabled = false;
+    }
 }

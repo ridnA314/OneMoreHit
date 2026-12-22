@@ -331,6 +331,7 @@ GameObject:
   - component: {fileID: 6141512014453492463}
   - component: {fileID: 7858990945158098179}
   - component: {fileID: 3916870352252742851}
+  - component: {fileID: 2412521561419565538}
   m_Layer: 0
   m_Name: Item
   m_TagString: Untagged
@@ -432,3 +433,19 @@ MonoBehaviour:
   _riseHeight: 1
   _floatHeight: 0.06
   _floatSpeed: 3
+--- !u!114 &2412521561419565538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7391285739183583299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbd98b1f1958e3b49ac7e23111da58e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSellEffect
+  _spriteRenderer: {fileID: 3321564006868569423}
+  _text: {fileID: 7324605649004243635}
+  _duration: 0.7
+  _riseHeight: 0.7

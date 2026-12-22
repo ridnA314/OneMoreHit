@@ -2,8 +2,9 @@ using System;
 using TMPro;
 using UnityEngine;
 
-// 보따리에서 나와 필드에 떠 있는 아이템 하나
-public class Item : MonoBehaviour
+// 보따리에서 나와 필드에 떠 있는 아이템 하나. 클릭하면 한 번만 팔린다
+[RequireComponent(typeof(Collider2D))]
+public class Item : MonoBehaviour, IClickable
 {
     [Serializable]
     private struct GradeColor
@@ -16,7 +17,11 @@ public class Item : MonoBehaviour
     [SerializeField] private TextMeshPro _nameText;
     [SerializeField] private GradeColor[] _nameColors;
 
+    private bool _isSold;
+
     public ItemData Data { get; private set; }
+
+    public event Action<Item> Sold;
 
     public void Initialize(ItemData data, Sprite sprite)
     {
@@ -30,5 +35,19 @@ public class Item : MonoBehaviour
         {
             if (nameColor.Grade == data.Grade) _nameText.color = nameColor.Color;
         }
+    }
+
+    public void Click()
+    {
+        Sell();
+    }
+
+    public void Sell()
+    {
+        // 사라지는 동안의 클릭도 아이템이 받아 두어 공격으로 넘어가지 않게 한다
+        if (_isSold) return;
+
+        _isSold = true;
+        Sold?.Invoke(this);
     }
 }
