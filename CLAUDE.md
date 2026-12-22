@@ -13,16 +13,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 빌드 · 린트 · 테스트
 
-- 저장소에 빌드, 린트, 테스트용 스크립트나 설정이 없다. C# 스크립트도 아직 없다(`Assets/01_Scripts/`는 비어 있음).
+- 빌드용 스크립트는 없다. 린트는 `dotnet format Tools/Lint/Lint.csproj --verify-no-changes --severity warn`으로 돌리며, 규칙은 `.editorconfig`에 있고 `Assets/01_Scripts/`에만 적용된다.
 - `com.unity.test-framework` 1.6.0이 manifest에 들어 있지만 테스트 어셈블리(asmdef)나 테스트 코드는 없다.
-- `.gitignore`에 `/Tools/Lint/obj/`, `/Tools/Lint/bin/`이 있으나 `Tools/Lint/` 디렉터리는 저장소에 없다.
+- `Tools/Lint/Lint.csproj`는 린트 전용이라 빌드에 쓰지 않는다. `*.csproj` 무시 규칙의 예외로 커밋되어 있고, `Tools/Lint/obj/`와 `Tools/Lint/bin/`은 무시된다.
 - `*.csproj`, `*.sln`은 Unity가 생성하는 파일이고 git에서 제외된다.
 
 ## 에셋 구조
 
 `Assets/` 최상위 폴더는 번호 접두사를 쓴다: `00_Scenes`, `01_Scripts`, `02_Prefabs`, `03_Sprites`, `04_Animations`, `05_Audio`, `06_Font`, `06_Fonts`, `99_ThirdParty`, 그리고 URP/Input 설정용 `Settings`.
 
-- `06_Font`와 `06_Fonts`가 둘 다 있고 둘 다 비어 있다. 어느 쪽을 쓸지는 정해지지 않았으므로 임의로 정하지 말고 사용자에게 확인할 것.
+- 폰트는 `06_Fonts`에 있다(`MamongPop-Regular` TTF와 TMP 폰트 에셋). 이름이 비슷한 `06_Font`는 비어 있으므로 쓰지 않는다.
 - `.gitignore` 하단의 재배포 비허용 에셋 예시 경로는 `/Assets/99.ThirdParty/...`(점)인데 실제 폴더는 `99_ThirdParty`(밑줄)이다. 이 목록에 경로를 추가할 때는 실제 폴더명을 써야 한다.
 - 빈 폴더도 `.meta` 파일은 git에 커밋되어 있다.
 
@@ -57,4 +57,4 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `.gitattributes`: `* text=auto`(LF 정규화).
 - `Library/`, `Temp/`, `Obj/`, `Logs/`, `UserSettings/`, `Build(s)/`, `.idea/`, `.vscode/`는 무시된다.
 - 커밋 메시지와 PR 본문에 Claude를 협력자로 표시하지 않는다. `Co-Authored-By: Claude ...`, `Generated with Claude Code` 같은 문구를 넣지 말 것.
-- 지금까지의 커밋은 `Initial commit`, `asset: import base assets` 두 개뿐이다.
+- 커밋 메시지는 `type: 설명` 형식으로 쓴다(`feat`, `fix`, `asset`, `chore`, `docs`, `refactor` 등). 허용하는 type은 `.husky/commit-msg`에 있다.
