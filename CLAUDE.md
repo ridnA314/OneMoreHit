@@ -31,14 +31,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 `Assets/01_Scripts/`는 InGame과 OutGame을 구분한다. 새 스크립트도 이 기준에 맞춰 넣는다.
 
 - `InGame/`: 필드에서 플레이하는 동안의 로직(Looty, Mamong, 보따리, 아이템, 골드, 게임 흐름).
-- `OutGame/`: 필드 밖에서 성장시키는 로직(강화).
-- `UI/InGame/`: HUD. `UI/OutGame/`: 강화 화면 같은 메뉴 화면.
+- `OutGame/`: 필드 밖의 로직(강화, 계정, 타이틀). 인증은 `IAuthService` 뒤에 두고 `AccountManager`로만 쓴다. 지금은 `LocalAuthService`이고, 서버를 붙일 때 `SetAuthService`로 교체한다.
+- `UI/InGame/`: HUD. `UI/OutGame/`: 강화, 로그인 화면 같은 메뉴 화면.
 - `Core/`: 양쪽에서 함께 쓰는 기반 코드.
 
 ## 씬
 
-- 유일한 게임 씬: `Assets/00_Scenes/GameScene.unity`. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `Canvas` 아래 `Text (TMP)`, `EventSystem`.
-- **주의:** `ProjectSettings/EditorBuildSettings.asset`은 아직 삭제된 `Assets/Scenes/SampleScene.unity`(guid `8c9cfa26...`)를 가리키고 있다. `GameScene`(guid `e9e2eaca...`)은 Build Settings에 등록되어 있지 않다.
+- Build Settings에는 `TitleScene`(0번), `GameScene`(1번) 순서로 들어 있어 게임은 타이틀에서 시작한다. 씬을 추가하면 여기에도 등록한다.
+- `Assets/00_Scenes/TitleScene.unity`: 타이틀과 로그인. `TitleBackground`(움직이는 배경 레이어 22개), `---Manager---` 아래 `AccountManager`, `---UI---/Canvas` 아래 `UI_TitleLogo`와 `UI_AuthScreen` 프리팹이 있다. 로그인하면 `GameScene`으로 넘어간다.
+- `Assets/00_Scenes/GameScene.unity`: 플레이 씬. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `EventSystem`이 있고, 매니저는 `---Manager---`, UI는 `---UI---` 아래에 둔다.
+- `AccountManager`는 씬이 바뀌어도 남는다. `GameScene`을 바로 재생하면 없으므로 `Instance`가 `null`일 수 있다.
 
 ## 캐릭터 · 애니메이션
 
