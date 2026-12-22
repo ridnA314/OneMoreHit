@@ -434,10 +434,10 @@ RectTransform:
   - {fileID: 985335387}
   m_Father: {fileID: 1900053509}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 240, y: 0}
+  m_SizeDelta: {x: 380, y: 96}
   m_Pivot: {x: 1, y: 1}
 --- !u!114 &384842292
 MonoBehaviour:
@@ -764,6 +764,7 @@ Transform:
   m_Children:
   - {fileID: 1881042537}
   - {fileID: 1903287373}
+  - {fileID: 1728315520}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &502323896
@@ -1837,6 +1838,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 675444044}
+  - component: {fileID: 675444045}
   m_Layer: 5
   m_Name: UI_UpgradeCount
   m_TagString: Untagged
@@ -1860,11 +1862,24 @@ RectTransform:
   - {fileID: 815403183}
   m_Father: {fileID: 1900053509}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 240, y: -96}
+  m_SizeDelta: {x: 380, y: 96}
   m_Pivot: {x: 1, y: 1}
+--- !u!114 &675444045
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675444043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b86dafd2e64c7c04989b0d9f3ba78e69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_UpgradeCount
+  _countText: {fileID: 584375480}
 --- !u!1 &698521838
 GameObject:
   m_ObjectHideFlags: 0
@@ -1974,10 +1989,10 @@ RectTransform:
   - {fileID: 160440656}
   m_Father: {fileID: 1006161000}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 254, y: -50}
+  m_SizeDelta: {x: 408, y: 132}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &740376634
 MonoBehaviour:
@@ -2061,6 +2076,51 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 740376632}
   m_CullTransparentMesh: 1
+--- !u!1 &771201168
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 771201169}
+  - component: {fileID: 771201170}
+  m_Layer: 0
+  m_Name: UpgradeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &771201169
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771201168}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 918692781}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &771201170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771201168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a731535e15f174940bca43be7fb3f7bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeManager
+  _localSpecTable: {fileID: 11400000, guid: 807ef8ec50927c14699a559487b332c8, type: 2}
 --- !u!1 &809246256
 GameObject:
   m_ObjectHideFlags: 0
@@ -2428,10 +2488,10 @@ RectTransform:
   - {fileID: 809246257}
   m_Father: {fileID: 1006161000}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: -154, y: -50}
+  m_SizeDelta: {x: 408, y: 132}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &870979854
 MonoBehaviour:
@@ -2476,7 +2536,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 870979855}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1728315521}
+        m_TargetAssemblyTypeName: UI_UpgradeScreen, Assembly-CSharp
+        m_MethodName: Open
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &870979855
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2550,6 +2622,7 @@ Transform:
   - {fileID: 1691552499}
   - {fileID: 814439802}
   - {fileID: 342767685}
+  - {fileID: 771201169}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &947149034
@@ -2936,10 +3009,10 @@ RectTransform:
   - {fileID: 816887885}
   m_Father: {fileID: 1900053509}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 240, y: -192}
+  m_SizeDelta: {x: 380, y: 96}
   m_Pivot: {x: 1, y: 1}
 --- !u!1 &1128736573
 GameObject:
@@ -4023,10 +4096,10 @@ RectTransform:
   - {fileID: 1282583032}
   m_Father: {fileID: 1900053509}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 240, y: -288}
+  m_SizeDelta: {x: 380, y: 96}
   m_Pivot: {x: 1, y: 1}
 --- !u!114 &1720089331
 MonoBehaviour:
@@ -4192,6 +4265,119 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI_GameTimer
   _timerText: {fileID: 1725451750}
+--- !u!1001 &1728315519
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 454294592}
+    m_Modifications:
+    - target: {fileID: 5982188238738910084, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_Name
+      value: UI_UpgradeScreen
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+--- !u!224 &1728315520 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 9107911985139833432, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+  m_PrefabInstance: {fileID: 1728315519}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1728315521 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4303440781093327383, guid: 6dec77a8f494e2942a2eefe8760f62b6, type: 3}
+  m_PrefabInstance: {fileID: 1728315519}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd42ae6879921bc4b8a185ca6e9fa3ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_UpgradeScreen
 --- !u!1 &1734631375
 GameObject:
   m_ObjectHideFlags: 0
