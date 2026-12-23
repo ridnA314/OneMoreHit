@@ -6,6 +6,10 @@ using UnityEngine;
 [RequireComponent(typeof(Mawang))]
 public class MawangController : MonoBehaviour
 {
+    // 마왕의 그리는 순서. Looty는 0, Looty의 그림자는 -1이다. 바로 뒤 번호는 마왕 뒤에 떨어진 운석이 쓴다
+    private const int FrontOrder = 2;
+    private const int BackOrder = -2;
+
     [SerializeField] private Looty _looty;
     [SerializeField] private MawangAnimation _animation;
     [SerializeField] private SpriteTint _tint;
@@ -21,7 +25,7 @@ public class MawangController : MonoBehaviour
     // Looty에게 이만큼 다가가면 멈춘다
     [SerializeField] private float _stopDistance = 1.8f;
 
-    // 발끝에서 이 높이까지는 발이 차지하는 자리로 본다. Looty가 여기에 걸치면 Looty를 앞에 그린다
+    // 발끝에서 이 높이까지는 발이 차지하는 자리로 본다. Looty나 운석이 여기에 걸치면 마왕보다 앞에 그린다
     [SerializeField] private float _footDepth = 0.4f;
     [SerializeField] private float _deathDuration = 1.2f;
 
@@ -40,6 +44,7 @@ public class MawangController : MonoBehaviour
     public MawangAnimation Animation => _animation;
     public SpriteTint Tint => _tint;
     public Meteor MeteorPrefab => _meteorPrefab;
+    public SpriteRenderer SpriteRenderer => _spriteRenderer;
     public float DeathDuration => _deathDuration;
 
     // 스프라이트의 배율. 그림에서 잰 거리에 곱해 쓴다. 맞아서 찌그러진 만큼은 넣지 않는다
@@ -155,6 +160,12 @@ public class MawangController : MonoBehaviour
         return offset.y < 0f ? FacingDirection.South : FacingDirection.North;
     }
 
+    // 바닥의 이 위치가 마왕의 발 뒤로 완전히 넘어갔는지
+    public bool IsBehind(Vector2 groundPosition)
+    {
+        return Position.y + _footDepth < groundPosition.y;
+    }
+
     public float GetDamage(BossPattern pattern)
     {
         return Mawang.AttackPower * pattern.DamageMultiplier;
@@ -203,6 +214,6 @@ public class MawangController : MonoBehaviour
     // 순서를 견주려면 스프라이트의 소팅 레이어가 Looty와 같아야 한다
     private void SortWithLooty()
     {
-        _spriteRenderer.sortingOrder = Position.y + _footDepth < _looty.GroundPosition.y ? 1 : -2;
+        _spriteRenderer.sortingOrder = IsBehind(_looty.GroundPosition) ? FrontOrder : BackOrder;
     }
 }

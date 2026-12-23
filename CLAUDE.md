@@ -72,6 +72,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 방향별로 나뉜 마왕 시트 12장은 `Mawang/MawangPatterns.spriteatlasv2`로 묶어 여백만큼 메모리를 줄인다. 처음 묶거나 플랫폼을 바꾸면 몇 분 걸린다.
 - 크기는 루트의 `localScale`로 조정한다(`Looty`와 `Mamong` 0.8, `Mawang` 프리팹 1.25). 바꾸면 `LootyMove._battleArea`(몸 중심)와 `MawangController._moveArea`(발밑)를 발이 닿는 바닥이 같도록 함께 고친다.
 - 마왕전의 피격 연출은 `MawangHitFeedback`과 `LootyHitFeedback`에서 조정한다. 번쩍임은 `SpriteTint`가 `Settings/Shaders/Sprite-Lit-Flash` 머티리얼로 그린다. 마왕 그림의 위치와 크기는 `Recoil`(밀림)과 `Visual`(뛰는 높이, 배율)이 나눠 쓴다.
+- 마왕전의 앞뒤는 `MawangController.IsBehind()`(발끝에서 `_footDepth` 위로 넘어갔는지)로 정한다. `Looty` 레이어에서 Looty 0, Looty 그림자 -1, 마왕 2 또는 -2, 마왕 그림자 -4이고, 마왕 뒤에 떨어진 운석은 마왕 바로 뒤 번호를 쓴다. 그 밖의 운석은 `Effect` 레이어에서 모두의 앞에 그린다.
 - `Time.timeScale`은 `GameFlowManager`(게임 오버)와 `HitStop`(역경직)만 바꾼다.
 - 마왕의 상태 전환은 Animator가 아니라 `MawangController`가 한다. 패턴을 추가하려면 `BossPatternType`(서버와 DB의 enum 포함)과 `boss_patterns`에 넣고, `MawangPatternState`를 상속한 상태를 `_patternStates`에 등록한다. 때리는 시점은 각 상태에 프레임 번호로 적혀 있다.
 - 두 Animator Controller 모두 **파라미터와 트랜지션이 하나도 없다**. 상태만 있고 기본 상태는 `LootyIdleL`, `MamongIdle`이다. 상태 전환 로직은 아직 구현되지 않았다.

@@ -18,6 +18,6 @@ public class MawangMeteorFallState : MawangPatternState
     protected override void Hit()
     {
         Meteor meteor = Object.Instantiate(Boss.MeteorPrefab, Boss.Looty.GroundPosition, Quaternion.identity);
-        meteor.Fall(Boss.Looty, Boss.GetDamage(Pattern), Pattern.HitRange, () => Boss.PlayImpact(ShakeStrength));
+        meteor.Fall(Boss, Boss.GetDamage(Pattern), Pattern.HitRange, () => Boss.PlayImpact(ShakeStrength));
     }
 }
