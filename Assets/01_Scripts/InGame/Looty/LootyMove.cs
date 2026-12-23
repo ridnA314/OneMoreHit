@@ -62,6 +62,15 @@ public class LootyMove : MonoBehaviour
         transform.position = position;
     }
 
+    // 맞은 방향으로 밀려난다. 밀린 속도는 평소의 가감속으로 잦아든다
+    public void Knockback(Vector2 direction, float speed)
+    {
+        // 바로 머리 위에서 맞으면 바라보던 반대쪽으로 밀려난다
+        if (direction.sqrMagnitude < 0.01f) direction = -_currentFacingDirection.ToVector();
+
+        _rigidbody.linearVelocity = direction.normalized * speed;
+    }
+
     // 다음 물리 프레임에 영역을 벗어나지 않도록 속도를 줄인다
     private void KeepInBattleArea()
     {

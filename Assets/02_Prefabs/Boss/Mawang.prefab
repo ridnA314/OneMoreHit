@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 770017679624889201}
   - component: {fileID: 1386163010259804678}
   - component: {fileID: 1494553842299049280}
+  - component: {fileID: 4709468178585833912}
+  - component: {fileID: 2786404627558033138}
   m_Layer: 8
   m_Name: Mawang
   m_TagString: Untagged
@@ -36,7 +38,7 @@ Transform:
   m_LocalScale: {x: 1.25, y: 1.25, z: 1.25}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 7821462207390824116}
+  - {fileID: 3458726630245306608}
   - {fileID: 3627423755272572893}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -139,8 +141,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteTint
   _spriteRenderer: {fileID: 3771010809218068524}
-  _hitColor: {r: 1, g: 0.45, b: 0.45, a: 1}
-  _hitDuration: 0.15
+  _hitColor: {r: 1, g: 1, b: 1, a: 0.75}
+  _hitDuration: 0.12
   _chargeColor: {r: 1, g: 0.35, b: 0.6, a: 1}
   _chargeBlinkSpeed: 24
 --- !u!114 &770017679624889201
@@ -155,7 +157,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bb1fe0f5cae1cf45853fb316d086fd3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageTextSpawner
-  _textPrefab: {fileID: 4695176826260249706, guid: 04971dbc24598e24a9d576126901183a, type: 3}
+  _textPrefab: {fileID: 6895615117541548785, guid: 04971dbc24598e24a9d576126901183a, type: 3}
+  _area:
+    serializedVersion: 2
+    x: -0.6
+    y: 1.7
+    width: 1.2
+    height: 0.8
+  _color: {r: 1, g: 0.9254902, b: 0.5882353, a: 1}
+  _criticalColor: {r: 1, g: 0.5, b: 0.15, a: 1}
   _criticalScale: 1.6
 --- !u!82 &1386163010259804678
 AudioSource:
@@ -282,6 +292,133 @@ MonoBehaviour:
     height: 4.1
   _stopDistance: 2
   _deathDuration: 1.2
+--- !u!82 &4709468178585833912
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6701172038107658727}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &2786404627558033138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6701172038107658727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b01b67fd66aa33428b63e2ec7dfdf1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MawangHitFeedback
+  _looty: {fileID: 0}
+  _cameraShaker: {fileID: 0}
+  _hitStop: {fileID: 0}
+  _tint: {fileID: 8944983693541565765}
+  _recoil: {fileID: 3124802660386042188}
+  _damageText: {fileID: 770017679624889201}
+  _sparkPrefab: {fileID: 7105978861443638623, guid: 9f8c8866d3d015f45ae87e59fcc7b4d5, type: 3}
+  _audioSource: {fileID: 4709468178585833912}
+  _hitClip: {fileID: 8300000, guid: 3b83f81f5a8f1714b88b7176df3ad65a, type: 3}
+  _flashStrength: 0.4
+  _recoilDistance: 0.08
+  _sparkColor: {r: 1, g: 1, b: 0.75, a: 1}
+  _volume: 0.5
+  _criticalRecoilDistance: 0.2
+  _criticalSparkColor: {r: 1, g: 0.8, b: 0.55, a: 1}
+  _criticalSparkScale: 1.7
+  _criticalShake: 0.14
+  _criticalStop: 0.05
 --- !u!1 &7330698280512898012
 GameObject:
   m_ObjectHideFlags: 0
@@ -314,7 +451,7 @@ Transform:
   m_LocalScale: {x: 2.25, y: 2.25, z: 2.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 3987022194663969760}
+  m_Father: {fileID: 3458726630245306608}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3771010809218068524
 SpriteRenderer:
@@ -342,7 +479,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 86af128284555394487ca53e09572346, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -500,3 +637,50 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &8104859019900461424
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3458726630245306608}
+  - component: {fileID: 3124802660386042188}
+  m_Layer: 0
+  m_Name: Recoil
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3458726630245306608
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8104859019900461424}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7821462207390824116}
+  m_Father: {fileID: 3987022194663969760}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3124802660386042188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8104859019900461424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7738a6d4c387a2b47bd2d6d740f277b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitRecoil
+  _duration: 0.14
+  _squashPerDistance: 0.5

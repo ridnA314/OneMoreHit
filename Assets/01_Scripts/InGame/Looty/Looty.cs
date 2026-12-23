@@ -30,7 +30,9 @@ public class Looty : MonoBehaviour, IHealth
     public Vector2 GroundPosition => transform.TransformPoint(_footCollider.offset);
 
     public event Action HealthChanged;
-    public event Action Damaged;
+
+    // 잃은 체력과 공격이 온 위치
+    public event Action<float, Vector2> Damaged;
     public event Action Died;
 
     private void Awake()
@@ -87,12 +89,14 @@ public class Looty : MonoBehaviour, IHealth
         return isCritical ? AttackPower * (_criticalMultiplier + _criticalDamageBonus) : AttackPower;
     }
 
-    public void TakeDamage(float damage)
+    // source는 공격이 온 위치다. 그 반대쪽으로 밀려난다
+    public void TakeDamage(float damage, Vector2 source)
     {
         if (CurrentHealth <= 0f || !GameFlowManager.Instance.IsPlaying) return;
 
-        SetHealth(CurrentHealth - damage * (1f - _damageReduction));
-        Damaged?.Invoke();
+        damage *= 1f - _damageReduction;
+        SetHealth(CurrentHealth - damage);
+        Damaged?.Invoke(damage, source);
         if (CurrentHealth <= 0f) Died?.Invoke();
     }
 

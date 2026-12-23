@@ -1,29 +1,30 @@
 using System.Globalization;
 using UnityEngine;
 
-// 피격 시 자신의 콜라이더 영역 안 랜덤한 위치에 피해량을 띄운다. 치명타는 크게 띄운다
-[RequireComponent(typeof(Collider2D))]
-public class DamageTextSpawner : MonoBehaviour, IHitReaction
+// 정해 둔 영역의 랜덤한 위치에 피해량을 띄운다. 치명타는 크게 띄운다
+public class DamageTextSpawner : MonoBehaviour
 {
-    [SerializeField] private HitText _textPrefab;
+    [SerializeField] private DamageText _textPrefab;
+
+    // 피해량이 나타나는 영역(이 오브젝트 기준)
+    [SerializeField] private Rect _area = new Rect(-0.5f, 0f, 1f, 1f);
+    [SerializeField] private Color _color = Color.white;
+    [SerializeField] private Color _criticalColor = new Color(1f, 0.55f, 0.15f);
     [SerializeField] private float _criticalScale = 1.6f;
 
-    private Collider2D _collider;
-
-    private void Awake()
+    private void OnDrawGizmosSelected()
     {
-        _collider = GetComponent<Collider2D>();
+        Gizmos.matrix = transform.localToWorldMatrix;
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireCube(_area.center, _area.size);
     }
 
-    public void React(ClickInfo clickInfo)
+    public void Show(double damage, bool isCritical = false)
     {
-        Bounds bounds = _collider.bounds;
-        Vector2 position = new Vector2(
-            Random.Range(bounds.min.x, bounds.max.x),
-            Random.Range(bounds.center.y, bounds.max.y));
+        Vector2 position = new Vector2(Random.Range(_area.xMin, _area.xMax), Random.Range(_area.yMin, _area.yMax));
+        string message = damage.ToString("0.#", CultureInfo.InvariantCulture) + (isCritical ? "!" : "");
 
-        HitText text = Instantiate(_textPrefab, position, Quaternion.identity);
-        text.Show(clickInfo.Damage.ToString("0.#", CultureInfo.InvariantCulture) + (clickInfo.IsCritical ? "!" : ""));
-        if (clickInfo.IsCritical) text.transform.localScale *= _criticalScale;
+        DamageText text = Instantiate(_textPrefab, transform.TransformPoint(position), Quaternion.identity);
+        text.Show(message, isCritical ? _criticalColor : _color, isCritical ? _criticalScale : 1f);
     }
 }

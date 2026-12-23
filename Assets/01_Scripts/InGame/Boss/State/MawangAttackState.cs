@@ -17,24 +17,9 @@ public class MawangAttackState : MawangPatternState
     protected override void Hit()
     {
         Vector2 target = Boss.Looty.GroundPosition;
-        bool isInFront = Vector2.Dot(target - Boss.Position, GetDirection(Boss.Animation.Facing)) >= 0f;
+        bool isInFront = Vector2.Dot(target - Boss.Position, Boss.Animation.Facing.ToVector()) >= 0f;
         if (!isInFront || !GroundArea.Contains(Boss.Position, Pattern.HitRange, target)) return;
 
-        Boss.Looty.TakeDamage(Boss.GetDamage(Pattern));
-    }
-
-    private static Vector2 GetDirection(FacingDirection facing)
-    {
-        switch (facing)
-        {
-            case FacingDirection.North:
-                return Vector2.up;
-            case FacingDirection.East:
-                return Vector2.right;
-            case FacingDirection.South:
-                return Vector2.down;
-            default:
-                return Vector2.left;
-        }
+        Boss.Looty.TakeDamage(Boss.GetDamage(Pattern), Boss.Position);
     }
 }

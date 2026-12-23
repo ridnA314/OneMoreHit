@@ -23,6 +23,6 @@ public class MawangStompState : MawangPatternState
         Boss.PlayImpact(ShakeStrength);
         if (!GroundArea.Contains(Boss.Position, Pattern.HitRange, Boss.Looty.GroundPosition)) return;
 
-        Boss.Looty.TakeDamage(Boss.GetDamage(Pattern));
+        Boss.Looty.TakeDamage(Boss.GetDamage(Pattern), Boss.Position);
     }
 }

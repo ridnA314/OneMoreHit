@@ -50,7 +50,7 @@ public class MawangBreakerState : MawangPatternState
         Boss.PlayImpact(ShakeStrength);
         if (!GroundArea.Contains(_target, Pattern.HitRange, Boss.Looty.GroundPosition)) return;
 
-        Boss.Looty.TakeDamage(Boss.GetDamage(Pattern));
+        Boss.Looty.TakeDamage(Boss.GetDamage(Pattern), Boss.Position);
     }
 
     // 뛰는 순간의 자리를 노리므로, 그 뒤에 비키면 피할 수 있다

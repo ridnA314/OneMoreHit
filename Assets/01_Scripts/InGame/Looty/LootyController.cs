@@ -5,7 +5,6 @@ using UnityEngine;
 [RequireComponent(typeof(LootyAttack))]
 [RequireComponent(typeof(LootyAnimation))]
 [RequireComponent(typeof(LootyStateMachine))]
-[RequireComponent(typeof(SpriteTint))]
 public class LootyController : MonoBehaviour
 {
     private Looty _looty;
@@ -67,7 +66,6 @@ public class LootyController : MonoBehaviour
         _animation.Initialize(_looty, _move);
 
         _attack.OnAttack += OnAttack;
-        _looty.Damaged += GetComponent<SpriteTint>().Flash;
         _looty.Died += OnDied;
         SetMoveAnimationEvent();
     }

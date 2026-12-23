@@ -41,6 +41,9 @@ public class Meteor : MonoBehaviour
     {
         _hasLanded = true;
         _landed?.Invoke();
-        if (GroundArea.Contains(transform.position, _radius, _looty.GroundPosition)) _looty.TakeDamage(_damage);
+        if (GroundArea.Contains(transform.position, _radius, _looty.GroundPosition))
+        {
+            _looty.TakeDamage(_damage, transform.position);
+        }
     }
 }
