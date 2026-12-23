@@ -1,0 +1,27 @@
+using System;
+
+// 패턴 하나의 수치. 서버 응답도 그대로 담을 수 있도록 에셋 참조를 넣지 않는다. 거리는 GroundArea로 잰다
+[Serializable]
+public struct BossPattern
+{
+    public BossPatternType Pattern;
+
+    // 마왕의 공격력에 곱하는 피해 배수
+    public float DamageMultiplier;
+
+    // Looty와의 거리가 이 사이일 때만 고른다
+    public float MinRange;
+    public float MaxRange;
+
+    // 피해를 주는 반경
+    public float HitRange;
+
+    // 멈춰 서서 전조를 보이는 시간(초). 0이면 바로 공격한다
+    public float Windup;
+
+    // 다시 쓸 수 있을 때까지의 시간(초)
+    public float Cooldown;
+
+    // 쓸 수 있는 패턴이 여럿이면 이 값에 비례해 고른다
+    public int Weight;
+}

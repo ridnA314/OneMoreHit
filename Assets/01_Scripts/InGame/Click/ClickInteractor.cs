@@ -27,6 +27,7 @@ public class ClickInteractor : MonoBehaviour
 
         _consumedFrame = Time.frameCount;
         clickable.Click();
+        PlayRecordManager.Instance?.AddClick();
     }
 
     // 겹쳐 있으면 화면에서 가장 앞(아래쪽)에 있는 대상을 고른다

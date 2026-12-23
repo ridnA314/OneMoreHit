@@ -20,4 +20,14 @@ public class PlayerProgress
 
     // 한 번이라도 얻은 아이템의 도감 기록
     public List<CodexRecord> Codex;
+
+    // 지금 몇 번째 회차인지. 첫 회차는 1이다
+    public int RunCount;
+
+    // 이번 회차에 파밍한 시간(초)
+    public double RunTime;
+
+    // 모든 회차를 더한 강화 횟수와 클릭 수
+    public int TotalUpgrades;
+    public long TotalClicks;
 }

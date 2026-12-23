@@ -1,22 +1,50 @@
 using System;
-using TMPro;
 using UnityEngine;
 
+// 한 회차의 흐름. 파밍 시간이 다 되면 마왕전으로 넘어가고, 마왕전의 결과로 게임이 끝난다
 public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 {
+    // 제한 시간(초). 서버의 기획 데이터가 있으면 그 값으로 바뀐다
+    [SerializeField] private float _farmingTimeLimit = 600f;
+    [SerializeField] private float _bossTimeLimit = 180f;
+
     public GameState CurrentState { get; private set; } = GameState.Ready;
 
     // 계정의 누적 플레이 시간(초). 오래 쌓여도 프레임 시간이 버려지지 않도록 double로 센다
     public double GameTimer { get; private set; }
 
+    // 이번 회차에 파밍한 시간(초). 제한 시간에서 멈춘다
+    public double FarmingTimer { get; private set; }
+
+    // 마왕전을 진행한 시간(초)
+    public double BossTimer { get; private set; }
+
     public bool IsPlaying => Instance != null && CurrentState == GameState.Playing;
+    public bool IsBossBattle { get; private set; }
+
+    // 파밍 제한 시간에 다가간 비율(0~1)
+    public float FarmingProgress => Mathf.Clamp01((float)(FarmingTimer / _farmingTimeLimit));
+    public double BossTimeLeft => Math.Max(0, _bossTimeLimit - BossTimer);
+    public double ClearTime => FarmingTimer + BossTimer;
 
     public event Action<GameState, GameState> StateChanged;
 
     protected override void Awake()
     {
         base.Awake();
-        if (PlayerDataManager.Progress != null) GameTimer = PlayerDataManager.Progress.PlayTime;
+
+        GameData gameData = PlayerDataManager.GameData;
+        if (gameData != null && gameData.HasBoss)
+        {
+            _farmingTimeLimit = gameData.FarmingTimeLimit;
+            _bossTimeLimit = gameData.BossTimeLimit;
+        }
+
+        PlayerProgress progress = PlayerDataManager.Progress;
+        if (progress == null) return;
+
+        GameTimer = progress.PlayTime;
+        FarmingTimer = progress.RunTime;
     }
 
     private void Start()
@@ -27,10 +55,33 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
     private void Update()
     {
-        if (IsPlaying)
+        if (!IsPlaying) return;
+
+        GameTimer += Time.deltaTime;
+        if (IsBossBattle)
         {
-            GameTimer += Time.deltaTime;
+            BossTimer += Time.deltaTime;
+            if (BossTimeLeft <= 0) GameOver();
+            return;
         }
+
+        FarmingTimer += Time.deltaTime;
+        if (FarmingTimer < _farmingTimeLimit) return;
+
+        FarmingTimer = _farmingTimeLimit;
+        ChangeState(GameState.BossIntro);
+    }
+
+    private void OnDestroy()
+    {
+        // 게임 오버로 멈춘 시간을 다음 씬으로 넘기지 않는다
+        Time.timeScale = 1f;
+    }
+
+    public void WriteTo(PlayerProgress progress)
+    {
+        progress.PlayTime = GameTimer;
+        progress.RunTime = FarmingTimer;
     }
 
     private void ChangeState(GameState nextState)
@@ -49,6 +100,8 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
     public void Pause()
     {
+        if (CurrentState != GameState.Playing) return;
+
         ChangeState(GameState.Paused);
     }
 
@@ -59,9 +112,35 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
         ChangeState(GameState.Playing);
     }
 
+    // 암전된 동안 필드와 함께 바꾼다. 시간은 StartBossBattle부터 흐른다
+    public void EnterBossBattle()
+    {
+        if (CurrentState != GameState.BossIntro) return;
+
+        IsBossBattle = true;
+    }
+
+    public void StartBossBattle()
+    {
+        if (CurrentState != GameState.BossIntro) return;
+
+        ChangeState(GameState.Playing);
+    }
+
+    // 결과 화면이 떠 있는 동안 게임을 멈춘다
     public void GameOver()
     {
-        ChangeState(GameState.GameOver);
+        if (!IsPlaying) return;
+
+        Time.timeScale = 0f;
+        EndGame(GameState.GameOver);
+    }
+
+    public void GameClear()
+    {
+        if (!IsPlaying) return;
+
+        EndGame(GameState.GameClear);
     }
 
     public static bool TryGetPlayTime(out double time)
@@ -71,5 +150,11 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
         time = Instance.GameTimer;
         return true;
+    }
+
+    private void EndGame(GameState result)
+    {
+        ChangeState(result);
+        if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();
     }
 }

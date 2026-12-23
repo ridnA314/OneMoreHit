@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a72ac9ea14775841937f5ec7d1c4e28, type: 3}
+  m_Name: BossTable
+  m_EditorClassIdentifier: Assembly-CSharp::BossTableSO
+  _status:
+    MaxHealth: 1500
+    AttackPower: 10
+    MoveSpeed: 2.2
+    ActionInterval: 1.2
+  _patterns:
+  - Pattern: 0
+    DamageMultiplier: 1
+    MinRange: 0
+    MaxRange: 2.4
+    HitRange: 2.8
+    Windup: 0
+    Cooldown: 0
+    Weight: 50
+  - Pattern: 1
+    DamageMultiplier: 1.5
+    MinRange: 0
+    MaxRange: 2.6
+    HitRange: 2.6
+    Windup: 0.5
+    Cooldown: 6
+    Weight: 30
+  - Pattern: 2
+    DamageMultiplier: 2
+    MinRange: 2
+    MaxRange: 100
+    HitRange: 1.5
+    Windup: 0.4
+    Cooldown: 9
+    Weight: 30
+  - Pattern: 3
+    DamageMultiplier: 3
+    MinRange: 2
+    MaxRange: 100
+    HitRange: 1.5
+    Windup: 0.4
+    Cooldown: 14
+    Weight: 20

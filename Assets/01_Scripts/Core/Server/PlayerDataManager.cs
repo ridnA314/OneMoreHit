@@ -103,7 +103,8 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
         if (CurrencyManager.Instance != null) CurrencyManager.Instance.WriteTo(_progress);
         if (UpgradeManager.Instance != null) UpgradeManager.Instance.WriteTo(_progress);
         if (CodexManager.Instance != null) CodexManager.Instance.WriteTo(_progress);
-        if (GameFlowManager.TryGetPlayTime(out double playTime)) _progress.PlayTime = playTime;
+        if (PlayRecordManager.Instance != null) PlayRecordManager.Instance.WriteTo(_progress);
+        if (GameFlowManager.Instance != null) GameFlowManager.Instance.WriteTo(_progress);
     }
 
     private bool OnWantsToQuit()
