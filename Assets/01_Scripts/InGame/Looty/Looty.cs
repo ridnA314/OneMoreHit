@@ -1,16 +1,37 @@
+using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
-public class Looty : MonoBehaviour
+public class Looty : MonoBehaviour, IHealth
 {
     // 초기 능력치. 서버의 기획 데이터가 있으면 그 값으로 바뀐다
     [SerializeField] private LootyStatus _status;
-    private LootyStatus _statusModifier = new LootyStatus();
-    private LootyStatus _statusMultiplier = new LootyStatus();
+
+    // 치명타가 터졌을 때의 기본 피해 배수. 강화하면 더 커진다
+    [SerializeField] private float _criticalMultiplier = 1.5f;
+    [SerializeField] private Collider2D _footCollider;
+
+    private readonly LootyStatus _statusModifier = new LootyStatus();
+    private readonly LootyStatus _statusMultiplier = new LootyStatus();
+
+    private float _damageReduction;
+    private float _criticalChance;
+    private float _criticalDamageBonus;
+    private float _healthRegen;
 
     public float MoveSpeed => _status.MoveSpeed * (1 + _statusMultiplier.MoveSpeed) + _statusModifier.MoveSpeed;
     public float AttackPower => _status.AttackPower * (1 + _statusMultiplier.AttackPower) + _statusModifier.AttackPower;
+    public float MaxHealth => _status.MaxHealth * (1 + _statusMultiplier.MaxHealth) + _statusModifier.MaxHealth;
+    public float CurrentHealth => _status.CurrentHealth;
 
     public float BaseMoveSpeed => _status.MoveSpeed;
+
+    // 발밑의 위치. 공격을 맞았는지는 이 점으로 가린다
+    public Vector2 GroundPosition => (Vector2)transform.position + _footCollider.offset;
+
+    public event Action HealthChanged;
+    public event Action Damaged;
+    public event Action Died;
 
     private void Awake()
     {
@@ -32,9 +53,47 @@ public class Looty : MonoBehaviour
         OnSpawn();
     }
 
+    private void Update()
+    {
+        if (_healthRegen <= 0f || CurrentHealth >= MaxHealth || !GameFlowManager.Instance.IsPlaying) return;
+
+        SetHealth(CurrentHealth + _healthRegen * Time.deltaTime);
+    }
+
     public void OnSpawn()
     {
         ResetStatus();
+    }
+
+    // 전투 효과는 마왕전에서만 적용한다
+    public void EnterBattle(Vector2 position)
+    {
+        _statusMultiplier.AttackPower = UpgradeManager.GetBonus(UpgradeCombatEffect.Damage);
+        _statusMultiplier.MaxHealth = UpgradeManager.GetBonus(UpgradeCombatEffect.MaxHealth);
+        _statusMultiplier.MoveSpeed = UpgradeManager.GetBonus(UpgradeCombatEffect.MoveSpeed);
+        _damageReduction = Mathf.Clamp01(UpgradeManager.GetBonus(UpgradeCombatEffect.DamageReduction));
+        _criticalChance = UpgradeManager.GetBonus(UpgradeCombatEffect.CriticalChance);
+        _criticalDamageBonus = UpgradeManager.GetBonus(UpgradeCombatEffect.CriticalDamage);
+        _healthRegen = UpgradeManager.GetBonus(UpgradeCombatEffect.HealthRegen);
+
+        GetComponent<LootyMove>().EnterBattle(position);
+        ResetStatus();
+    }
+
+    // 이번 타격의 피해량을 정한다
+    public float RollDamage(out bool isCritical)
+    {
+        isCritical = Random.value < _criticalChance;
+        return isCritical ? AttackPower * (_criticalMultiplier + _criticalDamageBonus) : AttackPower;
+    }
+
+    public void TakeDamage(float damage)
+    {
+        if (CurrentHealth <= 0f || !GameFlowManager.Instance.IsPlaying) return;
+
+        SetHealth(CurrentHealth - damage * (1f - _damageReduction));
+        Damaged?.Invoke();
+        if (CurrentHealth <= 0f) Died?.Invoke();
     }
 
     private void ResetStatus()
@@ -44,8 +103,12 @@ public class Looty : MonoBehaviour
             _status = new LootyStatus();
         }
 
-        //ToDo.outgame의 upgrade 수치에 맞춰서 status 조정
+        SetHealth(MaxHealth);
+    }
 
-        _status.CurrentHealth = _status.MaxHealth;
+    private void SetHealth(float health)
+    {
+        _status.CurrentHealth = Mathf.Clamp(health, 0f, MaxHealth);
+        HealthChanged?.Invoke();
     }
 }

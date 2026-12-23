@@ -8,10 +8,14 @@ public class LootyMove : MonoBehaviour
     [SerializeField] private float _acceleration = 30f;
     [SerializeField] private float _deceleration = 40f;
 
+    // 마왕전에서 벗어날 수 없는 영역(월드 좌표)
+    [SerializeField] private Rect _battleArea = new Rect(-8f, -2.85f, 16f, 4.7f);
+
     private Looty _looty;
     private LootyStateMachine _lootyStateMachine;
     private Rigidbody2D _rigidbody;
 
+    private bool _isInBattle;
     private bool _isMoving;
     private Vector2 _direction;
 
@@ -40,12 +44,32 @@ public class LootyMove : MonoBehaviour
         float rate = _direction == Vector2.zero ? _deceleration : _acceleration;
         _rigidbody.linearVelocity =
             Vector2.MoveTowards(_rigidbody.linearVelocity, targetVelocity, rate * Time.fixedDeltaTime);
+
+        if (_isInBattle) KeepInBattleArea();
     }
 
     public void Initialize(Looty looty, LootyStateMachine lootyStateMachine)
     {
         _looty = looty;
         _lootyStateMachine = lootyStateMachine;
+    }
+
+    public void EnterBattle(Vector2 position)
+    {
+        _isInBattle = true;
+        _rigidbody.linearVelocity = Vector2.zero;
+        _rigidbody.position = position;
+        transform.position = position;
+    }
+
+    // 다음 물리 프레임에 영역을 벗어나지 않도록 속도를 줄인다
+    private void KeepInBattleArea()
+    {
+        Vector2 position = _rigidbody.position;
+        Vector2 next = position + _rigidbody.linearVelocity * Time.fixedDeltaTime;
+        next.x = Mathf.Clamp(next.x, _battleArea.xMin, _battleArea.xMax);
+        next.y = Mathf.Clamp(next.y, _battleArea.yMin, _battleArea.yMax);
+        _rigidbody.linearVelocity = (next - position) / Time.fixedDeltaTime;
     }
 
     private FacingDirection GetDirection(out Vector2 direction)

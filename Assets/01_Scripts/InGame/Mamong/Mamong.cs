@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class Mamong : MonoBehaviour
+public class Mamong : MonoBehaviour, IHittable
 {
     // 서버의 기획 데이터가 있으면 그 값으로 바뀐다
     [SerializeField] private int _maxTearGauge = 40;

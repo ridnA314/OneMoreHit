@@ -18,7 +18,7 @@ public class LootyAttack : MonoBehaviour
 
     private Camera _camera;
 
-    private Mamong _target;
+    private IHittable _target;
     private ClickInfo _clickInfo;
     private int _pendingHitCount;
     private float _impactTime;
@@ -83,23 +83,24 @@ public class LootyAttack : MonoBehaviour
             return;
         }
 
-        // Check Capybara and attack it
-        if (hitCollider.TryGetComponent(out Mamong mamong))
+        if (hitCollider.TryGetComponent(out IHittable target))
         {
             Vector2 hitPosition = pointer != null
                 ? _camera.ScreenToWorldPoint(pointer.position.ReadValue())
-                : mamong.transform.position;
+                : hitCollider.bounds.center;
 
             // 누른 위치와 클릭 파워로 클릭 정보를 만들어 둔다
-            _target = mamong;
-            _clickInfo = new ClickInfo(_looty.AttackPower, hitPosition, ClickType.Manul);
+            _target = target;
+            float damage = _looty.RollDamage(out bool isCritical);
+            _clickInfo = new ClickInfo(damage, hitPosition, ClickType.Manul, isCritical);
+            PlayRecordManager.Instance?.AddClick();
             _pendingHitCount++;
 
             // 이미 내려치는 중이면 모션을 다시 시작하지 않고 같은 타격에 합친다
             if (_pendingHitCount > 1) return;
 
             _impactTime = Time.time + _impactDelay;
-            OnAttack?.Invoke(mamong.transform.position);
+            OnAttack?.Invoke(hitCollider.bounds.center);
         }
     }
 }
