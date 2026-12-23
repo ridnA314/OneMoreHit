@@ -1,18 +1,23 @@
 using UnityEngine;
 
-// 보따리에서 아이템이 나오면 도감에 획득으로 기록한다
+// 아이템이 팔리면 도감에 획득으로 기록한다
 public class ItemCodexRecorder : MonoBehaviour
 {
     [SerializeField] private ItemSpawner _itemSpawner;
 
     private void OnEnable()
     {
-        _itemSpawner.Spawned += Record;
+        _itemSpawner.Spawned += Register;
     }
 
     private void OnDisable()
     {
-        _itemSpawner.Spawned -= Record;
+        _itemSpawner.Spawned -= Register;
+    }
+
+    private void Register(Item item)
+    {
+        item.Sold += Record;
     }
 
     private void Record(Item item)

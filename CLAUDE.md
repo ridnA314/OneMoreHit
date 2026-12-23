@@ -40,7 +40,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 서버는 별도 저장소 `OneMoreHit-Server`(FastAPI)이고, 계정과 데이터는 Supabase에 있다. Unity는 Supabase를 직접 부르지 않고 `Core/Server/ServerClient`로 이 서버만 부른다. 주소는 `TitleScene`의 `AccountManager` 오브젝트에 붙은 `ServerClient`의 `_baseUrl`이다.
 - 로그인하면 `PlayerDataManager`가 기획 데이터(`GameData`)와 진행도(`PlayerProgress`)를 받아 두고, 각 매니저가 `Awake`에서 가져간다. `GameScene`을 바로 재생하면 둘 다 `null`이라 `08_Data`의 SO와 씬에 적힌 값을 쓰고 저장하지 않는다.
 - 진행도는 30초마다, 강화를 살 때, 도감 보상을 받을 때, 로그아웃하거나 게임을 끌 때 저장한다. 저장할 값을 늘리려면 `PlayerProgress`와 서버의 `schemas.py`, `players` 테이블(컬럼과 update 권한)을 함께 고친다.
-- 도감 기록은 `players.codex`(아이템별 `CodexRecord` 목록)에 있다. 기록이 있으면 발견한 아이템이고, 발견 여부와 최초 획득 보상 수령은 모든 회차가 공유한다. 획득 횟수와 나머지 보상 수령은 회차마다 초기화하므로, 환생을 구현할 때 `CodexManager.ResetRun()`을 부른다.
+- 도감 기록은 `players.codex`(아이템별 `CodexRecord` 목록)에 있다. 기록이 있으면 발견한 아이템이고, 발견 여부와 최초 획득 보상 수령은 모든 회차가 공유한다. 획득 횟수는 아이템을 팔 때 센다. 획득 횟수와 나머지 보상 수령은 회차마다 초기화하므로, 환생을 구현할 때 `CodexManager.ResetRun()`을 부른다.
 - 도감 보상은 `codex_rewards` 테이블에서 조정한다. `required_count`가 1인 행이 최초 획득 보상이다.
 - 기획 수치의 원본은 Supabase 테이블이다. SO만 고치면 로그인한 게임에는 반영되지 않는다.
 - `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`는 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
