@@ -47,6 +47,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         progress.HelmetUpgrades = GetPurchased(UpgradeType.Helmet);
         progress.RingUpgrades = GetPurchased(UpgradeType.Ring);
         progress.AmuletUpgrades = GetPurchased(UpgradeType.Amulet);
+        progress.CapeUpgrades = GetPurchased(UpgradeType.Cape);
         progress.TotalUpgrades = TotalPurchaseCount;
     }
 
@@ -159,6 +160,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         _purchased[UpgradeType.Helmet] = progress.HelmetUpgrades;
         _purchased[UpgradeType.Ring] = progress.RingUpgrades;
         _purchased[UpgradeType.Amulet] = progress.AmuletUpgrades;
+        _purchased[UpgradeType.Cape] = progress.CapeUpgrades;
         TotalPurchaseCount = progress.TotalUpgrades;
     }
 

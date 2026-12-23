@@ -17,6 +17,7 @@ public class PlayerProgress
     public int HelmetUpgrades;
     public int RingUpgrades;
     public int AmuletUpgrades;
+    public int CapeUpgrades;
 
     // 한 번이라도 얻은 아이템의 도감 기록
     public List<CodexRecord> Codex;

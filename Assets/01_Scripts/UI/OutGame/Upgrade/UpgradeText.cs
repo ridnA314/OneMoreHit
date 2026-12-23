@@ -14,6 +14,8 @@ public static class UpgradeText
                 return "용사의 투구";
             case UpgradeType.Ring:
                 return "용사의 반지";
+            case UpgradeType.Cape:
+                return "용사의 망토";
             default:
                 return "용사의 부적";
         }
@@ -29,6 +31,8 @@ public static class UpgradeText
                 return GetGradeName(spec.Grade) + " 아이템의 가치";
             case UpgradeEffect.BundleWeight:
                 return GetGradeName(spec.Grade) + " 보따리 등장 가중치";
+            case UpgradeEffect.ItemCount:
+                return "보따리 하나에서 나오는 아이템";
             default:
                 return "한 번에 나오는 보따리";
         }
@@ -44,6 +48,7 @@ public static class UpgradeText
             case UpgradeEffect.TearGaugeReduction:
                 return "-" + value.ToString("0.#", CultureInfo.InvariantCulture);
             case UpgradeEffect.BundleCount:
+            case UpgradeEffect.ItemCount:
                 return "+" + value.ToString("0.#", CultureInfo.InvariantCulture) + "개";
             default:
                 return "+" + Mathf.RoundToInt(value * 100f).ToString(CultureInfo.InvariantCulture) + "%p";

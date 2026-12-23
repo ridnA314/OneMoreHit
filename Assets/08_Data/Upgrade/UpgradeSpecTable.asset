@@ -702,3 +702,42 @@ MonoBehaviour:
     Value: 1
     CombatEffect: 9
     CombatValue: 7
+  - Type: 4
+    Stage: 1
+    Level: 1
+    Cost: 5000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 4
+    Grade: 0
+    Value: 1
+    CombatEffect: 0
+    CombatValue: 0
+  - Type: 4
+    Stage: 1
+    Level: 2
+    Cost: 50000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 4
+    Grade: 0
+    Value: 1
+    CombatEffect: 0
+    CombatValue: 0
+  - Type: 4
+    Stage: 1
+    Level: 3
+    Cost: 500000
+    UnlockCondition:
+      Type: 0
+      Stage: 0
+      Level: 0
+    Effect: 4
+    Grade: 0
+    Value: 1
+    CombatEffect: 0
+    CombatValue: 0

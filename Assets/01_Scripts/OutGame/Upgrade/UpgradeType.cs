@@ -4,4 +4,5 @@ public enum UpgradeType
     Helmet,
     Ring,
     Amulet,
+    Cape,
 }
