@@ -21,13 +21,24 @@ public class ServerClient : SingletonBehaviour<ServerClient>
         public string RefreshToken;
     }
 
-    [SerializeField] private string _baseUrl = "http://127.0.0.1:8000";
+    // 에디터에서는 내 PC에서 켠 서버를, 빌드에서는 배포한 서버를 부른다
+    [SerializeField] private string _editorUrl = "http://127.0.0.1:8000";
+    [SerializeField] private string _buildUrl;
     [SerializeField] private int _timeoutSeconds = 10;
 
     private const long Unauthorized = 401;
 
+    private string _baseUrl;
     private string _accessToken;
     private string _refreshToken;
+
+    protected override void Awake()
+    {
+        base.Awake();
+
+        _baseUrl = (Application.isEditor ? _editorUrl : _buildUrl).TrimEnd('/');
+        if (_baseUrl.Length == 0) Debug.LogError("ServerClient: 배포한 서버 주소(_buildUrl)가 비어 있다");
+    }
 
     public void SetTokens(string accessToken, string refreshToken)
     {

@@ -380,7 +380,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5604bb4c280c4f75aa5e04f25db80cb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ServerClient
-  _baseUrl: http://127.0.0.1:8000
+  _editorUrl: http://127.0.0.1:8000
+  _buildUrl: 
   _timeoutSeconds: 10
 --- !u!114 &572069867
 MonoBehaviour:

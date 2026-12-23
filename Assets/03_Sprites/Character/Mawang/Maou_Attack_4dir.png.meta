@@ -1,0 +1,1881 @@
+fileFormatVersion: 2
+guid: eb9cedc69d753184a8679b696aa7ee63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1277573386156075717
+    second: Maou_Attack_4dir_0
+  - first:
+      213: 6870579439233198496
+    second: Maou_Attack_4dir_1
+  - first:
+      213: 696342730081431880
+    second: Maou_Attack_4dir_2
+  - first:
+      213: 3714581546089026934
+    second: Maou_Attack_4dir_3
+  - first:
+      213: 6105969925684203232
+    second: Maou_Attack_4dir_4
+  - first:
+      213: -3589470380092088579
+    second: Maou_Attack_4dir_5
+  - first:
+      213: -457820604133043055
+    second: Maou_Attack_4dir_6
+  - first:
+      213: -171423196756956141
+    second: Maou_Attack_4dir_7
+  - first:
+      213: 4295626874536778490
+    second: Maou_Attack_4dir_8
+  - first:
+      213: 1990467278458252663
+    second: Maou_Attack_4dir_9
+  - first:
+      213: 5722360396672205196
+    second: Maou_Attack_4dir_10
+  - first:
+      213: -2631198141749973992
+    second: Maou_Attack_4dir_11
+  - first:
+      213: 6992226848786812504
+    second: Maou_Attack_4dir_12
+  - first:
+      213: 5364253591524696910
+    second: Maou_Attack_4dir_13
+  - first:
+      213: -6491205615271241863
+    second: Maou_Attack_4dir_14
+  - first:
+      213: -4210317968955910311
+    second: Maou_Attack_4dir_15
+  - first:
+      213: -8072149158574286773
+    second: Maou_Attack_4dir_16
+  - first:
+      213: -1767483641559947423
+    second: Maou_Attack_4dir_17
+  - first:
+      213: 2981599919171262413
+    second: Maou_Attack_4dir_18
+  - first:
+      213: -4413402454791768320
+    second: Maou_Attack_4dir_19
+  - first:
+      213: 2638029300675114029
+    second: Maou_Attack_4dir_20
+  - first:
+      213: -5198253474775978335
+    second: Maou_Attack_4dir_21
+  - first:
+      213: -3838131277713152881
+    second: Maou_Attack_4dir_22
+  - first:
+      213: -2952654154089775515
+    second: Maou_Attack_4dir_23
+  - first:
+      213: 408466759431689999
+    second: Maou_Attack_4dir_24
+  - first:
+      213: -1455463297446692377
+    second: Maou_Attack_4dir_25
+  - first:
+      213: 811231206689026509
+    second: Maou_Attack_4dir_26
+  - first:
+      213: -5621585563714443388
+    second: Maou_Attack_4dir_27
+  - first:
+      213: 8434712835011320218
+    second: Maou_Attack_4dir_28
+  - first:
+      213: -8674896900301520577
+    second: Maou_Attack_4dir_29
+  - first:
+      213: -8240270216741128388
+    second: Maou_Attack_4dir_30
+  - first:
+      213: 8450865184792238777
+    second: Maou_Attack_4dir_31
+  - first:
+      213: 4013083511992297737
+    second: Maou_Attack_4dir_32
+  - first:
+      213: 2795190275466165192
+    second: Maou_Attack_4dir_33
+  - first:
+      213: 1713754737134485039
+    second: Maou_Attack_4dir_34
+  - first:
+      213: -6898807223966590954
+    second: Maou_Attack_4dir_35
+  - first:
+      213: 2854946021144369913
+    second: Maou_Attack_4dir_36
+  - first:
+      213: -5287678752547571751
+    second: Maou_Attack_4dir_37
+  - first:
+      213: 8875110122938078378
+    second: Maou_Attack_4dir_38
+  - first:
+      213: -3195425152187864188
+    second: Maou_Attack_4dir_39
+  - first:
+      213: 8192930915644875278
+    second: Maou_Attack_4dir_40
+  - first:
+      213: 8354633645087921623
+    second: Maou_Attack_4dir_41
+  - first:
+      213: 7576100415901214970
+    second: Maou_Attack_4dir_42
+  - first:
+      213: 4788190954106980724
+    second: Maou_Attack_4dir_43
+  - first:
+      213: 1968207471247531839
+    second: Maou_Attack_4dir_44
+  - first:
+      213: 3763793548813170478
+    second: Maou_Attack_4dir_45
+  - first:
+      213: -9006421979516608097
+    second: Maou_Attack_4dir_46
+  - first:
+      213: -3065312903719601687
+    second: Maou_Attack_4dir_47
+  - first:
+      213: -6043191306972907919
+    second: Maou_Attack_4dir_48
+  - first:
+      213: 1461409689854277323
+    second: Maou_Attack_4dir_49
+  - first:
+      213: -4221718726264785606
+    second: Maou_Attack_4dir_50
+  - first:
+      213: 4407098553907833179
+    second: Maou_Attack_4dir_51
+  - first:
+      213: -5183020950516845199
+    second: Maou_Attack_4dir_52
+  - first:
+      213: 178062897441779705
+    second: Maou_Attack_4dir_53
+  - first:
+      213: -8385746826251110954
+    second: Maou_Attack_4dir_54
+  - first:
+      213: 3099676856827191815
+    second: Maou_Attack_4dir_55
+  - first:
+      213: -3813756493995060703
+    second: Maou_Attack_4dir_56
+  - first:
+      213: 3528984352386937948
+    second: Maou_Attack_4dir_57
+  - first:
+      213: 7205167300616837469
+    second: Maou_Attack_4dir_58
+  - first:
+      213: -7225850423879997639
+    second: Maou_Attack_4dir_59
+  - first:
+      213: -448811220732851706
+    second: Maou_Attack_4dir_60
+  - first:
+      213: -980084206126154963
+    second: Maou_Attack_4dir_61
+  - first:
+      213: -1389625755097231007
+    second: Maou_Attack_4dir_62
+  - first:
+      213: 1989084128478964568
+    second: Maou_Attack_4dir_63
+  - first:
+      213: 2348156246274389303
+    second: Maou_Attack_4dir_64
+  - first:
+      213: 6740539750261335919
+    second: Maou_Attack_4dir_65
+  - first:
+      213: -5139483057884528479
+    second: Maou_Attack_4dir_66
+  - first:
+      213: 8098207762672369987
+    second: Maou_Attack_4dir_67
+  - first:
+      213: -1023073434271072895
+    second: Maou_Attack_4dir_68
+  - first:
+      213: 9191034325936989833
+    second: Maou_Attack_4dir_69
+  - first:
+      213: 4086718829719808
+    second: Maou_Attack_4dir_70
+  - first:
+      213: -3819396168535037799
+    second: Maou_Attack_4dir_71
+  - first:
+      213: 5633885345305083028
+    second: Maou_Attack_4dir_72
+  - first:
+      213: -6479173499865338192
+    second: Maou_Attack_4dir_73
+  - first:
+      213: -6406065981250202800
+    second: Maou_Attack_4dir_74
+  - first:
+      213: 8589265559253393675
+    second: Maou_Attack_4dir_75
+  - first:
+      213: 8715785364903218582
+    second: Maou_Attack_4dir_76
+  - first:
+      213: -1785417796702521888
+    second: Maou_Attack_4dir_77
+  - first:
+      213: -7032399076258806994
+    second: Maou_Attack_4dir_78
+  - first:
+      213: 7984660187956443323
+    second: Maou_Attack_4dir_79
+  - first:
+      213: 2728236095450355497
+    second: Maou_Attack_4dir_80
+  - first:
+      213: -8265740940909186157
+    second: Maou_Attack_4dir_81
+  - first:
+      213: 6387768571621571475
+    second: Maou_Attack_4dir_82
+  - first:
+      213: 555448531706547028
+    second: Maou_Attack_4dir_83
+  - first:
+      213: -553929062134892071
+    second: Maou_Attack_4dir_84
+  - first:
+      213: 1303906263724901512
+    second: Maou_Attack_4dir_85
+  - first:
+      213: -6886001554625750414
+    second: Maou_Attack_4dir_86
+  - first:
+      213: 8558172424268041034
+    second: Maou_Attack_4dir_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b359caf26c5254ee0800000000000000
+      internalID: -1277573386156075717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9e89c1993395f50800000000000000
+      internalID: 6870579439233198496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841fd6c0608e9a900800000000000000
+      internalID: 696342730081431880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6759bd74c38dc8330800000000000000
+      internalID: 3714581546089026934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee00adeb43ccb450800000000000000
+      internalID: 6105969925684203232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe13d605b3af2ec0800000000000000
+      internalID: -3589470380092088579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1949bcf069e75a9f0800000000000000
+      internalID: -457820604133043055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c2a03c28bfe9df0800000000000000
+      internalID: -171423196756956141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_8
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afad26812e12d9b30800000000000000
+      internalID: 4295626874536778490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_9
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dea8d917f8f9b10800000000000000
+      internalID: 1990467278458252663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_10
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8109606678e96f40800000000000000
+      internalID: 5722360396672205196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_11
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c23531b3b1c7bd0800000000000000
+      internalID: -2631198141749973992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e03e6c541690160800000000000000
+      internalID: 6992226848786812504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_13
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4361ff6838a17a40800000000000000
+      internalID: 5364253591524696910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_14
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9779cb182ea9ae5a0800000000000000
+      internalID: -6491205615271241863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_15
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95750fc4d12f195c0800000000000000
+      internalID: -4210317968955910311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48163dbb17f9ff80800000000000000
+      internalID: -8072149158574286773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16761861ef2a877e0800000000000000
+      internalID: -1767483641559947423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7598c4455c06920800000000000000
+      internalID: 2981599919171262413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007bc4fb9d170c2c0800000000000000
+      internalID: -4413402454791768320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24ffcd0ca92c9420800000000000000
+      internalID: 2638029300675114029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_21
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aea98791081cd7b0800000000000000
+      internalID: -5198253474775978335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_22
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84679e20f73cbac0800000000000000
+      internalID: -3838131277713152881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_23
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eb5e0d0b01607d0800000000000000
+      internalID: -2952654154089775515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_24
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f071b728a5a2ba500800000000000000
+      internalID: 408466759431689999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_25
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e93214a7d72dcbe0800000000000000
+      internalID: -1455463297446692377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_26
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc139610c72124b00800000000000000
+      internalID: 811231206689026509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_27
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4872658d6bd1cf1b0800000000000000
+      internalID: -5621585563714443388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_28
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99174962ae1e0570800000000000000
+      internalID: 8434712835011320218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_29
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3104621b339c9780800000000000000
+      internalID: -8674896900301520577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_30
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37f9ed85eda4ad80800000000000000
+      internalID: -8240270216741128388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_31
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bad1486c11874570800000000000000
+      internalID: 8450865184792238777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9092742213651b730800000000000000
+      internalID: 4013083511992297737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb79c8feb28ac620800000000000000
+      internalID: 2795190275466165192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e3b038ada78c710800000000000000
+      internalID: 1713754737134485039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_35
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618929991638240a0800000000000000
+      internalID: -6898807223966590954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_36
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa9933b74ece9720800000000000000
+      internalID: 2854946021144369913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_37
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7750c90346e96b0800000000000000
+      internalID: -5287678752547571751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_38
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4923c62a9ba2b70800000000000000
+      internalID: 8875110122938078378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_39
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b6e7111c197a3d0800000000000000
+      internalID: -3195425152187864188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_40
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e022450824323b170800000000000000
+      internalID: 8192930915644875278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_41
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d51ef3190f91f370800000000000000
+      internalID: 8354633645087921623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_42
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af82b783037b32960800000000000000
+      internalID: 7576100415901214970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_43
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4790948cd42137240800000000000000
+      internalID: 4788190954106980724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_44
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f9aff544a705b10800000000000000
+      internalID: 1968207471247531839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_45
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e277aec8a4eab3430800000000000000
+      internalID: 3763793548813170478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_46
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9164ad7de2c20380800000000000000
+      internalID: -9006421979516608097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_47
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e93f50a722d575d0800000000000000
+      internalID: -3065312903719601687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176b6264685422ca0800000000000000
+      internalID: -6043191306972907919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_49
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6f31bbe58f74410800000000000000
+      internalID: 1461409689854277323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_50
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a357f53af217965c0800000000000000
+      internalID: -4221718726264785606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_51
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5960d3f8c8292d30800000000000000
+      internalID: 4407098553907833179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_52
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175390508e53218b0800000000000000
+      internalID: -5183020950516845199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_53
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffa1b5034b987200800000000000000
+      internalID: 178062897441779705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_54
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d571fce0b7df9b80800000000000000
+      internalID: -8385746826251110954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_55
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7022fa1bda3440b20800000000000000
+      internalID: 3099676856827191815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_56
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122d593cca0d21bc0800000000000000
+      internalID: -3813756493995060703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_57
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c547fe5329879f030800000000000000
+      internalID: 3528984352386937948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_58
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59d68c3c75edf360800000000000000
+      internalID: 7205167300616837469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_59
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937e68cd25f98bb90800000000000000
+      internalID: -7225850423879997639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_60
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a4209929085c9f0800000000000000
+      internalID: -448811220732851706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_61
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b31e37b9a0662f0800000000000000
+      internalID: -980084206126154963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_62
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16112b00dbe07bce0800000000000000
+      internalID: -1389625755097231007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Attack_4dir_63
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b2b5ae975aa9b10800000000000000
+      internalID: 1989084128478964568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1a1cebe0716bb2f4ba59a0f669ded9d8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":16.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Maou_Attack_4dir_0: -1277573386156075717
+      Maou_Attack_4dir_1: 6870579439233198496
+      Maou_Attack_4dir_10: 5722360396672205196
+      Maou_Attack_4dir_11: -2631198141749973992
+      Maou_Attack_4dir_12: 6992226848786812504
+      Maou_Attack_4dir_13: 5364253591524696910
+      Maou_Attack_4dir_14: -6491205615271241863
+      Maou_Attack_4dir_15: -4210317968955910311
+      Maou_Attack_4dir_16: -8072149158574286773
+      Maou_Attack_4dir_17: -1767483641559947423
+      Maou_Attack_4dir_18: 2981599919171262413
+      Maou_Attack_4dir_19: -4413402454791768320
+      Maou_Attack_4dir_2: 696342730081431880
+      Maou_Attack_4dir_20: 2638029300675114029
+      Maou_Attack_4dir_21: -5198253474775978335
+      Maou_Attack_4dir_22: -3838131277713152881
+      Maou_Attack_4dir_23: -2952654154089775515
+      Maou_Attack_4dir_24: 408466759431689999
+      Maou_Attack_4dir_25: -1455463297446692377
+      Maou_Attack_4dir_26: 811231206689026509
+      Maou_Attack_4dir_27: -5621585563714443388
+      Maou_Attack_4dir_28: 8434712835011320218
+      Maou_Attack_4dir_29: -8674896900301520577
+      Maou_Attack_4dir_3: 3714581546089026934
+      Maou_Attack_4dir_30: -8240270216741128388
+      Maou_Attack_4dir_31: 8450865184792238777
+      Maou_Attack_4dir_32: 4013083511992297737
+      Maou_Attack_4dir_33: 2795190275466165192
+      Maou_Attack_4dir_34: 1713754737134485039
+      Maou_Attack_4dir_35: -6898807223966590954
+      Maou_Attack_4dir_36: 2854946021144369913
+      Maou_Attack_4dir_37: -5287678752547571751
+      Maou_Attack_4dir_38: 8875110122938078378
+      Maou_Attack_4dir_39: -3195425152187864188
+      Maou_Attack_4dir_4: 6105969925684203232
+      Maou_Attack_4dir_40: 8192930915644875278
+      Maou_Attack_4dir_41: 8354633645087921623
+      Maou_Attack_4dir_42: 7576100415901214970
+      Maou_Attack_4dir_43: 4788190954106980724
+      Maou_Attack_4dir_44: 1968207471247531839
+      Maou_Attack_4dir_45: 3763793548813170478
+      Maou_Attack_4dir_46: -9006421979516608097
+      Maou_Attack_4dir_47: -3065312903719601687
+      Maou_Attack_4dir_48: -6043191306972907919
+      Maou_Attack_4dir_49: 1461409689854277323
+      Maou_Attack_4dir_5: -3589470380092088579
+      Maou_Attack_4dir_50: -4221718726264785606
+      Maou_Attack_4dir_51: 4407098553907833179
+      Maou_Attack_4dir_52: -5183020950516845199
+      Maou_Attack_4dir_53: 178062897441779705
+      Maou_Attack_4dir_54: -8385746826251110954
+      Maou_Attack_4dir_55: 3099676856827191815
+      Maou_Attack_4dir_56: -3813756493995060703
+      Maou_Attack_4dir_57: 3528984352386937948
+      Maou_Attack_4dir_58: 7205167300616837469
+      Maou_Attack_4dir_59: -7225850423879997639
+      Maou_Attack_4dir_6: -457820604133043055
+      Maou_Attack_4dir_60: -448811220732851706
+      Maou_Attack_4dir_61: -980084206126154963
+      Maou_Attack_4dir_62: -1389625755097231007
+      Maou_Attack_4dir_63: 1989084128478964568
+      Maou_Attack_4dir_7: -171423196756956141
+      Maou_Attack_4dir_8: 4295626874536778490
+      Maou_Attack_4dir_9: 1990467278458252663
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

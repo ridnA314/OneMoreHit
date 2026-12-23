@@ -1,0 +1,925 @@
+fileFormatVersion: 2
+guid: b395e0729d5264a42a935d0913db3471
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3324073279849412
+    second: Megami_Rebirth_Idle_0
+  - first:
+      213: 6158623281837287646
+    second: Megami_Rebirth_Idle_1
+  - first:
+      213: -3891842004072725830
+    second: Megami_Rebirth_Idle_2
+  - first:
+      213: -2504669622966175372
+    second: Megami_Rebirth_Idle_3
+  - first:
+      213: -8104313301764117529
+    second: Megami_Rebirth_Idle_4
+  - first:
+      213: -8573521428881810736
+    second: Megami_Rebirth_Idle_5
+  - first:
+      213: 4620016527939933461
+    second: Megami_Rebirth_Idle_6
+  - first:
+      213: -5533118764062051485
+    second: Megami_Rebirth_Idle_7
+  - first:
+      213: 8802495972980906785
+    second: Megami_Rebirth_Idle_8
+  - first:
+      213: 8478232112315531351
+    second: Megami_Rebirth_Idle_9
+  - first:
+      213: 9576121220326959
+    second: Megami_Rebirth_Idle_10
+  - first:
+      213: -5880911755767518543
+    second: Megami_Rebirth_Idle_11
+  - first:
+      213: -4233833292862566566
+    second: Megami_Rebirth_Idle_12
+  - first:
+      213: -5117210273918616262
+    second: Megami_Rebirth_Idle_13
+  - first:
+      213: 1682645706767664215
+    second: Megami_Rebirth_Idle_14
+  - first:
+      213: -2385573945054001993
+    second: Megami_Rebirth_Idle_15
+  - first:
+      213: -9131570004050134451
+    second: Megami_Rebirth_Idle_16
+  - first:
+      213: 4238495954852924569
+    second: Megami_Rebirth_Idle_17
+  - first:
+      213: 8692508183054465275
+    second: Megami_Rebirth_Idle_18
+  - first:
+      213: -6995041441505879806
+    second: Megami_Rebirth_Idle_19
+  - first:
+      213: -6503463533315093784
+    second: Megami_Rebirth_Idle_20
+  - first:
+      213: -1224548234850368845
+    second: Megami_Rebirth_Idle_21
+  - first:
+      213: 638706411815516438
+    second: Megami_Rebirth_Idle_22
+  - first:
+      213: 4701273806294376019
+    second: Megami_Rebirth_Idle_23
+  - first:
+      213: -8266059949657818767
+    second: Megami_Rebirth_Idle_24
+  - first:
+      213: 6571497047097917499
+    second: Megami_Rebirth_Idle_25
+  - first:
+      213: 5066737323985432603
+    second: Megami_Rebirth_Idle_26
+  - first:
+      213: -8924630581823265543
+    second: Megami_Rebirth_Idle_27
+  - first:
+      213: 5060684245696934606
+    second: Megami_Rebirth_Idle_28
+  - first:
+      213: -6398860359268518568
+    second: Megami_Rebirth_Idle_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1064
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c72f0e5c034fff0800000000000000
+      internalID: -3324073279849412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1064
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8ac5bbe33d77550800000000000000
+      internalID: 6158623281837287646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1064
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab20d4131566df9c0800000000000000
+      internalID: -3891842004072725830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1064
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479b36b8f30ad3dd0800000000000000
+      internalID: -2504669622966175372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1064
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb60e39df1b78f80800000000000000
+      internalID: -8104313301764117529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 1064
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dadc455fabb40980800000000000000
+      internalID: -8573521428881810736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 798
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5151b44ed889d1040800000000000000
+      internalID: 4620016527939933461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 798
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3637800ccc96633b0800000000000000
+      internalID: -5533118764062051485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 798
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b5556237fb82a70800000000000000
+      internalID: 8802495972980906785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 798
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75080e1cf2bb8a570800000000000000
+      internalID: 8478232112315531351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 798
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26e9a77e65022000800000000000000
+      internalID: 9576121220326959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 798
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baee02aaedc26ea0800000000000000
+      internalID: -5880911755767518543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 532
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f44bc4d076e35c0800000000000000
+      internalID: -4233833292862566566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 532
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3df9163e540cf8b0800000000000000
+      internalID: -5117210273918616262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 532
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75409b2fa55f95710800000000000000
+      internalID: 1682645706767664215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 532
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b401a3e22db4eed0800000000000000
+      internalID: -2385573945054001993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 532
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4abaf26675264180800000000000000
+      internalID: -9131570004050134451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 532
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c40fa4d9922da30800000000000000
+      internalID: 4238495954852924569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 266
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8332a332ef1a870800000000000000
+      internalID: 8692508183054465275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 266
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209d7e9cede9cee90800000000000000
+      internalID: -6995041441505879806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_20
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 266
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea0c0f8f5e0fb5a0800000000000000
+      internalID: -6503463533315093784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_21
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 266
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2896b4ed7810fe0800000000000000
+      internalID: -1224548234850368845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_22
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 266
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6193708f8142dd800800000000000000
+      internalID: 638706411815516438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_23
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 266
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e56005e974e3140800000000000000
+      internalID: 4701273806294376019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179ff80754e094d80800000000000000
+      internalID: -8266059949657818767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_25
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 0
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30ccce3fb5a23b50800000000000000
+      internalID: 6571497047097917499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_26
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b107d5e50caa05640800000000000000
+      internalID: 5066737323985432603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_27
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 0
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f426d245c7552480800000000000000
+      internalID: -8924630581823265543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_28
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 0
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec27e2142892b3640800000000000000
+      internalID: 5060684245696934606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Megami_Rebirth_Idle_29
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 0
+        width: 266
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855b876e76ea237a0800000000000000
+      internalID: -6398860359268518568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e0c493370453fd647a1ef0ef5dce7561
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":5.0},"gridSpriteSize":{"x":266.0,"y":266.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Megami_Rebirth_Idle_0: -3324073279849412
+      Megami_Rebirth_Idle_1: 6158623281837287646
+      Megami_Rebirth_Idle_10: 9576121220326959
+      Megami_Rebirth_Idle_11: -5880911755767518543
+      Megami_Rebirth_Idle_12: -4233833292862566566
+      Megami_Rebirth_Idle_13: -5117210273918616262
+      Megami_Rebirth_Idle_14: 1682645706767664215
+      Megami_Rebirth_Idle_15: -2385573945054001993
+      Megami_Rebirth_Idle_16: -9131570004050134451
+      Megami_Rebirth_Idle_17: 4238495954852924569
+      Megami_Rebirth_Idle_18: 8692508183054465275
+      Megami_Rebirth_Idle_19: -6995041441505879806
+      Megami_Rebirth_Idle_2: -3891842004072725830
+      Megami_Rebirth_Idle_20: -6503463533315093784
+      Megami_Rebirth_Idle_21: -1224548234850368845
+      Megami_Rebirth_Idle_22: 638706411815516438
+      Megami_Rebirth_Idle_23: 4701273806294376019
+      Megami_Rebirth_Idle_24: -8266059949657818767
+      Megami_Rebirth_Idle_25: 6571497047097917499
+      Megami_Rebirth_Idle_26: 5066737323985432603
+      Megami_Rebirth_Idle_27: -8924630581823265543
+      Megami_Rebirth_Idle_28: 5060684245696934606
+      Megami_Rebirth_Idle_29: -6398860359268518568
+      Megami_Rebirth_Idle_3: -2504669622966175372
+      Megami_Rebirth_Idle_4: -8104313301764117529
+      Megami_Rebirth_Idle_5: -8573521428881810736
+      Megami_Rebirth_Idle_6: 4620016527939933461
+      Megami_Rebirth_Idle_7: -5533118764062051485
+      Megami_Rebirth_Idle_8: 8802495972980906785
+      Megami_Rebirth_Idle_9: 8478232112315531351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
