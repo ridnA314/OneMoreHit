@@ -1631,7 +1631,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ServerClient
   _editorUrl: http://127.0.0.1:8000
-  _buildUrl: 
+  _buildUrl: https://one-more-hit-server.vercel.app
   _timeoutSeconds: 10
 --- !u!114 &572069867
 MonoBehaviour:
