@@ -47,6 +47,9 @@ public class UI_SkillTree : MonoBehaviour
         _star = CreateNode(origin, layout.StarIcon, true);
         foreach (SkillTreeLayoutSO.Node node in layout.Nodes)
         {
+            // 서버가 아직 수치를 보내지 않는 스킬은 살 수 없으므로 보여 주지 않는다
+            if (SkillManager.Instance.GetMaxLevel(node.Type) == 0) continue;
+
             Vector2 position = origin + node.Position;
             Vector2 parentPosition = origin;
             if (node.HasParent && layout.TryGetNode(node.Parent, out SkillTreeLayoutSO.Node parent))

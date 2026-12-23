@@ -76,31 +76,29 @@ public class LootyAttack : MonoBehaviour
 
         if (_clickInteractor != null && _clickInteractor.IsClickConsumed) return;
 
-        // Detect target Collider in nearby
+        Vector2? hitPosition = null;
+        if (pointer != null) hitPosition = _camera.ScreenToWorldPoint(pointer.position.ReadValue());
+
+        if (TryAttack(hitPosition)) PlayRecordManager.Instance?.AddClick();
+    }
+
+    // 가까이 있는 대상을 때린다. 닿는 대상이 없으면 false. 위치를 주지 않으면 대상의 가운데를 때린다
+    public bool TryAttack(Vector2? hitPosition)
+    {
         Collider2D hitCollider = Physics2D.OverlapCircle(transform.position, _radius, _targetLayer);
-        if (hitCollider == null)
-        {
-            return;
-        }
+        if (hitCollider == null || !hitCollider.TryGetComponent(out IHittable target)) return false;
 
-        if (hitCollider.TryGetComponent(out IHittable target))
-        {
-            Vector2 hitPosition = pointer != null
-                ? _camera.ScreenToWorldPoint(pointer.position.ReadValue())
-                : hitCollider.bounds.center;
+        // 때린 위치와 클릭 파워로 클릭 정보를 만들어 둔다
+        _target = target;
+        float damage = _looty.RollDamage(out bool isCritical, out bool isHoly);
+        _clickInfo = new ClickInfo(damage, hitPosition ?? hitCollider.bounds.center, ClickType.Manul, isCritical, isHoly);
+        _pendingHitCount++;
 
-            // 누른 위치와 클릭 파워로 클릭 정보를 만들어 둔다
-            _target = target;
-            float damage = _looty.RollDamage(out bool isCritical, out bool isHoly);
-            _clickInfo = new ClickInfo(damage, hitPosition, ClickType.Manul, isCritical, isHoly);
-            PlayRecordManager.Instance?.AddClick();
-            _pendingHitCount++;
+        // 이미 내려치는 중이면 모션을 다시 시작하지 않고 같은 타격에 합친다
+        if (_pendingHitCount > 1) return true;
 
-            // 이미 내려치는 중이면 모션을 다시 시작하지 않고 같은 타격에 합친다
-            if (_pendingHitCount > 1) return;
-
-            _impactTime = Time.time + _impactDelay;
-            OnAttack?.Invoke(hitCollider.bounds.center);
-        }
+        _impactTime = Time.time + _impactDelay;
+        OnAttack?.Invoke(hitCollider.bounds.center);
+        return true;
     }
 }

@@ -21,4 +21,7 @@ public enum SkillType
     GlitchBundle,
     HolyBundle,
     FarmingTime,
+
+    // 요정과 자동화 갈래에 나중에 추가했다
+    SweepAttack,
 }

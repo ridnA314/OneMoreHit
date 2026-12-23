@@ -24,6 +24,8 @@ public static class SkillText
                 return "요정 소환";
             case SkillType.FairySpeed:
                 return "요정의 날갯짓";
+            case SkillType.SweepAttack:
+                return "훑기 타격";
             case SkillType.SweepOpen:
                 return "훑기 개봉";
             case SkillType.AutoOpen:
@@ -61,6 +63,8 @@ public static class SkillText
                 return "마몽을 자동으로 때리는 요정";
             case SkillType.FairySpeed:
                 return "요정이 때리는 간격";
+            case SkillType.SweepAttack:
+                return "마우스로 훑기만 해도 마몽을 때린다";
             case SkillType.SweepOpen:
                 return "마우스로 훑기만 해도 보따리가 열린다";
             case SkillType.AutoOpen:
@@ -112,7 +116,7 @@ public static class SkillText
     private static bool IsToggle(SkillType type)
     {
         return type == SkillType.SweepOpen || type == SkillType.AutoOpen
-            || type == SkillType.SweepSell || type == SkillType.AutoSell;
+            || type == SkillType.SweepSell || type == SkillType.AutoSell || type == SkillType.SweepAttack;
     }
 
     private static string GetValue(SkillType type, float value)

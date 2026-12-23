@@ -105,3 +105,9 @@ MonoBehaviour:
     Position: {x: 540, y: 620}
     IsKeystone: 0
     Icon: {fileID: 21300000, guid: dfd2ce9a897e651458579af8633f0d3b, type: 3}
+  - Type: 15
+    HasParent: 1
+    Parent: 4
+    Position: {x: -200, y: 420}
+    IsKeystone: 0
+    Icon: {fileID: 0}
