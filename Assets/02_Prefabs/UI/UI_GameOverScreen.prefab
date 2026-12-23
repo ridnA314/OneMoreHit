@@ -1125,7 +1125,6 @@ MonoBehaviour:
   _rebirthButton: {fileID: 4897109048772807756}
   _quitButton: {fileID: 1924810196160149502}
   _rebirthSceneName: RebirthScene
-  _titleSceneName: TitleScene
 --- !u!1 &7280114340049477864
 GameObject:
   m_ObjectHideFlags: 0

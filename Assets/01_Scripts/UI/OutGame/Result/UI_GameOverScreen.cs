@@ -15,13 +15,10 @@ public class UI_GameOverScreen : MonoBehaviour
     [SerializeField] private Button _quitButton;
     [SerializeField] private string _rebirthSceneName = "RebirthScene";
 
-    // 웹 빌드는 스스로 끌 수 없어 타이틀로 돌아간다
-    [SerializeField] private string _titleSceneName = "TitleScene";
-
     private void Awake()
     {
         _rebirthButton.onClick.AddListener(Rebirth);
-        _quitButton.onClick.AddListener(Quit);
+        _quitButton.onClick.AddListener(GameQuitter.Quit);
         _content.SetActive(false);
     }
 
@@ -57,20 +54,5 @@ public class UI_GameOverScreen : MonoBehaviour
     private void Rebirth()
     {
         SceneManager.LoadScene(_rebirthSceneName);
-    }
-
-    private void Quit()
-    {
-        if (Application.platform == RuntimePlatform.WebGLPlayer)
-        {
-            SceneManager.LoadScene(_titleSceneName);
-            return;
-        }
-
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
     }
 }
