@@ -43,13 +43,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 도감 기록은 `players.codex`(아이템별 `CodexRecord` 목록)에 있다. 기록이 있으면 발견한 아이템이고, 발견 여부와 최초 획득 보상 수령은 모든 회차가 공유한다. 획득 횟수는 아이템을 팔 때 센다. 획득 횟수와 나머지 보상 수령은 회차마다 초기화하므로, 환생을 구현할 때 `CodexManager.ResetRun()`을 부른다.
 - 도감 보상은 `codex_rewards` 테이블에서 조정한다. `required_count`가 1인 행이 최초 획득 보상이다.
 - 기획 수치의 원본은 Supabase 테이블이다. SO만 고치면 로그인한 게임에는 반영되지 않는다.
-- `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`는 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
+- 제한 시간은 `game_settings`의 `farming_time_limit`, `boss_time_limit`, 마왕의 수치는 `boss_status`(행 하나)와 `boss_patterns`(패턴마다 한 행)에서 조정한다. 서버가 마왕 데이터를 보내지 않으면 `08_Data/Boss/BossTable`과 씬의 값을 쓴다.
+- `players.run_time`은 이번 회차에 파밍한 시간, `run_count`는 회차다. 환생을 구현할 때 `run_time`을 0으로 되돌리고 `run_count`를 늘린다. `play_time`과 `total_`로 시작하는 값은 모든 회차를 더한다.
+- `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`은 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
 
 ## 씬
 
 - Build Settings에는 `TitleScene`(0번), `GameScene`(1번) 순서로 들어 있어 게임은 타이틀에서 시작한다. 씬을 추가하면 여기에도 등록한다.
 - `Assets/00_Scenes/TitleScene.unity`: 타이틀과 로그인. `TitleBackground`(움직이는 배경 레이어 22개), `---Manager---` 아래 `AccountManager`(`ServerClient`, `PlayerDataManager`도 함께 붙어 있다), `---UI---/Canvas` 아래 `UI_TitleLogo`와 `UI_AuthScreen` 프리팹이 있다. 로그인하면 `GameScene`으로 넘어간다.
 - `Assets/00_Scenes/GameScene.unity`: 플레이 씬. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `EventSystem`이 있고, 매니저는 `---Manager---`, UI는 `---UI---` 아래에 둔다.
+- 파밍 시간이 다 되면 `BossBattleDirector`가 암전 뒤에 `_farmingObjects`를 끄고 `_battleObjects`(`Mawang`, `Battle_Canvas`)를 켠다. 파밍 중에만 보일 오브젝트를 추가하면 `_farmingObjects`에도 넣는다. 위험 연출은 모두 `DangerMeter`의 값을 따른다.
 - `AccountManager` 오브젝트는 씬이 바뀌어도 남는다. `GameScene`을 바로 재생하면 없으므로 거기 붙은 매니저들의 `Instance`가 `null`일 수 있다.
 
 ## 캐릭터 · 애니메이션
@@ -58,8 +61,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 |---|---|---|---|
 | Looty | `hero_idle_4dir`, `hero_walk_4dir`, `hero_attack_4dir` | `Looty/Looty.controller` | `Looty{Idle,Walk,Attack}{U,D,L,R}` (12개) |
 | Mamong | `chibi_demon_idle`, `chibi_demon_hit`, `chibi_demon_cry` | `Mamong/Mamong.controller` | `Mamong{Idle,Hit,Cry}` |
+| Mawang | `Mawang/Maou_{idle,walk,Attack,Stomp,MeteorPull,Breaker}_4dir` | `Mawang/Mawang.controller` | `Mawang{Idle,Walk,Attack,Stomp,MeteorPull,Breaker}{U,D,L,R}` (24개) |
 
-- 스프라이트는 모두 Multiple 모드(`spriteMode: 2`)로 슬라이스되어 있고 PPU 100이다.
+- 스프라이트는 모두 Multiple 모드(`spriteMode: 2`)로 슬라이스되어 있고 PPU 100이다. `Maou_idle_4dir`와 `Maou_walk_4dir`만 그림이 4배 커서 PPU 400이다.
+- 마왕의 상태 전환은 Animator가 아니라 `MawangController`가 한다. 패턴을 추가하려면 `BossPatternType`(서버와 DB의 enum 포함)과 `boss_patterns`에 넣고, `MawangPatternState`를 상속한 상태를 `_patternStates`에 등록한다. 때리는 시점은 각 상태에 프레임 번호로 적혀 있다.
 - 두 Animator Controller 모두 **파라미터와 트랜지션이 하나도 없다**. 상태만 있고 기본 상태는 `LootyIdleL`, `MamongIdle`이다. 상태 전환 로직은 아직 구현되지 않았다.
 
 ## Git
