@@ -47,7 +47,8 @@ public class UI_CodexScreen : MonoBehaviour
     // 도감 메뉴 버튼의 OnClick에 연결한다
     public void Open()
     {
-        if (IsOpen) return;
+        // 한 번 누른 메뉴 버튼은 선택된 채로 남아, 일시 정지한 동안에도 Enter로 눌릴 수 있다
+        if (!GameFlowManager.Instance.IsPlaying) return;
 
         GameFlowManager.Instance.Pause();
         _content.SetActive(true);

@@ -76,7 +76,7 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
     private void OnDestroy()
     {
-        // 게임 오버로 멈춘 시간을 다음 씬으로 넘기지 않는다
+        // 게임 오버나 일시 정지로 멈춘 시간을 다음 씬으로 넘기지 않는다
         Time.timeScale = 1f;
     }
 
@@ -100,10 +100,12 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
         ChangeState(GameState.Playing);
     }
 
-    public void Pause()
+    // 강화나 도감 화면은 뒤쪽 필드가 계속 움직이도록 상태만 바꾸고, 일시 정지 화면은 시간까지 멈춘다
+    public void Pause(bool stopTime = false)
     {
         if (CurrentState != GameState.Playing) return;
 
+        if (stopTime) Time.timeScale = 0f;
         ChangeState(GameState.Paused);
     }
 
@@ -111,6 +113,7 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
     {
         if (CurrentState != GameState.Paused) return;
 
+        Time.timeScale = 1f;
         ChangeState(GameState.Playing);
     }
 

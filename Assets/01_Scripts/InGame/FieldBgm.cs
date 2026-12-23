@@ -14,7 +14,7 @@ public class FieldBgm : MonoBehaviour
             case GameState.GameClear:
                 BgmManager.Stop();
                 break;
-            case GameState.Playing when gameFlow.IsBossBattle:
+            case GameState.Playing or GameState.Paused when gameFlow.IsBossBattle:
                 BgmManager.Play(BgmType.Mawang);
                 break;
             default:

@@ -14,8 +14,10 @@ public class HitStop : MonoBehaviour
 
         _isStopping = false;
 
-        // 게임 오버로 멈춘 시간은 풀지 않는다
-        if (GameFlowManager.Instance.CurrentState != GameState.GameOver) Time.timeScale = 1f;
+        // 게임 오버나 일시 정지로 멈춘 시간은 풀지 않는다
+        if (GameFlowManager.Instance.CurrentState is GameState.GameOver or GameState.Paused) return;
+
+        Time.timeScale = 1f;
     }
 
     // duration은 실제로 흐르는 시간(초)이다
