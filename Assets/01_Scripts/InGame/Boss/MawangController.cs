@@ -1,0 +1,198 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// 마왕의 유한 상태 머신. 쫓아가기 → (전조) → 패턴 → 쫓아가기를 되풀이한다.
+// 패턴을 추가하려면 BossPatternType과 boss_patterns 테이블에 넣고, MawangPatternState를 상속해 _patternStates에 등록한다
+[RequireComponent(typeof(Mawang))]
+public class MawangController : MonoBehaviour
+{
+    [SerializeField] private Looty _looty;
+    [SerializeField] private MawangAnimation _animation;
+    [SerializeField] private SpriteTint _tint;
+    [SerializeField] private AreaWarning _warningPrefab;
+    [SerializeField] private Meteor _meteorPrefab;
+    [SerializeField] private CameraShaker _cameraShaker;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _impactClip;
+
+    // 발이 닿을 수 있는 바닥(월드 좌표)
+    [SerializeField] private Rect _moveArea = new Rect(-8f, -3.7f, 16f, 4.7f);
+
+    // Looty에게 이만큼 다가가면 멈춘다
+    [SerializeField] private float _stopDistance = 1.8f;
+    [SerializeField] private float _deathDuration = 1.2f;
+
+    private readonly Dictionary<BossPatternType, MawangPatternState> _patternStates =
+        new Dictionary<BossPatternType, MawangPatternState>();
+    private readonly Dictionary<BossPatternType, float> _readyTimes = new Dictionary<BossPatternType, float>();
+
+    private SpriteRenderer _spriteRenderer;
+    private MawangChaseState _chaseState;
+    private MawangWindupState _windupState;
+    private MawangDeadState _deadState;
+    private MawangState _current;
+
+    public Mawang Mawang { get; private set; }
+    public Looty Looty => _looty;
+    public MawangAnimation Animation => _animation;
+    public SpriteTint Tint => _tint;
+    public Meteor MeteorPrefab => _meteorPrefab;
+    public float DeathDuration => _deathDuration;
+
+    // 스프라이트의 배율. 그림에서 잰 거리에 곱해 쓴다
+    public float Scale => _animation.transform.lossyScale.y;
+
+    public Vector2 Position
+    {
+        get => transform.position;
+        set => transform.position = Clamp(value);
+    }
+
+    // 발이 바닥에서 떠 있는 높이. 그림자는 바닥에 남는다
+    public float Height
+    {
+        set => _animation.transform.localPosition = Vector3.up * value;
+    }
+
+    private void Awake()
+    {
+        Mawang = GetComponent<Mawang>();
+        _spriteRenderer = _animation.GetComponent<SpriteRenderer>();
+
+        _chaseState = new MawangChaseState(this);
+        _windupState = new MawangWindupState(this);
+        _deadState = new MawangDeadState(this);
+        _patternStates[BossPatternType.Attack] = new MawangAttackState(this);
+        _patternStates[BossPatternType.Stomp] = new MawangStompState(this);
+        _patternStates[BossPatternType.MeteorFall] = new MawangMeteorFallState(this);
+        _patternStates[BossPatternType.Breaker] = new MawangBreakerState(this);
+    }
+
+    private void OnEnable()
+    {
+        Mawang.Died += Die;
+    }
+
+    private void OnDisable()
+    {
+        Mawang.Died -= Die;
+    }
+
+    private void Start()
+    {
+        _animation.Play(MawangMotion.Idle, GetFacingToLooty());
+    }
+
+    private void Update()
+    {
+        SortWithLooty();
+
+        // 등장 연출이 끝나고 전투가 시작될 때까지 서서 기다린다. 쓰러지는 연출은 클리어한 뒤에 이어진다
+        if (!GameFlowManager.Instance.IsPlaying && _current != _deadState) return;
+
+        if (_current == null) Chase();
+        _current.Tick(Time.deltaTime);
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireCube(_moveArea.center, _moveArea.size);
+    }
+
+    public void Chase()
+    {
+        ChangeState(_chaseState);
+    }
+
+    // 전조가 있는 패턴은 먼저 멈춰 서서 힘을 모은다
+    public void StartPattern(BossPattern pattern)
+    {
+        _readyTimes[pattern.Pattern] = Time.time + pattern.Cooldown;
+
+        MawangPatternState next = _patternStates[pattern.Pattern];
+        next.SetPattern(pattern);
+        if (pattern.Windup <= 0f)
+        {
+            ChangeState(next);
+            return;
+        }
+
+        _windupState.SetNext(next);
+        ChangeState(_windupState);
+    }
+
+    public void ChangeState(MawangState next)
+    {
+        _current?.Exit();
+        _current = next;
+        _current.Enter();
+    }
+
+    public bool TryPickPattern(out BossPattern pattern)
+    {
+        float distance = GroundArea.GetDistance(Position, _looty.GroundPosition);
+        return BossPatternPicker.TryPick(Mawang.Patterns, distance, IsReady, out pattern);
+    }
+
+    // 멈출 거리까지 다가갔으면 false
+    public bool TryMoveToLooty(float deltaTime)
+    {
+        if (GroundArea.GetDistance(Position, _looty.GroundPosition) <= _stopDistance) return false;
+
+        Position = Vector2.MoveTowards(Position, _looty.GroundPosition, Mawang.MoveSpeed * deltaTime);
+        return true;
+    }
+
+    public FacingDirection GetFacingToLooty()
+    {
+        Vector2 offset = _looty.GroundPosition - Position;
+        if (Mathf.Abs(offset.x) >= Mathf.Abs(offset.y)) return offset.x < 0f ? FacingDirection.West : FacingDirection.East;
+
+        return offset.y < 0f ? FacingDirection.South : FacingDirection.North;
+    }
+
+    public float GetDamage(BossPattern pattern)
+    {
+        return Mawang.AttackPower * pattern.DamageMultiplier;
+    }
+
+    public void ShowWarning(Vector2 center, float radius, float duration)
+    {
+        Instantiate(_warningPrefab, center, Quaternion.identity).Show(radius, duration);
+    }
+
+    // 땅을 울리는 공격이 닿는 순간의 연출
+    public void PlayImpact(float shakeStrength)
+    {
+        _cameraShaker.Shake(shakeStrength, 0.35f);
+        _audioSource.PlayOneShot(_impactClip);
+    }
+
+    public Vector2 Clamp(Vector2 position)
+    {
+        return new Vector2(
+            Mathf.Clamp(position.x, _moveArea.xMin, _moveArea.xMax),
+            Mathf.Clamp(position.y, _moveArea.yMin, _moveArea.yMax));
+    }
+
+    private bool IsReady(BossPatternType pattern)
+    {
+        // 서버에만 있고 아직 구현하지 않은 패턴은 고르지 않는다
+        if (!_patternStates.ContainsKey(pattern)) return false;
+
+        return !_readyTimes.TryGetValue(pattern, out float readyTime) || Time.time >= readyTime;
+    }
+
+    private void Die()
+    {
+        ChangeState(_deadState);
+        GameFlowManager.Instance.GameClear();
+    }
+
+    // 발이 더 아래에 있는 쪽을 앞에 그린다. 뒤로 갈 때는 Looty의 그림자(-1)보다도 뒤에 둔다
+    private void SortWithLooty()
+    {
+        _spriteRenderer.sortingOrder = Position.y < _looty.GroundPosition.y ? 1 : -2;
+    }
+}
