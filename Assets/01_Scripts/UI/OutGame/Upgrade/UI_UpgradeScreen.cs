@@ -149,9 +149,11 @@ public class UI_UpgradeScreen : MonoBehaviour
         switch (UpgradeManager.Instance.TryPurchase(slot.Type))
         {
             case UpgradeResult.Success:
+                SfxManager.Play(SfxType.UpgradeSuccess);
                 _rivet.Say(RivetSituation.Purchased);
                 break;
             case UpgradeResult.StageCompleted:
+                SfxManager.Play(SfxType.UpgradeSuccess);
                 _rivet.Say(_slots.Count == 0 ? RivetSituation.AllCompleted : RivetSituation.Completed);
                 break;
             case UpgradeResult.NotEnoughGold:

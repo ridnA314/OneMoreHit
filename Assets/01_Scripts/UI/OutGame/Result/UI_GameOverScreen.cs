@@ -32,6 +32,8 @@ public class UI_GameOverScreen : MonoBehaviour
 
     private void OnDestroy()
     {
+        // 다음 씬의 배경음악과 겹치지 않게 한다
+        SfxManager.Stop(SfxType.GameOver);
         if (GameFlowManager.Instance != null) GameFlowManager.Instance.StateChanged -= OnStateChanged;
     }
 
@@ -49,6 +51,7 @@ public class UI_GameOverScreen : MonoBehaviour
         int earnedPoint = RebirthManager.Instance == null ? 0 : RebirthManager.Instance.EarnedPoint;
         _rebirthPointText.text = "+" + ResultText.GetCount(earnedPoint);
         _content.SetActive(true);
+        SfxManager.Play(SfxType.GameOver);
     }
 
     private void Rebirth()

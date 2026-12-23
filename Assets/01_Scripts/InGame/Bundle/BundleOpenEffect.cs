@@ -60,6 +60,7 @@ public class BundleOpenEffect : MonoBehaviour
     {
         // 떨어지는 중에 열려도 두 연출이 겹치지 않게 한다
         GetComponent<BundleAppearEffect>().Finish();
+        SfxManager.Play(SfxType.BundleOpen);
         _isPlaying = true;
     }
 

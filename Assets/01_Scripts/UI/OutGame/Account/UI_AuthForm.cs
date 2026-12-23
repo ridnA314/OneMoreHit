@@ -17,6 +17,7 @@ public class UI_AuthForm : MonoBehaviour
     [SerializeField] private TextMeshProUGUI _messageText;
     [SerializeField] private Color _noticeColor;
     [SerializeField] private Color _errorColor;
+    [SerializeField] private SfxType _failSound;
 
     private UI_AuthField[] _fields;
 
@@ -129,6 +130,7 @@ public class UI_AuthForm : MonoBehaviour
             field.SetError(field == wrongField);
         }
 
+        SfxManager.Play(_failSound);
         ShowMessage(message, _errorColor);
     }
 

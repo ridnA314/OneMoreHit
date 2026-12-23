@@ -88,6 +88,7 @@ GameObject:
   - component: {fileID: 976687920683179271}
   - component: {fileID: 5041146332105401671}
   - component: {fileID: 2534206123882674701}
+  - component: {fileID: 5268331818454263248}
   m_Layer: 5
   m_Name: UI_SkillNode
   m_TagString: Untagged
@@ -242,6 +243,20 @@ MonoBehaviour:
     Hover: {fileID: 21300000, guid: 42730899c5d7f20489671dd1417631a9, type: 3}
     Click: {fileID: 21300000, guid: 4d26bb903f3e55f4ea62ed757ba3b51c, type: 3}
   _lockedIconColor: {r: 0.55, g: 0.55, b: 0.6, a: 1}
+--- !u!114 &5268331818454263248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3478406343513957591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 4
+  _clickSound: 5
 --- !u!1 &3955149420706374253
 GameObject:
   m_ObjectHideFlags: 0

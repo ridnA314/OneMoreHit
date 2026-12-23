@@ -5,10 +5,15 @@ public class MawangAttackState : MawangPatternState
 {
     // Maou_Attack_4dir: 16fps, 16장 중 8번에서 손톱이 닿는다
     private const float FrameRate = 16f;
+    private const float ClawTime = 8f / FrameRate;
+
+    // 휘두르는 소리는 0.23초 뒤에 가장 크다. 손톱이 닿는 순간과 맞춘다
+    private static readonly SoundCue[] SwingSounds = { new SoundCue(ClawTime - 0.23f, SfxType.MawangAttack) };
 
     protected override MawangMotion Motion => MawangMotion.Attacking;
     protected override float Duration => 16f / FrameRate;
-    protected override float HitTime => 8f / FrameRate;
+    protected override float HitTime => ClawTime;
+    protected override SoundCue[] Sounds => SwingSounds;
 
     public MawangAttackState(MawangController boss) : base(boss)
     {

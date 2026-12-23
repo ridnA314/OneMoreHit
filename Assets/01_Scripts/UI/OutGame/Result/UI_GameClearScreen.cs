@@ -32,6 +32,8 @@ public class UI_GameClearScreen : MonoBehaviour
 
     private void OnDestroy()
     {
+        // 다음 씬의 배경음악과 겹치지 않게 한다
+        SfxManager.Stop(SfxType.GameClear);
         if (GameFlowManager.Instance != null) GameFlowManager.Instance.StateChanged -= OnStateChanged;
     }
 
@@ -50,6 +52,7 @@ public class UI_GameClearScreen : MonoBehaviour
         _upgradeText.text = ResultText.GetCount(UpgradeManager.Instance.TotalPurchaseCount) + "회";
         _clickText.text = ResultText.GetCount(PlayRecordManager.Instance.TotalClicks) + "회";
         _content.SetActive(true);
+        SfxManager.Play(SfxType.GameClear);
     }
 
     private void GoToTitle()

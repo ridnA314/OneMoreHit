@@ -56,6 +56,7 @@ public class ItemSellEffect : MonoBehaviour
     {
         // 솟아오르는 중에 팔려도 두 연출이 겹치지 않게 한다
         GetComponent<ItemAppearEffect>().Finish();
+        SfxManager.Play(SfxType.ItemSell);
 
         // 아이템이 작아져도 글자 크기는 유지한다
         _text.transform.SetParent(_spriteRenderer.transform.parent, true);

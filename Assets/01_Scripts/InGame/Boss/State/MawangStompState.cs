@@ -20,7 +20,8 @@ public class MawangStompState : MawangPatternState
 
     protected override void Hit()
     {
-        Boss.PlayImpact(ShakeStrength);
+        Boss.ShakeGround(ShakeStrength);
+        SfxManager.Play(SfxType.MawangStomp);
         if (!GroundArea.Contains(Boss.Position, Pattern.HitRange, Boss.Looty.GroundPosition)) return;
 
         Boss.Looty.TakeDamage(Boss.GetDamage(Pattern), Boss.Position);

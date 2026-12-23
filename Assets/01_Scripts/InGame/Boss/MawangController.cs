@@ -16,8 +16,6 @@ public class MawangController : MonoBehaviour
     [SerializeField] private AreaWarning _warningPrefab;
     [SerializeField] private Meteor _meteorPrefab;
     [SerializeField] private CameraShaker _cameraShaker;
-    [SerializeField] private AudioSource _audioSource;
-    [SerializeField] private AudioClip _impactClip;
 
     // 발이 닿을 수 있는 바닥(월드 좌표)
     [SerializeField] private Rect _moveArea = new Rect(-8f, -3.7f, 16f, 4.1f);
@@ -177,10 +175,9 @@ public class MawangController : MonoBehaviour
     }
 
     // 땅을 울리는 공격이 닿는 순간의 연출
-    public void PlayImpact(float shakeStrength)
+    public void ShakeGround(float strength)
     {
-        _cameraShaker.Shake(shakeStrength, 0.35f);
-        _audioSource.PlayOneShot(_impactClip);
+        _cameraShaker.Shake(strength, 0.35f);
     }
 
     public Vector2 Clamp(Vector2 position)

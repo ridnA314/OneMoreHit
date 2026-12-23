@@ -800,6 +800,7 @@ GameObject:
   - component: {fileID: 6236258010385599935}
   - component: {fileID: 8513593816734489667}
   - component: {fileID: 2555543764477142631}
+  - component: {fileID: 1370662225572734780}
   m_Layer: 5
   m_Name: UI_ClaimButton
   m_TagString: Untagged
@@ -910,6 +911,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1370662225572734780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4390457895833109218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 2
+  _clickSound: 3
 --- !u!1 &5510024822866946492
 GameObject:
   m_ObjectHideFlags: 0
@@ -922,6 +937,7 @@ GameObject:
   - component: {fileID: 1348198644060931109}
   - component: {fileID: 5479555803407637034}
   - component: {fileID: 1846358194546745476}
+  - component: {fileID: 1412572134089132219}
   m_Layer: 5
   m_Name: UI_CloseButton
   m_TagString: Untagged
@@ -1030,6 +1046,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1412572134089132219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5510024822866946492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 2
+  _clickSound: 3
 --- !u!1 &6049369198781397744
 GameObject:
   m_ObjectHideFlags: 0

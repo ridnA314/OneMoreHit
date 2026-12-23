@@ -28,6 +28,11 @@ public class BundleAppearEffect : MonoBehaviour
         Apply(0f);
     }
 
+    private void Start()
+    {
+        SfxManager.Play(SfxType.BundleSpawn);
+    }
+
     private void Update()
     {
         _elapsed += Time.deltaTime;

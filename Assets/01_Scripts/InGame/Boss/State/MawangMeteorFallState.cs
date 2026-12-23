@@ -7,9 +7,12 @@ public class MawangMeteorFallState : MawangPatternState
     private const float FrameRate = 16f;
     private const float ShakeStrength = 0.25f;
 
+    private static readonly SoundCue[] SummonSounds = { new SoundCue(0f, SfxType.MeteorSummon) };
+
     protected override MawangMotion Motion => MawangMotion.MeteorPulling;
     protected override float Duration => 32f / FrameRate;
     protected override float HitTime => 19f / FrameRate;
+    protected override SoundCue[] Sounds => SummonSounds;
 
     public MawangMeteorFallState(MawangController boss) : base(boss)
     {
@@ -18,6 +21,12 @@ public class MawangMeteorFallState : MawangPatternState
     protected override void Hit()
     {
         Meteor meteor = Object.Instantiate(Boss.MeteorPrefab, Boss.Looty.GroundPosition, Quaternion.identity);
-        meteor.Fall(Boss, Boss.GetDamage(Pattern), Pattern.HitRange, () => Boss.PlayImpact(ShakeStrength));
+        meteor.Fall(Boss, Boss.GetDamage(Pattern), Pattern.HitRange, PlayImpact);
+    }
+
+    private void PlayImpact()
+    {
+        Boss.ShakeGround(ShakeStrength);
+        SfxManager.Play(SfxType.MeteorImpact);
     }
 }

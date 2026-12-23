@@ -16,8 +16,6 @@ public class LootyHitFeedback : MonoBehaviour
     [SerializeField] private SpriteTint _tint;
     [SerializeField] private DamageTextSpawner _damageText;
     [SerializeField] private HitSpark _sparkPrefab;
-    [SerializeField] private AudioSource _audioSource;
-    [SerializeField] private AudioClip _hitClip;
     [SerializeField] private Color _sparkColor = new Color(1f, 0.75f, 0.75f);
 
     // 약한 타격과 가장 강한 타격의 값. 그 사이는 잃은 체력에 비례한다
@@ -25,6 +23,9 @@ public class LootyHitFeedback : MonoBehaviour
     [SerializeField] private Vector2 _shake = new Vector2(0.12f, 0.32f);
     [SerializeField] private Vector2 _stopDuration = new Vector2(0.04f, 0.1f);
     [SerializeField] private Vector2 _sparkScale = new Vector2(0.8f, 1.3f);
+
+    // 타격의 세기(0~1)가 이보다 크면 강하게 맞은 소리를 낸다
+    [SerializeField, Range(0f, 1f)] private float _heavySoundPower = 0.45f;
 
     [Header("여신의 가호")]
     [SerializeField] private string _reviveMessage = "여신의 가호!";
@@ -64,8 +65,8 @@ public class LootyHitFeedback : MonoBehaviour
         _sparkPrefab.Show(contact, _sparkColor, Pick(_sparkScale, power));
         _move.Knockback(away, Pick(_knockbackSpeed, power));
 
-        _audioSource.pitch = Mathf.Lerp(1.1f, 0.85f, power);
-        _audioSource.PlayOneShot(_hitClip);
+        SfxType sound = power >= _heavySoundPower ? SfxType.LootyHeavyHit : SfxType.LootyHit;
+        SfxManager.Play(sound, 1f, Mathf.Lerp(1.1f, 0.85f, power));
         _cameraShaker.Shake(Pick(_shake, power), 0.3f);
         _hitStop.Play(Pick(_stopDuration, power));
     }

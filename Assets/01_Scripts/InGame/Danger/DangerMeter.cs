@@ -18,7 +18,7 @@ public class DangerMeter : MonoBehaviour
         }
     }
 
-    // 마지막 단계가 진행된 비율(0~1). 배경음악을 넣으면 불길한 음악으로 섞는 비율도 이 값을 쓴다
+    // 마지막 단계가 진행된 비율(0~1). 배경음악을 불길한 음악으로 섞는 비율도 이 값을 쓴다
     public float ImminentProgress => Mathf.InverseLerp(_imminentRatio, 1f, GetFarmingProgress());
 
     private static float GetFarmingProgress()

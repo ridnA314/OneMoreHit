@@ -854,6 +854,7 @@ GameObject:
   - component: {fileID: 4105297627260714705}
   - component: {fileID: 6139392523515978329}
   - component: {fileID: 1968046378004005902}
+  - component: {fileID: 4823243013619953687}
   m_Layer: 5
   m_Name: ConfirmButton
   m_TagString: Untagged
@@ -962,6 +963,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &4823243013619953687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3180720271944262055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 4
+  _clickSound: 5
 --- !u!1 &3595782719593678144
 GameObject:
   m_ObjectHideFlags: 0
@@ -1732,6 +1747,7 @@ GameObject:
   - component: {fileID: 2034712208377781837}
   - component: {fileID: 2282847700659213807}
   - component: {fileID: 8910003675807000685}
+  - component: {fileID: 7847138941082534862}
   m_Layer: 5
   m_Name: RebirthButton
   m_TagString: Untagged
@@ -1840,6 +1856,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7847138941082534862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6243666837503387779}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 4
+  _clickSound: 5
 --- !u!1 &6727238421066249387
 GameObject:
   m_ObjectHideFlags: 0
@@ -2938,6 +2968,7 @@ GameObject:
   - component: {fileID: 1998621389395771577}
   - component: {fileID: 5569790680716625967}
   - component: {fileID: 5339801397003334630}
+  - component: {fileID: 7522365744572175671}
   m_Layer: 5
   m_Name: CancelButton
   m_TagString: Untagged
@@ -3046,6 +3077,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7522365744572175671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8468603468242259536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 4
+  _clickSound: 5
 --- !u!1 &8596618632047170620
 GameObject:
   m_ObjectHideFlags: 0

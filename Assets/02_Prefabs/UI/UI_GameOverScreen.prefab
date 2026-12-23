@@ -266,6 +266,7 @@ GameObject:
   - component: {fileID: 1286889699187636814}
   - component: {fileID: 7070075119828796532}
   - component: {fileID: 1924810196160149502}
+  - component: {fileID: 5319294858259099122}
   m_Layer: 5
   m_Name: UI_QuitButton
   m_TagString: Untagged
@@ -376,6 +377,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &5319294858259099122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003371287858172017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 2
+  _clickSound: 3
 --- !u!1 &2093239495733940928
 GameObject:
   m_ObjectHideFlags: 0
@@ -752,6 +767,7 @@ GameObject:
   - component: {fileID: 5555129975167118660}
   - component: {fileID: 1484548351387544582}
   - component: {fileID: 4897109048772807756}
+  - component: {fileID: 513393469490087908}
   m_Layer: 5
   m_Name: UI_RebirthButton
   m_TagString: Untagged
@@ -860,6 +876,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &513393469490087908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3394535224382175377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bd5e8fc9a10d147993d79e33bc1f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_ButtonSound
+  _hoverSound: 2
+  _clickSound: 3
 --- !u!1 &3521437366935819577
 GameObject:
   m_ObjectHideFlags: 0

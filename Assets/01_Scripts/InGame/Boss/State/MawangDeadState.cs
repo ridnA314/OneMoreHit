@@ -11,7 +11,14 @@ public class MawangDeadState : MawangState
     {
         Boss.Tint.IsCharging = true;
         Boss.Animation.Continue(MawangMotion.Idle, Boss.Animation.Facing);
-        Boss.PlayImpact(0.3f);
+        Boss.ShakeGround(0.3f);
+
+        // 준비하던 공격의 소리가 쓰러진 뒤에 터지지 않게 한다
+        SfxManager.Stop(SfxType.MawangAttack);
+        SfxManager.Stop(SfxType.MeteorSummon);
+        SfxManager.Stop(SfxType.SwordSummon);
+        SfxManager.Stop(SfxType.SwordSlam);
+        SfxManager.Play(SfxType.MawangFall);
     }
 
     protected override void OnTick(float deltaTime)

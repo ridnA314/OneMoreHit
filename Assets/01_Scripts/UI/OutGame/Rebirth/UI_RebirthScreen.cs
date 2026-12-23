@@ -35,6 +35,7 @@ public class UI_RebirthScreen : MonoBehaviour
     {
         // 두 번 눌러 회차가 두 번 넘어가지 않게 한다
         _rebirthButton.interactable = false;
+        SfxManager.Play(SfxType.Rebirth);
         RebirthManager.Instance.StartNextRun();
         SceneManager.LoadScene(_gameSceneName);
     }

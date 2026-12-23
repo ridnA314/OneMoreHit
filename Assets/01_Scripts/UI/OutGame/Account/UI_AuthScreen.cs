@@ -47,6 +47,7 @@ public class UI_AuthScreen : MonoBehaviour
 
         if (result.IsSuccess)
         {
+            SfxManager.Play(SfxType.LogInSuccess);
             SceneManager.LoadScene(PlayerDataManager.Progress.IsRebirthing ? _rebirthSceneName : _nextSceneName);
             return;
         }
@@ -63,6 +64,7 @@ public class UI_AuthScreen : MonoBehaviour
 
         if (result.IsSuccess)
         {
+            SfxManager.Play(SfxType.SignUpSuccess);
             ShowLogIn(result.Account.Email, AuthText.SignedUp);
             return;
         }

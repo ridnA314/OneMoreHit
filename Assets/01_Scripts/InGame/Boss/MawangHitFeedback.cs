@@ -15,8 +15,6 @@ public class MawangHitFeedback : MonoBehaviour, IHitReaction
     [SerializeField] private HitRecoil _recoil;
     [SerializeField] private DamageTextSpawner _damageText;
     [SerializeField] private HitSpark _sparkPrefab;
-    [SerializeField] private AudioSource _audioSource;
-    [SerializeField] private AudioClip _hitClip;
 
     // 빠르게 때려도 눈이 부시거나 공격 동작이 가려지지 않을 만큼만 번쩍인다
     [SerializeField, Range(0f, 1f)] private float _flashStrength = 0.4f;
@@ -53,8 +51,8 @@ public class MawangHitFeedback : MonoBehaviour, IHitReaction
             isCritical ? _criticalSparkColor : _sparkColor, isCritical ? _criticalSparkScale : 1f);
 
         // 같은 소리가 기계처럼 반복되지 않게 높낮이를 조금씩 바꾼다
-        _audioSource.pitch = isCritical ? 0.75f : Random.Range(0.92f, 1.12f);
-        _audioSource.PlayOneShot(_hitClip, isCritical ? 1f : _volume);
+        float pitch = isCritical ? 0.75f : Random.Range(0.92f, 1.12f);
+        SfxManager.Play(SfxType.MawangHit, isCritical ? 1f : _volume, pitch);
 
         if (!isCritical) return;
 

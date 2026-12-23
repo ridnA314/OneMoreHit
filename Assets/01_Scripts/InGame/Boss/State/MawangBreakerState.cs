@@ -12,6 +12,14 @@ public class MawangBreakerState : MawangPatternState
     private const float BaseHeight = 1.2f;
     private const float HeightPerDistance = 0.18f;
 
+    // 5번에서 검이 나타나고 24번에서 땅에 박힌다. 45번에서 뽑으면 소리의 충격이 82번과 맞는다
+    private static readonly SoundCue[] SwordSounds =
+    {
+        new SoundCue(5f / FrameRate, SfxType.SwordSummon),
+        new SoundCue(24f / FrameRate, SfxType.SwordPlant),
+        new SoundCue(45f / FrameRate, SfxType.SwordSlam),
+    };
+
     private Vector2 _start;
     private Vector2 _landing;
     private Vector2 _target;
@@ -21,6 +29,7 @@ public class MawangBreakerState : MawangPatternState
     protected override MawangMotion Motion => MawangMotion.Breaking;
     protected override float Duration => 100f / FrameRate;
     protected override float HitTime => 82f / FrameRate;
+    protected override SoundCue[] Sounds => SwordSounds;
 
     public MawangBreakerState(MawangController boss) : base(boss)
     {
@@ -47,7 +56,7 @@ public class MawangBreakerState : MawangPatternState
 
     protected override void Hit()
     {
-        Boss.PlayImpact(ShakeStrength);
+        Boss.ShakeGround(ShakeStrength);
         if (!GroundArea.Contains(_target, Pattern.HitRange, Boss.Looty.GroundPosition)) return;
 
         Boss.Looty.TakeDamage(Boss.GetDamage(Pattern), Boss.Position);
