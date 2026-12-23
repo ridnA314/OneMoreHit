@@ -6,6 +6,9 @@ public struct ItemData
 {
     public string Id;
     public string Name;
+
+    // 도감에 보이는 두 줄 설명
+    public string Description;
     public BundleGrade Grade;
     public int Price;
 }

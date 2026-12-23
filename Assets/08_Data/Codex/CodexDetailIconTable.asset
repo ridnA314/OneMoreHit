@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e10ce48b602a374caccf7baa51d5d33, type: 3}
+  m_Name: CodexDetailIconTable
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSpriteTableSO
+  _entries:
+  - Id: crayon
+    Sprite: {fileID: -1045955641, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: ugly_doll
+    Sprite: {fileID: -1219406119, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: broken_helmet
+    Sprite: {fileID: -1300362704, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: worn_cloak
+    Sprite: {fileID: -885711353, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: bakery_coupon
+    Sprite: {fileID: -1990147529, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: mended_doll
+    Sprite: {fileID: -1981937457, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: iron_helmet
+    Sprite: {fileID: -686703620, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: silk_cloak
+    Sprite: {fileID: 1496506289, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: royal_gold_button
+    Sprite: {fileID: -143686674, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: golden_doll
+    Sprite: {fileID: 597890669, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: golden_helmet
+    Sprite: {fileID: 1924682608, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: golden_cloak
+    Sprite: {fileID: -2191510, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: forgotten_crown
+    Sprite: {fileID: -1227447942, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: ancient_coin
+    Sprite: {fileID: 322859062, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: ancient_bow
+    Sprite: {fileID: -66755927, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: flower_shoes
+    Sprite: {fileID: -2059118219, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: fallen_lightning
+    Sprite: {fileID: -229298629, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: phoenix_feather
+    Sprite: {fileID: -2075763036, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: mythic_sword
+    Sprite: {fileID: -851347014, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}
+  - Id: red_cradle
+    Sprite: {fileID: 1644228463, guid: 5aeb4ded72d740c43bdf56b891b2578f, type: 3}

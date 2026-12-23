@@ -39,6 +39,14 @@ public class CurrencyManager : SingletonBehaviour<CurrencyManager>
         Changed?.Invoke();
     }
 
+    public void AddSkillPoint(int amount)
+    {
+        if (amount <= 0) return;
+
+        SkillPoint += amount;
+        Changed?.Invoke();
+    }
+
     public bool TrySpend(long amount)
     {
         if (amount < 0 || Gold < amount) return false;
