@@ -13,9 +13,11 @@ public class UI_GameTimer : MonoBehaviour
 
     private void Refresh()
     {
-        if (!GameFlowManager.TryGetPlayTime(out float playTime)) return;
+        if (!GameFlowManager.TryGetPlayTime(out double playTime)) return;
 
         TimeSpan timeSpan = TimeSpan.FromSeconds(playTime);
-        _timerText.text = timeSpan.ToString(@"mm\:ss");
+        _timerText.text = timeSpan.TotalHours < 1
+            ? timeSpan.ToString(@"mm\:ss")
+            : $"{(int)timeSpan.TotalHours}:{timeSpan:mm\\:ss}";
     }
 }

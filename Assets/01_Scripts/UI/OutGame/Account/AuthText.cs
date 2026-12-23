@@ -18,6 +18,8 @@ public static class AuthText
                 return "이미 가입된 이메일입니다.";
             case AuthFailReason.InvalidCredentials:
                 return "이메일 또는 비밀번호가 맞지 않습니다.";
+            case AuthFailReason.EmailNotConfirmed:
+                return "메일함에서 인증 링크를 누른 뒤 로그인해 주세요.";
             default:
                 return "서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.";
         }

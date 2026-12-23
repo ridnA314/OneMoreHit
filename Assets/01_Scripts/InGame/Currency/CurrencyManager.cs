@@ -1,14 +1,34 @@
 using System;
 using UnityEngine;
 
-// 보유 골드와 누적 획득 골드. UI의 OnEnable보다 먼저 Instance가 준비되도록 일찍 실행한다
+// 보유 골드와 누적 획득 골드, 스킬 포인트. UI의 OnEnable보다 먼저 Instance가 준비되도록 일찍 실행한다
 [DefaultExecutionOrder(-100)]
 public class CurrencyManager : SingletonBehaviour<CurrencyManager>
 {
     public long AccumulatedGold { get; private set; }
     public long Gold { get; private set; }
+    public int SkillPoint { get; private set; }
 
     public event Action Changed;
+
+    protected override void Awake()
+    {
+        base.Awake();
+
+        PlayerProgress progress = PlayerDataManager.Progress;
+        if (progress == null) return;
+
+        Gold = progress.Gold;
+        AccumulatedGold = progress.AccumulatedGold;
+        SkillPoint = progress.SkillPoint;
+    }
+
+    public void WriteTo(PlayerProgress progress)
+    {
+        progress.Gold = Gold;
+        progress.AccumulatedGold = AccumulatedGold;
+        progress.SkillPoint = SkillPoint;
+    }
 
     public void Add(long amount)
     {
