@@ -68,6 +68,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `Assets/00_Scenes/GameScene.unity`: 플레이 씬. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `EventSystem`이 있고, 매니저는 `---Manager---`, UI는 `---UI---` 아래에 둔다.
 - `Assets/00_Scenes/RebirthScene.unity`: 환생 화면. `UI_RebirthScreen` 프리팹(배경, 여신, 스킬 트리, 확인 팝업)과, `GameScene`과 같은 매니저 중 진행도를 다루는 것들이 있다. 환생하면 `GameScene`으로 돌아간다.
 - 파밍 시간이 다 되면 `BossBattleDirector`가 암전 뒤에 `_farmingObjects`를 끄고 `_battleObjects`(`Mawang`, `Battle_Canvas`)를 켠다. 파밍 중에만 보일 오브젝트를 추가하면 `_farmingObjects`에도 넣는다. 위험 연출은 모두 `DangerMeter`의 값을 따른다.
+- `GameScene`의 ESC는 일시 정지 화면(`UI_PauseScreen`)이 가장 먼저 받는다. ESC로 닫는 메뉴를 추가하면 `GameFlowManager.IsPlaying`일 때만 열고 `Pause()`를 부른다. 그래야 메뉴를 닫은 ESC가 일시 정지 화면까지 열지 않는다.
 - `AccountManager` 오브젝트는 씬이 바뀌어도 남는다. `GameScene`을 바로 재생하면 없으므로 거기 붙은 매니저들의 `Instance`가 `null`일 수 있다.
 
 ## 캐릭터 · 애니메이션
@@ -83,7 +84,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 크기는 루트의 `localScale`로 조정한다(`Looty`와 `Mamong` 0.8, `Mawang` 프리팹 1.25). 바꾸면 `LootyMove._battleArea`(몸 중심)와 `MawangController._moveArea`(발밑)를 발이 닿는 바닥이 같도록 함께 고친다.
 - 마왕전의 피격 연출은 `MawangHitFeedback`과 `LootyHitFeedback`에서 조정한다. 번쩍임은 `SpriteTint`가 `Settings/Shaders/Sprite-Lit-Flash` 머티리얼로 그린다. 마왕 그림의 위치와 크기는 `Recoil`(밀림)과 `Visual`(뛰는 높이, 배율)이 나눠 쓴다.
 - 마왕전의 앞뒤는 `MawangController.IsBehind()`(발끝에서 `_footDepth` 위로 넘어갔는지)로 정한다. `Looty` 레이어에서 Looty 0, Looty 그림자 -1, 마왕 2 또는 -2, 마왕 그림자 -4이고, 마왕 뒤에 떨어진 운석은 마왕 바로 뒤 번호를 쓴다. 그 밖의 운석은 `Effect` 레이어에서 모두의 앞에 그린다.
-- `Time.timeScale`은 `GameFlowManager`(게임 오버)와 `HitStop`(역경직)만 바꾼다.
+- `Time.timeScale`은 `GameFlowManager`(게임 오버, 일시 정지)와 `HitStop`(역경직)만 바꾼다.
 - 마왕의 상태 전환은 Animator가 아니라 `MawangController`가 한다. 패턴을 추가하려면 `BossPatternType`(서버와 DB의 enum 포함)과 `boss_patterns`에 넣고, `MawangPatternState`를 상속한 상태를 `_patternStates`에 등록한다. 때리는 시점과 소리를 내는 시점(`Sounds`)은 각 상태에 프레임 번호로 적혀 있다.
 - 두 Animator Controller 모두 **파라미터와 트랜지션이 하나도 없다**. 상태만 있고 기본 상태는 `LootyIdleL`, `MamongIdle`이다. 상태 전환 로직은 아직 구현되지 않았다.
 
