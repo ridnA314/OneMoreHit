@@ -9,7 +9,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 렌더 파이프라인: URP 2D (`Assets/Settings/UniversalRP.asset`, `Assets/Settings/Renderer2D.asset`, `com.unity.render-pipelines.universal` 17.3.0).
 - 입력: `activeInputHandler: 1` → 새 Input System 패키지(`com.unity.inputsystem` 1.20.0)만 사용. 프로젝트 전역 액션 에셋은 `Assets/Settings/InputSystem_Actions.inputactions`이며 `Player`(Move, Look, Attack, Interact, Crouch, Jump, Previous, Next, Sprint)와 `UI` 맵이 있다.
 - UI 텍스트: TextMesh Pro. TMP 에셋은 `Assets/99_ThirdParty/TextMesh Pro/`에 있다.
-- 기본 해상도 설정: 1920×1080.
+- 기본 해상도 설정: 1920×1080. 웹 해상도는 따로 있다(`defaultScreenWidthWeb`, `defaultScreenHeightWeb`).
+- 웹 빌드의 페이지는 `Assets/WebGLTemplates/OneMoreHit`이다. 웹 해상도의 비율을 지키면서 게임을 창 크기에 맞춘다.
 
 ## 빌드 · 린트 · 테스트
 
@@ -20,7 +21,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 에셋 구조
 
-`Assets/` 최상위 폴더는 번호 접두사를 쓴다: `00_Scenes`, `01_Scripts`, `02_Prefabs`, `03_Sprites`, `04_Animations`, `05_Audio`, `06_Font`, `06_Fonts`, `99_ThirdParty`, 그리고 URP/Input 설정용 `Settings`.
+`Assets/` 최상위 폴더는 번호 접두사를 쓴다: `00_Scenes`, `01_Scripts`, `02_Prefabs`, `03_Sprites`, `04_Animations`, `05_Audio`, `06_Font`, `06_Fonts`, `99_ThirdParty`, 그리고 URP/Input 설정용 `Settings`. `WebGLTemplates`는 Unity가 정한 이름이라 바꾸지 않는다.
 
 - 폰트는 `06_Fonts`에 있다(`MamongPop-Regular` TTF와 TMP 폰트 에셋). 이름이 비슷한 `06_Font`는 비어 있으므로 쓰지 않는다.
 - `.gitignore` 하단의 재배포 비허용 에셋 예시 경로는 `/Assets/99.ThirdParty/...`(점)인데 실제 폴더는 `99_ThirdParty`(밑줄)이다. 이 목록에 경로를 추가할 때는 실제 폴더명을 써야 한다.
