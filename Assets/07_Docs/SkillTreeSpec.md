@@ -192,7 +192,7 @@ graph BT
 
 | 필드 그림 | 규격 | 지금 표시 |
 | --- | --- | --- |
-| 요정 | 약 48×48px, PPU 100, 오른쪽을 보는 그림. `02_Prefabs/Fairy/Fairy`의 SpriteRenderer에 연결 | 빛나는 기본 원 |
+| 요정 | 64×64px 8프레임, PPU 100. `04_Animations/Fairy/FairyFly`로 날갯짓을 반복한다 | `OneMoreHit_Fairy_Fly` (적용함) |
 | 글리치 보따리 | 등급별 그림을 바꾸거나 위에 얹을 효과 | 청록·자홍으로 바뀌는 색 |
 | 신성 보따리와 아이템 | 뒤에 깔 빛 효과 | 금색으로 밝아지는 색 |
 
