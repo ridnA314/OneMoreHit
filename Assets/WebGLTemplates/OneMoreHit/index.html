@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{{ PRODUCT_NAME }}}</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+  </head>
+  <body>
+    <div id="unity-container">
+      <canvas id="unity-canvas" width={{{ WIDTH }}} height={{{ HEIGHT }}} tabindex="-1"></canvas>
+      <div id="unity-loading-bar">
+        <div id="unity-build-title">{{{ PRODUCT_NAME }}}</div>
+        <div id="unity-progress-bar-empty">
+          <div id="unity-progress-bar-full"></div>
+        </div>
+      </div>
+      <div id="unity-warning"></div>
+      <button id="unity-fullscreen-button" type="button" title="전체 화면" aria-label="전체 화면">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+      </button>
+    </div>
+    <script>
+      // 플레이어 설정의 웹 해상도(Default Canvas Width/Height). 화면 비율의 기준으로 쓴다
+      const GAME_WIDTH = {{{ WIDTH }}};
+      const GAME_HEIGHT = {{{ HEIGHT }}};
+      const BUTTON_SPACE = 48;
+
+      const container = document.querySelector("#unity-container");
+      const canvas = document.querySelector("#unity-canvas");
+      const loadingBar = document.querySelector("#unity-loading-bar");
+      const progressBar = document.querySelector("#unity-progress-bar-full");
+      const warningBanner = document.querySelector("#unity-warning");
+      const fullscreenButton = document.querySelector("#unity-fullscreen-button");
+
+      // 비율을 지키면서 창에 꽉 차게 캔버스를 맞춘다. 렌더 해상도는 Unity가 캔버스 크기에 맞춰 바꾼다.
+      // 크기와 위치가 화면 픽셀에서 어긋나면 그림이 흐려지므로 픽셀 단위로 내림한다
+      function fitCanvas() {
+        const pixelRatio = window.devicePixelRatio || 1;
+        const snap = (value) => Math.floor(value * pixelRatio + 0.01) / pixelRatio;
+
+        const scale = Math.min(container.clientWidth / GAME_WIDTH, container.clientHeight / GAME_HEIGHT);
+        const width = snap(GAME_WIDTH * scale);
+        const height = snap(GAME_HEIGHT * scale);
+        const left = snap((container.clientWidth - width) / 2);
+        const top = snap((container.clientHeight - height) / 2);
+
+        canvas.style.width = width + "px";
+        canvas.style.height = height + "px";
+        canvas.style.left = left + "px";
+        canvas.style.top = top + "px";
+
+        // 전체 화면 버튼은 게임을 가리지 않게 여백에 들어갈 때만 보인다
+        const hasRoom = Math.max(left, top) >= BUTTON_SPACE;
+        fullscreenButton.hidden = !hasRoom || !document.fullscreenEnabled || !!document.fullscreenElement;
+      }
+
+      // 경고는 5초 뒤에 사라지고 오류는 남는다
+      function showBanner(message, type) {
+        const line = document.createElement("div");
+        line.innerHTML = message;
+        line.className = type || "";
+        warningBanner.appendChild(line);
+        if (type !== "error") setTimeout(() => line.remove(), 5000);
+      }
+
+      fullscreenButton.addEventListener("click", () => {
+        // 캔버스가 아니라 전체를 키워야 16:9가 아닌 모니터에서도 비율이 유지된다
+        // 브라우저가 거부하면 그대로 둔다. 처리하지 않으면 Unity가 오류 알림 창을 띄운다
+        container.requestFullscreen().catch(() => {});
+        // 버튼에 포커스가 남으면 스페이스 키가 버튼을 다시 누른다
+        canvas.focus();
+      });
+      window.addEventListener("resize", fitCanvas);
+      document.addEventListener("fullscreenchange", fitCanvas);
+      fitCanvas();
+
+      const buildUrl = "Build";
+      const config = {
+        arguments: [],
+        dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+        frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_THREADS
+        workerUrl: buildUrl + "/{{{ WORKER_FILENAME }}}",
+#endif
+#if USE_WASM
+        codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+        symbolsUrl: buildUrl + "/{{{ SYMBOLS_FILENAME }}}",
+#endif
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+        productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+        productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+        showBanner: showBanner,
+      };
+
+      const script = document.createElement("script");
+      script.src = buildUrl + "/{{{ LOADER_FILENAME }}}";
+      script.onload = () => {
+        createUnityInstance(canvas, config, (progress) => {
+          progressBar.style.width = 100 * progress + "%";
+        }).then(() => {
+          loadingBar.style.display = "none";
+        }).catch((message) => {
+          loadingBar.style.display = "none";
+          showBanner(message, "error");
+        });
+      };
+      script.onerror = () => showBanner("게임 파일을 불러오지 못했습니다. 새로 고침해 주세요.", "error");
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>
