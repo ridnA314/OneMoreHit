@@ -3,7 +3,7 @@ using UnityEngine;
 // 양단. 검을 불러내 치켜든 뒤, Looty가 있던 자리로 포물선을 그리며 뛰어올라 내려친다
 public class MawangBreakerState : MawangPatternState
 {
-    // Maou_Breaker_4dir: 32fps, 100장 중 64번에서 뛰어오르고 82번에서 검이 땅에 닿는다
+    // Maou_Breaker_{방향}: 32fps, 100장 중 64번에서 뛰어오르고 82번에서 검이 땅에 닿는다
     private const float FrameRate = 32f;
     private const float LeapTime = 64f / FrameRate;
     private const float ShakeStrength = 0.32f;

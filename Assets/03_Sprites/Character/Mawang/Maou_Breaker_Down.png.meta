@@ -1,0 +1,2815 @@
+fileFormatVersion: 2
+guid: ac1f36325be15954a974eb919aa822e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4096973280380632291
+    second: Maou_Breaker_Down_0
+  - first:
+      213: -960735910888724341
+    second: Maou_Breaker_Down_1
+  - first:
+      213: -6338439941437905847
+    second: Maou_Breaker_Down_2
+  - first:
+      213: -2060788137411427354
+    second: Maou_Breaker_Down_3
+  - first:
+      213: -2904276677682295286
+    second: Maou_Breaker_Down_4
+  - first:
+      213: 2746132260564881684
+    second: Maou_Breaker_Down_5
+  - first:
+      213: 965740468213937937
+    second: Maou_Breaker_Down_6
+  - first:
+      213: 9045188409011498788
+    second: Maou_Breaker_Down_7
+  - first:
+      213: 7880803651120292417
+    second: Maou_Breaker_Down_8
+  - first:
+      213: 45970317215637725
+    second: Maou_Breaker_Down_9
+  - first:
+      213: 5884039767785877676
+    second: Maou_Breaker_Down_10
+  - first:
+      213: -2725621523101132199
+    second: Maou_Breaker_Down_11
+  - first:
+      213: 2597928289493565574
+    second: Maou_Breaker_Down_12
+  - first:
+      213: -8475105635499339676
+    second: Maou_Breaker_Down_13
+  - first:
+      213: -372623910359826929
+    second: Maou_Breaker_Down_14
+  - first:
+      213: 7483452606858043289
+    second: Maou_Breaker_Down_15
+  - first:
+      213: -6092699003807633632
+    second: Maou_Breaker_Down_16
+  - first:
+      213: -2791338472637057634
+    second: Maou_Breaker_Down_17
+  - first:
+      213: -1587191532715935867
+    second: Maou_Breaker_Down_18
+  - first:
+      213: -7789573413235705746
+    second: Maou_Breaker_Down_19
+  - first:
+      213: 2082717494038858776
+    second: Maou_Breaker_Down_20
+  - first:
+      213: -7068586291194577240
+    second: Maou_Breaker_Down_21
+  - first:
+      213: -1116949313455724916
+    second: Maou_Breaker_Down_22
+  - first:
+      213: -82171599232757839
+    second: Maou_Breaker_Down_23
+  - first:
+      213: 3951535126088405828
+    second: Maou_Breaker_Down_24
+  - first:
+      213: -299068152705364258
+    second: Maou_Breaker_Down_25
+  - first:
+      213: 1503624284168316482
+    second: Maou_Breaker_Down_26
+  - first:
+      213: -4085388537905736159
+    second: Maou_Breaker_Down_27
+  - first:
+      213: 6169949444547283109
+    second: Maou_Breaker_Down_28
+  - first:
+      213: 4091383642405367770
+    second: Maou_Breaker_Down_29
+  - first:
+      213: 4069065410995375655
+    second: Maou_Breaker_Down_30
+  - first:
+      213: 2231234861552291234
+    second: Maou_Breaker_Down_31
+  - first:
+      213: 3124273760787399086
+    second: Maou_Breaker_Down_32
+  - first:
+      213: 2367234679620960222
+    second: Maou_Breaker_Down_33
+  - first:
+      213: -3777579951982645201
+    second: Maou_Breaker_Down_34
+  - first:
+      213: 2673129168569501944
+    second: Maou_Breaker_Down_35
+  - first:
+      213: -2786211098210189999
+    second: Maou_Breaker_Down_36
+  - first:
+      213: -6790416521910095536
+    second: Maou_Breaker_Down_37
+  - first:
+      213: -6996812195980758850
+    second: Maou_Breaker_Down_38
+  - first:
+      213: -1942125572498942280
+    second: Maou_Breaker_Down_39
+  - first:
+      213: -1335302171740292845
+    second: Maou_Breaker_Down_40
+  - first:
+      213: 6776225587825962055
+    second: Maou_Breaker_Down_41
+  - first:
+      213: -9014890734842624476
+    second: Maou_Breaker_Down_42
+  - first:
+      213: 3449778979663254983
+    second: Maou_Breaker_Down_43
+  - first:
+      213: 5625384878097794896
+    second: Maou_Breaker_Down_44
+  - first:
+      213: 8611544932134723286
+    second: Maou_Breaker_Down_45
+  - first:
+      213: -8384913770687411374
+    second: Maou_Breaker_Down_46
+  - first:
+      213: 8023515105346880934
+    second: Maou_Breaker_Down_47
+  - first:
+      213: -4480263666954080157
+    second: Maou_Breaker_Down_48
+  - first:
+      213: 6591328863655526027
+    second: Maou_Breaker_Down_49
+  - first:
+      213: 7769487539063590040
+    second: Maou_Breaker_Down_50
+  - first:
+      213: 5609738602900125842
+    second: Maou_Breaker_Down_51
+  - first:
+      213: 2353754863522722649
+    second: Maou_Breaker_Down_52
+  - first:
+      213: 1289987778649997953
+    second: Maou_Breaker_Down_53
+  - first:
+      213: -7074858990375297170
+    second: Maou_Breaker_Down_54
+  - first:
+      213: 1643357772677894443
+    second: Maou_Breaker_Down_55
+  - first:
+      213: 3830462622095186221
+    second: Maou_Breaker_Down_56
+  - first:
+      213: -8039860560302080452
+    second: Maou_Breaker_Down_57
+  - first:
+      213: -813094659102878469
+    second: Maou_Breaker_Down_58
+  - first:
+      213: -6850670873977768739
+    second: Maou_Breaker_Down_59
+  - first:
+      213: 3645848335402332683
+    second: Maou_Breaker_Down_60
+  - first:
+      213: 4051315045586122813
+    second: Maou_Breaker_Down_61
+  - first:
+      213: -5590667699947685703
+    second: Maou_Breaker_Down_62
+  - first:
+      213: -9130922864492080604
+    second: Maou_Breaker_Down_63
+  - first:
+      213: 1436068518280667979
+    second: Maou_Breaker_Down_64
+  - first:
+      213: -3253674269650884570
+    second: Maou_Breaker_Down_65
+  - first:
+      213: 1287735666123305593
+    second: Maou_Breaker_Down_66
+  - first:
+      213: -8261517860571772328
+    second: Maou_Breaker_Down_67
+  - first:
+      213: -7745116393486628699
+    second: Maou_Breaker_Down_68
+  - first:
+      213: -1580055172045060290
+    second: Maou_Breaker_Down_69
+  - first:
+      213: -6461525786870874094
+    second: Maou_Breaker_Down_70
+  - first:
+      213: -470143099107825371
+    second: Maou_Breaker_Down_71
+  - first:
+      213: -8527716730283549679
+    second: Maou_Breaker_Down_72
+  - first:
+      213: 5163819723832152529
+    second: Maou_Breaker_Down_73
+  - first:
+      213: 2037368784279820327
+    second: Maou_Breaker_Down_74
+  - first:
+      213: -6827361413667663688
+    second: Maou_Breaker_Down_75
+  - first:
+      213: -5732919916076732254
+    second: Maou_Breaker_Down_76
+  - first:
+      213: -4054332884497021494
+    second: Maou_Breaker_Down_77
+  - first:
+      213: 518422957662090455
+    second: Maou_Breaker_Down_78
+  - first:
+      213: -4250680346601384181
+    second: Maou_Breaker_Down_79
+  - first:
+      213: 2934505492815681883
+    second: Maou_Breaker_Down_80
+  - first:
+      213: 6092088888171999260
+    second: Maou_Breaker_Down_81
+  - first:
+      213: 1370879323399776934
+    second: Maou_Breaker_Down_82
+  - first:
+      213: -7002952415451390131
+    second: Maou_Breaker_Down_83
+  - first:
+      213: -788140324608025800
+    second: Maou_Breaker_Down_84
+  - first:
+      213: -7244733380615512662
+    second: Maou_Breaker_Down_85
+  - first:
+      213: -6679063051342463364
+    second: Maou_Breaker_Down_86
+  - first:
+      213: -6590025899465942569
+    second: Maou_Breaker_Down_87
+  - first:
+      213: 8531638907382767678
+    second: Maou_Breaker_Down_88
+  - first:
+      213: -2570237599127385607
+    second: Maou_Breaker_Down_89
+  - first:
+      213: 6529123632811014067
+    second: Maou_Breaker_Down_90
+  - first:
+      213: -3005719871379187923
+    second: Maou_Breaker_Down_91
+  - first:
+      213: -3093308923133078530
+    second: Maou_Breaker_Down_92
+  - first:
+      213: -5934125598796798979
+    second: Maou_Breaker_Down_93
+  - first:
+      213: -6387101074507775586
+    second: Maou_Breaker_Down_94
+  - first:
+      213: -2377041870287151778
+    second: Maou_Breaker_Down_95
+  - first:
+      213: -245906854630403048
+    second: Maou_Breaker_Down_96
+  - first:
+      213: -5357630548113514633
+    second: Maou_Breaker_Down_97
+  - first:
+      213: 6953517641935933250
+    second: Maou_Breaker_Down_98
+  - first:
+      213: 975636236049228805
+    second: Maou_Breaker_Down_99
+  - first:
+      213: -541183653878625075
+    second: Maou_Breaker_Down_100
+  - first:
+      213: -7148038233754405467
+    second: Maou_Breaker_Down_101
+  - first:
+      213: 7236914750304265021
+    second: Maou_Breaker_Down_102
+  - first:
+      213: -3963300405663981141
+    second: Maou_Breaker_Down_103
+  - first:
+      213: -5272991346934997412
+    second: Maou_Breaker_Down_104
+  - first:
+      213: -2566349182132277165
+    second: Maou_Breaker_Down_105
+  - first:
+      213: -2265781069864886721
+    second: Maou_Breaker_Down_106
+  - first:
+      213: -5624813538224475223
+    second: Maou_Breaker_Down_107
+  - first:
+      213: 6112478826100493515
+    second: Maou_Breaker_Down_108
+  - first:
+      213: -9117407367250741768
+    second: Maou_Breaker_Down_109
+  - first:
+      213: -5797496504443947361
+    second: Maou_Breaker_Down_110
+  - first:
+      213: -6087292786711770584
+    second: Maou_Breaker_Down_111
+  - first:
+      213: -1491996844657199616
+    second: Maou_Breaker_Down_112
+  - first:
+      213: 2800348668272629615
+    second: Maou_Breaker_Down_113
+  - first:
+      213: -1675326198462710372
+    second: Maou_Breaker_Down_114
+  - first:
+      213: 8141514251092472673
+    second: Maou_Breaker_Down_115
+  - first:
+      213: 5902591054543792011
+    second: Maou_Breaker_Down_116
+  - first:
+      213: -7026449484663722615
+    second: Maou_Breaker_Down_117
+  - first:
+      213: 8156045650016239724
+    second: Maou_Breaker_Down_118
+  - first:
+      213: -4118316052961895830
+    second: Maou_Breaker_Down_119
+  - first:
+      213: 2890260727356781033
+    second: Maou_Breaker_Down_120
+  - first:
+      213: 5043994927892315183
+    second: Maou_Breaker_Down_121
+  - first:
+      213: -6712222448691465171
+    second: Maou_Breaker_Down_122
+  - first:
+      213: -4489738483403151684
+    second: Maou_Breaker_Down_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af238c2e38a00af41b31a0c1f877fb46
+      internalID: -4096973280380632291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28624839511ff7d4a927439739ce94d9
+      internalID: -960735910888724341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_2
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd0d36278cc2eae43ae3da14b5848cc0
+      internalID: -6338439941437905847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_3
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3903f9c9e4bd704b9c4f5138f533a6d
+      internalID: -2060788137411427354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_4
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6c2c4a6026bb64d9b9bcf186a016ed
+      internalID: -2904276677682295286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_5
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f30ad137f38db488e58383f46aa50e
+      internalID: 2746132260564881684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_6
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba70b87ec8d39bf40a90a1b6efc72e67
+      internalID: 965740468213937937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_7
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597aba80db2659f48bcd4eb212a98615
+      internalID: 9045188409011498788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_8
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24962aac2a4068e4ba852ecce1ca4c7e
+      internalID: 7880803651120292417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_9
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 6912
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59315c86fa27104f960b8422ca1fe9f
+      internalID: 45970317215637725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8413b4ec4fd31ed4cb899e7a75cd4f00
+      internalID: 5884039767785877676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5308998b7d9749a43bccf4e89f21a46b
+      internalID: -2725621523101132199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 193db33b488aa7648940a4b8dc14e094
+      internalID: 2597928289493565574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_13
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca84330355c8c9e41ba0e9487e8da778
+      internalID: -8475105635499339676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_14
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5605631fc9ce47b4882097fb7bf2aac5
+      internalID: -372623910359826929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_15
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4363075ea8626e448b6bce9cfc1f7c1
+      internalID: 7483452606858043289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_16
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92a29b5ff10807c45bec005d4a69a00a
+      internalID: -6092699003807633632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_17
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4baf2395fa8f9504d93a7876dad7642a
+      internalID: -2791338472637057634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_18
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d783030d129d041839e2a6eea0fd49
+      internalID: -1587191532715935867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_19
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 6144
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f010bd43efd5ab4180c25d5d91d817b
+      internalID: -7789573413235705746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f6175dff2a9bf24686cf2c3a0247da0
+      internalID: 2082717494038858776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81ab0a99f3bcb5429f00adbde57f6c7
+      internalID: -7068586291194577240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_22
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e05b89b801b9b204998205bb4bfbda56
+      internalID: -1116949313455724916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_23
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 138bf2cfc504fe54c96b6107fcfba8ee
+      internalID: -82171599232757839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_24
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6112c42fcf896b748b7a127877e4a426
+      internalID: 3951535126088405828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_25
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c578a708b3ab23842ab99c51d0986f7c
+      internalID: -299068152705364258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_26
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d83ef07943310d40b0f9f079a08f9e9
+      internalID: 1503624284168316482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_27
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d709fbc295dada1418d4847b42c6ffaa
+      internalID: -4085388537905736159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_28
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407090087dbbd724e9e2e859cc2f79a6
+      internalID: 6169949444547283109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_29
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 5376
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed750ce437d902f46807be3adcfab440
+      internalID: 4091383642405367770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c65737b3f709f840991aa84cf637511
+      internalID: 4069065410995375655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_31
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7559c5af85d5f184c93dd714fc9a74d5
+      internalID: 2231234861552291234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_32
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0112ebd80b28054e8dad043b44789f9
+      internalID: 3124273760787399086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_33
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11a854aaf99f384fa78e4638f56758e
+      internalID: 2367234679620960222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_34
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 530820ecb9a38fa4baf13af0801d9cb3
+      internalID: -3777579951982645201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_35
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d4cc1b10582c9f4b9e6515cb7bc14a8
+      internalID: 2673129168569501944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_36
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7373d15e6118e25489cf55a3814854ec
+      internalID: -2786211098210189999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_37
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9acfb82be70cfe5498d766899bd31d87
+      internalID: -6790416521910095536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_38
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5020329841afd41aaa36505ff225f0
+      internalID: -6996812195980758850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_39
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 4608
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03c91e1a8fac794784c1af6bd9698e3
+      internalID: -1942125572498942280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32c8aeac47caea41acf912ffc68ec9a
+      internalID: -1335302171740292845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_41
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d0f24bfbfdbad47875ef343545f3e6
+      internalID: 6776225587825962055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_42
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01f4220b9c83be4086806a4eae9419e
+      internalID: -9014890734842624476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_43
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5533e14de3c5df848a2dd813078fd4f4
+      internalID: 3449778979663254983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_44
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 945be0770a9602f499663f31d8fa6458
+      internalID: 5625384878097794896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_45
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1edc4892d2d30468c93d7a74c71d51
+      internalID: 8611544932134723286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_46
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3631c32354bfeff41b9c73ad31ae8b45
+      internalID: -8384913770687411374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_47
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca2ef5a838be6214c97c3048596a057c
+      internalID: 8023515105346880934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_48
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129c38b7f2a3dc34a9aea2f9d06e1cef
+      internalID: -4480263666954080157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_49
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cb78dc34f00244896bb650c8d582d4
+      internalID: 6591328863655526027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8576bd8be0518f47898d7102f23e9b2
+      internalID: 7769487539063590040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_51
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecdc2d7f6064e6f468a26b6a48f11b37
+      internalID: 5609738602900125842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_52
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 481c5b1af4e915742835f3752ffd835d
+      internalID: 2353754863522722649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_53
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef8e45e9c245c045a1519fa12d858bd
+      internalID: 1289987778649997953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_54
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6542f53272d4b4642adaff9748886c71
+      internalID: -7074858990375297170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_55
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4698bf284696c438d256e5fef8dca0
+      internalID: 1643357772677894443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_56
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f82efbbde8b9514dbc74b8a53ad87f9
+      internalID: 3830462622095186221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_57
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae2d3d219ffd8ba40959a47d81dd097b
+      internalID: -8039860560302080452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_58
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 612b1e3206fc1734395d23d2f2f106e2
+      internalID: -813094659102878469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_59
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9cc3a08961f44549be41b2040599334
+      internalID: -6850670873977768739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9663d67bce3c8f044b4602d5615b5574
+      internalID: 3645848335402332683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_61
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab979e6c1a1cac94eae2f4cc69763ee9
+      internalID: 4051315045586122813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_62
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ba5b8622d789a4098fdce65aa4a2ca
+      internalID: -5590667699947685703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_63
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3758551d99ed084ba73289ec5e2285b
+      internalID: -9130922864492080604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_64
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea4a9824609b44439d9896bded4c949
+      internalID: 1436068518280667979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_65
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d88fa926b79f244f9618ac977bfdb0e
+      internalID: -3253674269650884570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_66
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32554820f9bad064089ed8ea0f298a9d
+      internalID: 1287735666123305593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_67
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a29eb8b4d2d6e042a7280448df2d047
+      internalID: -8261517860571772328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_68
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21ccb012e0089f4c824791e09844e2c
+      internalID: -7745116393486628699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_69
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c481239694653224f9e38355a4b886e5
+      internalID: -1580055172045060290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27957ad0c56a3f24981edb81ef8bed58
+      internalID: -6461525786870874094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_71
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4cd6a4dd4d3c84458936806a364c636
+      internalID: -470143099107825371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_72
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8583204e4558c0f4fb1a0ad1d73aaf8f
+      internalID: -8527716730283549679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_73
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc7818e16e857b0438b84229da3421e1
+      internalID: 5163819723832152529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_74
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81f9d71ed3c2524785b8dff761438f9
+      internalID: 2037368784279820327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_75
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eef4b1a1116b3a44b51c7db209cf6fa
+      internalID: -6827361413667663688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_76
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1f244f612c69d4092f36ecb98d9da4
+      internalID: -5732919916076732254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_77
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52401c07c1691da4e8d54320053185bd
+      internalID: -4054332884497021494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_78
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd322c81c94e97944bb70717c28db0af
+      internalID: 518422957662090455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_79
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca85bd4a60d5fa48898b599a55c856e
+      internalID: -4250680346601384181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b2192fe94c9264ebfae6fba3763255
+      internalID: 2934505492815681883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_81
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc8bbb25ef1e03c4eaf334c2fd4be772
+      internalID: 6092088888171999260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_82
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263894a6e94a00d45b111e09a851ba69
+      internalID: 1370879323399776934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_83
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee662c0cc873fc4daebd0a773d56070
+      internalID: -7002952415451390131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_84
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18336e6469d3ddd4cb382cd943e08854
+      internalID: -788140324608025800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_85
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a07ff21d70bdafe448b094f2c8d010b1
+      internalID: -7244733380615512662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_86
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c237d470d7c0a34287623c22cb775c0
+      internalID: -6679063051342463364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_87
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468b8e5415b56874693d7faa5db3978b
+      internalID: -6590025899465942569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_88
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00628a08ce7cb2d4a8a72918e18ebf03
+      internalID: 8531638907382767678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_89
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b10d20c9cbc0f6a4ebdc2718a455510b
+      internalID: -2570237599127385607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcbcbb313ea7cb34d979d9b07e3cbe12
+      internalID: 6529123632811014067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_91
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0638ff0272a4ac4f8b2335826a363c2
+      internalID: -3005719871379187923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_92
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597eb3afc6350ed418fe9405eeb49d6f
+      internalID: -3093308923133078530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_93
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec9238989941683469b523ec27d2ee4c
+      internalID: -5934125598796798979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_94
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cd29115006162e4fb33c4f5c2f47904
+      internalID: -6387101074507775586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_95
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc0f774bbccca0e4ba02d2478c2d0303
+      internalID: -2377041870287151778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_96
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d5a3e91ee6cd1848a205faf7bdcffc8
+      internalID: -245906854630403048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_97
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f37dc3ca136435045ae49a996537ef2a
+      internalID: -5357630548113514633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_98
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9667db2a484b8d74b96df3057ca8b849
+      internalID: 6953517641935933250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Breaker_Down_99
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d0b13daf71d2c847914acb5271eb6dd
+      internalID: 975636236049228805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3afaf1f451f3c484eb2f7f233440c81b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_Breaker_Down_0: -4096973280380632291
+      Maou_Breaker_Down_1: -960735910888724341
+      Maou_Breaker_Down_10: 5884039767785877676
+      Maou_Breaker_Down_11: -2725621523101132199
+      Maou_Breaker_Down_12: 2597928289493565574
+      Maou_Breaker_Down_13: -8475105635499339676
+      Maou_Breaker_Down_14: -372623910359826929
+      Maou_Breaker_Down_15: 7483452606858043289
+      Maou_Breaker_Down_16: -6092699003807633632
+      Maou_Breaker_Down_17: -2791338472637057634
+      Maou_Breaker_Down_18: -1587191532715935867
+      Maou_Breaker_Down_19: -7789573413235705746
+      Maou_Breaker_Down_2: -6338439941437905847
+      Maou_Breaker_Down_20: 2082717494038858776
+      Maou_Breaker_Down_21: -7068586291194577240
+      Maou_Breaker_Down_22: -1116949313455724916
+      Maou_Breaker_Down_23: -82171599232757839
+      Maou_Breaker_Down_24: 3951535126088405828
+      Maou_Breaker_Down_25: -299068152705364258
+      Maou_Breaker_Down_26: 1503624284168316482
+      Maou_Breaker_Down_27: -4085388537905736159
+      Maou_Breaker_Down_28: 6169949444547283109
+      Maou_Breaker_Down_29: 4091383642405367770
+      Maou_Breaker_Down_3: -2060788137411427354
+      Maou_Breaker_Down_30: 4069065410995375655
+      Maou_Breaker_Down_31: 2231234861552291234
+      Maou_Breaker_Down_32: 3124273760787399086
+      Maou_Breaker_Down_33: 2367234679620960222
+      Maou_Breaker_Down_34: -3777579951982645201
+      Maou_Breaker_Down_35: 2673129168569501944
+      Maou_Breaker_Down_36: -2786211098210189999
+      Maou_Breaker_Down_37: -6790416521910095536
+      Maou_Breaker_Down_38: -6996812195980758850
+      Maou_Breaker_Down_39: -1942125572498942280
+      Maou_Breaker_Down_4: -2904276677682295286
+      Maou_Breaker_Down_40: -1335302171740292845
+      Maou_Breaker_Down_41: 6776225587825962055
+      Maou_Breaker_Down_42: -9014890734842624476
+      Maou_Breaker_Down_43: 3449778979663254983
+      Maou_Breaker_Down_44: 5625384878097794896
+      Maou_Breaker_Down_45: 8611544932134723286
+      Maou_Breaker_Down_46: -8384913770687411374
+      Maou_Breaker_Down_47: 8023515105346880934
+      Maou_Breaker_Down_48: -4480263666954080157
+      Maou_Breaker_Down_49: 6591328863655526027
+      Maou_Breaker_Down_5: 2746132260564881684
+      Maou_Breaker_Down_50: 7769487539063590040
+      Maou_Breaker_Down_51: 5609738602900125842
+      Maou_Breaker_Down_52: 2353754863522722649
+      Maou_Breaker_Down_53: 1289987778649997953
+      Maou_Breaker_Down_54: -7074858990375297170
+      Maou_Breaker_Down_55: 1643357772677894443
+      Maou_Breaker_Down_56: 3830462622095186221
+      Maou_Breaker_Down_57: -8039860560302080452
+      Maou_Breaker_Down_58: -813094659102878469
+      Maou_Breaker_Down_59: -6850670873977768739
+      Maou_Breaker_Down_6: 965740468213937937
+      Maou_Breaker_Down_60: 3645848335402332683
+      Maou_Breaker_Down_61: 4051315045586122813
+      Maou_Breaker_Down_62: -5590667699947685703
+      Maou_Breaker_Down_63: -9130922864492080604
+      Maou_Breaker_Down_64: 1436068518280667979
+      Maou_Breaker_Down_65: -3253674269650884570
+      Maou_Breaker_Down_66: 1287735666123305593
+      Maou_Breaker_Down_67: -8261517860571772328
+      Maou_Breaker_Down_68: -7745116393486628699
+      Maou_Breaker_Down_69: -1580055172045060290
+      Maou_Breaker_Down_7: 9045188409011498788
+      Maou_Breaker_Down_70: -6461525786870874094
+      Maou_Breaker_Down_71: -470143099107825371
+      Maou_Breaker_Down_72: -8527716730283549679
+      Maou_Breaker_Down_73: 5163819723832152529
+      Maou_Breaker_Down_74: 2037368784279820327
+      Maou_Breaker_Down_75: -6827361413667663688
+      Maou_Breaker_Down_76: -5732919916076732254
+      Maou_Breaker_Down_77: -4054332884497021494
+      Maou_Breaker_Down_78: 518422957662090455
+      Maou_Breaker_Down_79: -4250680346601384181
+      Maou_Breaker_Down_8: 7880803651120292417
+      Maou_Breaker_Down_80: 2934505492815681883
+      Maou_Breaker_Down_81: 6092088888171999260
+      Maou_Breaker_Down_82: 1370879323399776934
+      Maou_Breaker_Down_83: -7002952415451390131
+      Maou_Breaker_Down_84: -788140324608025800
+      Maou_Breaker_Down_85: -7244733380615512662
+      Maou_Breaker_Down_86: -6679063051342463364
+      Maou_Breaker_Down_87: -6590025899465942569
+      Maou_Breaker_Down_88: 8531638907382767678
+      Maou_Breaker_Down_89: -2570237599127385607
+      Maou_Breaker_Down_9: 45970317215637725
+      Maou_Breaker_Down_90: 6529123632811014067
+      Maou_Breaker_Down_91: -3005719871379187923
+      Maou_Breaker_Down_92: -3093308923133078530
+      Maou_Breaker_Down_93: -5934125598796798979
+      Maou_Breaker_Down_94: -6387101074507775586
+      Maou_Breaker_Down_95: -2377041870287151778
+      Maou_Breaker_Down_96: -245906854630403048
+      Maou_Breaker_Down_97: -5357630548113514633
+      Maou_Breaker_Down_98: 6953517641935933250
+      Maou_Breaker_Down_99: 975636236049228805
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

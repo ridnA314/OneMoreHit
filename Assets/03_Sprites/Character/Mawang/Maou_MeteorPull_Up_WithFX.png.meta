@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 254043777bbab0b42a72bd51d06599cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4706251367374010668
+    second: Maou_MeteorPull_Up_WithFX_0
+  - first:
+      213: -8865094941403813005
+    second: Maou_MeteorPull_Up_WithFX_1
+  - first:
+      213: 1789902874033847642
+    second: Maou_MeteorPull_Up_WithFX_2
+  - first:
+      213: -1854432608049662028
+    second: Maou_MeteorPull_Up_WithFX_3
+  - first:
+      213: -2647391488492790339
+    second: Maou_MeteorPull_Up_WithFX_4
+  - first:
+      213: -5802169824800710649
+    second: Maou_MeteorPull_Up_WithFX_5
+  - first:
+      213: 1818711391442885211
+    second: Maou_MeteorPull_Up_WithFX_6
+  - first:
+      213: 6639567864244047450
+    second: Maou_MeteorPull_Up_WithFX_7
+  - first:
+      213: -5179391669576324973
+    second: Maou_MeteorPull_Up_WithFX_8
+  - first:
+      213: -1679006520631570032
+    second: Maou_MeteorPull_Up_WithFX_9
+  - first:
+      213: -5066081275615625720
+    second: Maou_MeteorPull_Up_WithFX_10
+  - first:
+      213: 7054158611132911369
+    second: Maou_MeteorPull_Up_WithFX_11
+  - first:
+      213: 7094760054466234656
+    second: Maou_MeteorPull_Up_WithFX_12
+  - first:
+      213: -4083057640789303198
+    second: Maou_MeteorPull_Up_WithFX_13
+  - first:
+      213: -9116562188172256931
+    second: Maou_MeteorPull_Up_WithFX_14
+  - first:
+      213: -4196827609220095686
+    second: Maou_MeteorPull_Up_WithFX_15
+  - first:
+      213: 6151514851236949895
+    second: Maou_MeteorPull_Up_WithFX_16
+  - first:
+      213: -983558164347930652
+    second: Maou_MeteorPull_Up_WithFX_17
+  - first:
+      213: 7209440048678207525
+    second: Maou_MeteorPull_Up_WithFX_18
+  - first:
+      213: 3146673108753703849
+    second: Maou_MeteorPull_Up_WithFX_19
+  - first:
+      213: 6288377540603831764
+    second: Maou_MeteorPull_Up_WithFX_20
+  - first:
+      213: -468337938690349834
+    second: Maou_MeteorPull_Up_WithFX_21
+  - first:
+      213: -2253246723063725833
+    second: Maou_MeteorPull_Up_WithFX_22
+  - first:
+      213: 4742016858047689251
+    second: Maou_MeteorPull_Up_WithFX_23
+  - first:
+      213: -5138010924593964978
+    second: Maou_MeteorPull_Up_WithFX_24
+  - first:
+      213: 8540385161237891802
+    second: Maou_MeteorPull_Up_WithFX_25
+  - first:
+      213: -212688137297645010
+    second: Maou_MeteorPull_Up_WithFX_26
+  - first:
+      213: 3600096329706875736
+    second: Maou_MeteorPull_Up_WithFX_27
+  - first:
+      213: -6312790223109997899
+    second: Maou_MeteorPull_Up_WithFX_28
+  - first:
+      213: -2179810723552705911
+    second: Maou_MeteorPull_Up_WithFX_29
+  - first:
+      213: 2800882290157610867
+    second: Maou_MeteorPull_Up_WithFX_30
+  - first:
+      213: -4796144252420519345
+    second: Maou_MeteorPull_Up_WithFX_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b857675e3d24b7445afb606b3a10d6a6
+      internalID: 4706251367374010668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c00352390c4b8fc4c9da2ae7c0ce1d51
+      internalID: -8865094941403813005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 503bc646b65155c40a2640f23baf5533
+      internalID: 1789902874033847642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f605d102b7a73944bae51690eba69106
+      internalID: -1854432608049662028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f917fd37888bf45ab64e636be735ee
+      internalID: -2647391488492790339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8c5c25727fc90448cc9cbdbe35d116
+      internalID: -5802169824800710649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb5ad8f06de60d43a98b3b1a95f1321
+      internalID: 1818711391442885211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f6ce53a58f6bd4ebb80a4b654725ed
+      internalID: 6639567864244047450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba68d971d9c090c4a8d9d8d2004a9036
+      internalID: -5179391669576324973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3824de32410e09a4b87785b074df0cc0
+      internalID: -1679006520631570032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092e4c3eb46f0b84c8fee9b1c4a6852a
+      internalID: -5066081275615625720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2283bd0f50fb7945b7c6806f1c239a6
+      internalID: 7054158611132911369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_12
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fdc56ccaf0b0ba42a14b2635d130bae
+      internalID: 7094760054466234656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_13
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad779c5b1c58cf46912d5e483aa4d1d
+      internalID: -4083057640789303198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_14
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c5cfd20d791da4ba93bfcaa1437fa0
+      internalID: -9116562188172256931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_15
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6585ff4c2574d459da42a9909c58db
+      internalID: -4196827609220095686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281f3f8e51008f54b9b90418ba7a8d85
+      internalID: 6151514851236949895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b3ff5fc096f115428b716314f13d6e7
+      internalID: -983558164347930652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8016bd57bd2ef9a48a2cb707f8decbfb
+      internalID: 7209440048678207525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_19
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c4b894519dde2498b14f45307fa4e3
+      internalID: 3146673108753703849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_20
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 654ae4866c175214ea73e0755c4df6be
+      internalID: 6288377540603831764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_21
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e2cf5e07d38efc4c81436194fe91ae3
+      internalID: -468337938690349834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_22
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d246a650e38c8d242aac5303decb980a
+      internalID: -2253246723063725833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_23
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdc79d2cf887ecc449c3b64f34c36fc7
+      internalID: 4742016858047689251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7802e0e50c7650049bd756d72b162cce
+      internalID: -5138010924593964978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32e882b9016f5214aa168307c9e6ae80
+      internalID: 8540385161237891802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_26
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535a8f30a71724545aee1678780df440
+      internalID: -212688137297645010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_27
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb1ef6c2540301499e6d981aecdee22
+      internalID: 3600096329706875736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_28
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c787d889e4e9fbf4db2863bd68b0f592
+      internalID: -6312790223109997899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_29
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63df17b8664c10842859f40e5cdf7b7e
+      internalID: -2179810723552705911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_30
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6332f71aa4f3141b04a35e250d415c
+      internalID: 2800882290157610867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_MeteorPull_Up_WithFX_31
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1890cd5790585fb468bdc45e0b1e6447
+      internalID: -4796144252420519345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8a67bb4f192ef504ea82f9b0bbfe985d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_MeteorPull_Up_WithFX_0: 4706251367374010668
+      Maou_MeteorPull_Up_WithFX_1: -8865094941403813005
+      Maou_MeteorPull_Up_WithFX_10: -5066081275615625720
+      Maou_MeteorPull_Up_WithFX_11: 7054158611132911369
+      Maou_MeteorPull_Up_WithFX_12: 7094760054466234656
+      Maou_MeteorPull_Up_WithFX_13: -4083057640789303198
+      Maou_MeteorPull_Up_WithFX_14: -9116562188172256931
+      Maou_MeteorPull_Up_WithFX_15: -4196827609220095686
+      Maou_MeteorPull_Up_WithFX_16: 6151514851236949895
+      Maou_MeteorPull_Up_WithFX_17: -983558164347930652
+      Maou_MeteorPull_Up_WithFX_18: 7209440048678207525
+      Maou_MeteorPull_Up_WithFX_19: 3146673108753703849
+      Maou_MeteorPull_Up_WithFX_2: 1789902874033847642
+      Maou_MeteorPull_Up_WithFX_20: 6288377540603831764
+      Maou_MeteorPull_Up_WithFX_21: -468337938690349834
+      Maou_MeteorPull_Up_WithFX_22: -2253246723063725833
+      Maou_MeteorPull_Up_WithFX_23: 4742016858047689251
+      Maou_MeteorPull_Up_WithFX_24: -5138010924593964978
+      Maou_MeteorPull_Up_WithFX_25: 8540385161237891802
+      Maou_MeteorPull_Up_WithFX_26: -212688137297645010
+      Maou_MeteorPull_Up_WithFX_27: 3600096329706875736
+      Maou_MeteorPull_Up_WithFX_28: -6312790223109997899
+      Maou_MeteorPull_Up_WithFX_29: -2179810723552705911
+      Maou_MeteorPull_Up_WithFX_3: -1854432608049662028
+      Maou_MeteorPull_Up_WithFX_30: 2800882290157610867
+      Maou_MeteorPull_Up_WithFX_31: -4796144252420519345
+      Maou_MeteorPull_Up_WithFX_4: -2647391488492790339
+      Maou_MeteorPull_Up_WithFX_5: -5802169824800710649
+      Maou_MeteorPull_Up_WithFX_6: 1818711391442885211
+      Maou_MeteorPull_Up_WithFX_7: 6639567864244047450
+      Maou_MeteorPull_Up_WithFX_8: -5179391669576324973
+      Maou_MeteorPull_Up_WithFX_9: -1679006520631570032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

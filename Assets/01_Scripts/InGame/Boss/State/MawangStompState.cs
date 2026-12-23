@@ -1,7 +1,7 @@
 // 스탬프. 발을 굴러 마왕 주변을 모두 때린다
 public class MawangStompState : MawangPatternState
 {
-    // Maou_Stomp_4dir: 16fps, 16장 중 8번에서 발이 땅에 닿는다
+    // Maou_Stomp_{방향}: 16fps, 16장 중 8번에서 발이 땅에 닿는다
     private const float FrameRate = 16f;
     private const float ShakeStrength = 0.22f;
 
