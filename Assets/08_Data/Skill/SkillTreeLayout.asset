@@ -32,19 +32,19 @@ MonoBehaviour:
     Parent: 1
     Position: {x: -400, y: 620}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: feab4a5ac8290804bb7da15b7781ec39, type: 3}
   - Type: 3
     HasParent: 1
     Parent: 2
     Position: {x: -400, y: 850}
     IsKeystone: 1
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 90d7291ed1b176a42a48c1a951edd3a9, type: 3}
   - Type: 4
     HasParent: 0
     Parent: 0
     Position: {x: 0, y: 230}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 790ba69cf4cda114a99d1047d8f0f7bd, type: 3}
   - Type: 5
     HasParent: 1
     Parent: 4
@@ -56,37 +56,37 @@ MonoBehaviour:
     Parent: 5
     Position: {x: -120, y: 640}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 8fb2b09bb5f05864080543e35f8705d9, type: 3}
   - Type: 7
     HasParent: 1
     Parent: 6
     Position: {x: -120, y: 850}
     IsKeystone: 1
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 2d05fd9d7d0d8ed4eb2e9d9c900eac71, type: 3}
   - Type: 8
     HasParent: 1
     Parent: 5
     Position: {x: 120, y: 640}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: fc607d4dfd64f6f4daaafeb581dc3064, type: 3}
   - Type: 9
     HasParent: 1
     Parent: 8
     Position: {x: 120, y: 850}
     IsKeystone: 1
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 8578a9c2a7fe4084f8714850fa6aa73c, type: 3}
   - Type: 10
     HasParent: 0
     Parent: 0
     Position: {x: 440, y: 160}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 9bd5e8fdf79fb5d4c8e54287450f5654, type: 3}
   - Type: 11
     HasParent: 1
     Parent: 10
     Position: {x: 440, y: 390}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: ea3afd97da356e54c9c2807f1b7e1348, type: 3}
   - Type: 12
     HasParent: 1
     Parent: 11
@@ -110,4 +110,4 @@ MonoBehaviour:
     Parent: 4
     Position: {x: -200, y: 420}
     IsKeystone: 0
-    Icon: {fileID: 0}
+    Icon: {fileID: 21300000, guid: 5843c1f370405534591d65fbe897b27a, type: 3}
