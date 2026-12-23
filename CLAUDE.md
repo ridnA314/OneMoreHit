@@ -46,6 +46,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 제한 시간은 `game_settings`의 `farming_time_limit`, `boss_time_limit`, 마왕의 수치는 `boss_status`(행 하나)와 `boss_patterns`(패턴마다 한 행)에서 조정한다. 서버가 마왕 데이터를 보내지 않으면 `08_Data/Boss/BossTable`과 씬의 값을 쓴다.
 - `players.run_time`은 이번 회차에 파밍한 시간, `run_count`는 회차다. 환생을 구현할 때 `run_time`을 0으로 되돌리고 `run_count`를 늘린다. `play_time`과 `total_`로 시작하는 값은 모든 회차를 더한다.
 - `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`은 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
+- 강화 종류를 추가하려면 `UpgradeType`(맨 뒤에), `PlayerProgress`와 `UpgradeManager`의 `ReadFrom`·`WriteTo`, `UpgradeText`, `UpgradeSpriteTable`, 서버의 `schemas.py`, `players`의 `*_upgrades` 컬럼을 함께 고친다. DB에는 enum과 컬럼 → 서버 배포 → `upgrade_specs` 행 순서로 넣는다. 예전 서버는 모르는 종류의 행이 있으면 `/game-data`가 실패한다.
 
 ## 씬
 
