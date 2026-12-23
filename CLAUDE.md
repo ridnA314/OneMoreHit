@@ -31,28 +31,32 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 `Assets/01_Scripts/`는 InGame과 OutGame을 구분한다. 새 스크립트도 이 기준에 맞춰 넣는다.
 
 - `InGame/`: 필드에서 플레이하는 동안의 로직(Looty, Mamong, 보따리, 아이템, 골드, 게임 흐름).
-- `OutGame/`: 필드 밖의 로직(강화, 도감, 계정, 타이틀). 인증은 `IAuthService` 뒤에 두고 `AccountManager`로만 쓴다. 구현은 `ServerAuthService`다.
-- `UI/InGame/`: HUD. `UI/OutGame/`: 강화, 도감, 로그인 화면 같은 메뉴 화면.
+- `OutGame/`: 필드 밖의 로직(강화, 도감, 스킬, 환생, 계정, 타이틀). 인증은 `IAuthService` 뒤에 두고 `AccountManager`로만 쓴다. 구현은 `ServerAuthService`다.
+- `UI/InGame/`: HUD. `UI/OutGame/`: 강화, 도감, 환생(스킬 트리), 로그인 화면 같은 메뉴 화면.
 - `Core/`: 양쪽에서 함께 쓰는 기반 코드.
 
 ## 서버 데이터
 
 - 서버는 별도 저장소 `OneMoreHit-Server`(FastAPI)이고, 계정과 데이터는 Supabase에 있다. Unity는 Supabase를 직접 부르지 않고 `Core/Server/ServerClient`로 이 서버만 부른다. 주소는 `TitleScene`의 `AccountManager` 오브젝트에 붙은 `ServerClient`에 있고, 에디터는 `_editorUrl`(로컬 서버), 빌드는 `_buildUrl`(배포한 서버, https)을 쓴다. 웹 빌드를 올리는 도메인이 바뀌면 서버 `main.py`의 CORS 출처도 고친다.
 - 로그인하면 `PlayerDataManager`가 기획 데이터(`GameData`)와 진행도(`PlayerProgress`)를 받아 두고, 각 매니저가 `Awake`에서 가져간다. `GameScene`을 바로 재생하면 둘 다 `null`이라 `08_Data`의 SO와 씬에 적힌 값을 쓰고 저장하지 않는다.
-- 진행도는 30초마다, 강화를 살 때, 도감 보상을 받을 때, 로그아웃하거나 게임을 끌 때 저장한다. 저장할 값을 늘리려면 `PlayerProgress`와 서버의 `schemas.py`, `players` 테이블(컬럼과 update 권한)을 함께 고친다.
-- 도감 기록은 `players.codex`(아이템별 `CodexRecord` 목록)에 있다. 기록이 있으면 발견한 아이템이고, 발견 여부와 최초 획득 보상 수령은 모든 회차가 공유한다. 획득 횟수는 아이템을 팔 때 센다. 획득 횟수와 나머지 보상 수령은 회차마다 초기화하므로, 환생을 구현할 때 `CodexManager.ResetRun()`을 부른다.
+- 진행도는 30초마다, 강화를 살 때, 도감 보상을 받을 때, 스킬을 살 때, 게임이 끝날 때, 환생할 때, 로그아웃하거나 게임을 끌 때 저장한다. 저장할 값을 늘리려면 `PlayerProgress`와 서버의 `schemas.py`, `players` 테이블(컬럼과 update 권한)을 함께 고친다.
+- 도감 기록은 `players.codex`(아이템별 `CodexRecord` 목록)에 있다. 기록이 있으면 발견한 아이템이고, 발견 여부와 최초 획득 보상 수령은 모든 회차가 공유한다. 획득 횟수는 아이템을 팔 때 센다. 획득 횟수와 나머지 보상 수령은 회차마다 초기화한다(`CodexManager.ResetRun()`).
 - 도감 보상은 `codex_rewards` 테이블에서 조정한다. `required_count`가 1인 행이 최초 획득 보상이다.
 - 기획 수치의 원본은 Supabase 테이블이다. SO만 고치면 로그인한 게임에는 반영되지 않는다.
 - 제한 시간은 `game_settings`의 `farming_time_limit`, `boss_time_limit`, 마왕의 수치는 `boss_status`(행 하나)와 `boss_patterns`(패턴마다 한 행)에서 조정한다. 서버가 마왕 데이터를 보내지 않으면 `08_Data/Boss/BossTable`과 씬의 값을 쓴다.
-- `players.run_time`은 이번 회차에 파밍한 시간, `run_count`는 회차다. 환생을 구현할 때 `run_time`을 0으로 되돌리고 `run_count`를 늘린다. `play_time`과 `total_`로 시작하는 값은 모든 회차를 더한다.
-- `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`은 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
+- `players.run_time`은 이번 회차에 파밍한 시간, `run_count`는 회차다. 환생하면 `run_time`을 0으로 되돌리고 `run_count`를 늘린다. `play_time`과 `total_`로 시작하는 값은 모든 회차를 더한다.
+- 환생과 스킬 트리의 규칙은 `Assets/07_Docs/SkillTreeSpec.md`에 있다. 스킬의 비용과 수치는 `skill_specs` 테이블, 노드의 위치·앞 스킬·아이콘은 `08_Data/Skill/SkillTreeLayout`에서 조정한다. `value`는 그 레벨의 총 수치라 레벨끼리 더하지 않는다.
+- 환생 포인트는 `skill_point`다. 마왕에게 지면 `RebirthManager.Settle()`이 포인트를 정산하고 `is_rebirthing`을 켠다. 켜진 계정은 로그인하면 `RebirthScene`으로 간다. 회차마다 초기화할 값을 늘리면 `RebirthManager.StartNextRun()`에도 넣는다.
+- 스킬을 추가하려면 `SkillType`(맨 뒤에), `SkillText`, `SkillTreeLayout`, `SkillSpecTable`, 서버의 `SkillType`, DB의 `skill_type`과 `skill_specs`를 함께 고친다. `players.skills`에 enum 순서를 숫자로 저장하므로 순서를 바꾸지 않는다.
+- `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`, `SkillType`은 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
 - 강화 종류를 추가하려면 `UpgradeType`(맨 뒤에), `PlayerProgress`와 `UpgradeManager`의 `ReadFrom`·`WriteTo`, `UpgradeText`, `UpgradeSpriteTable`, 서버의 `schemas.py`, `players`의 `*_upgrades` 컬럼을 함께 고친다. DB에는 enum과 컬럼 → 서버 배포 → `upgrade_specs` 행 순서로 넣는다. 예전 서버는 모르는 종류의 행이 있으면 `/game-data`가 실패한다.
 
 ## 씬
 
-- Build Settings에는 `TitleScene`(0번), `GameScene`(1번) 순서로 들어 있어 게임은 타이틀에서 시작한다. 씬을 추가하면 여기에도 등록한다.
+- Build Settings에는 `TitleScene`(0번), `GameScene`(1번), `RebirthScene`(2번) 순서로 들어 있어 게임은 타이틀에서 시작한다. 씬을 추가하면 여기에도 등록한다.
 - `Assets/00_Scenes/TitleScene.unity`: 타이틀과 로그인. `TitleBackground`(움직이는 배경 레이어 22개), `---Manager---` 아래 `AccountManager`(`ServerClient`, `PlayerDataManager`도 함께 붙어 있다), `---UI---/Canvas` 아래 `UI_TitleLogo`와 `UI_AuthScreen` 프리팹이 있다. 로그인하면 `GameScene`으로 넘어간다.
 - `Assets/00_Scenes/GameScene.unity`: 플레이 씬. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `EventSystem`이 있고, 매니저는 `---Manager---`, UI는 `---UI---` 아래에 둔다.
+- `Assets/00_Scenes/RebirthScene.unity`: 환생 화면. `UI_RebirthScreen` 프리팹(배경, 여신, 스킬 트리, 확인 팝업)과, `GameScene`과 같은 매니저 중 진행도를 다루는 것들이 있다. 환생하면 `GameScene`으로 돌아간다.
 - 파밍 시간이 다 되면 `BossBattleDirector`가 암전 뒤에 `_farmingObjects`를 끄고 `_battleObjects`(`Mawang`, `Battle_Canvas`)를 켠다. 파밍 중에만 보일 오브젝트를 추가하면 `_farmingObjects`에도 넣는다. 위험 연출은 모두 `DangerMeter`의 값을 따른다.
 - `AccountManager` 오브젝트는 씬이 바뀌어도 남는다. `GameScene`을 바로 재생하면 없으므로 거기 붙은 매니저들의 `Instance`가 `null`일 수 있다.
 
