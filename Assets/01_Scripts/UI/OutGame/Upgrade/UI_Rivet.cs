@@ -12,6 +12,7 @@ public class UI_Rivet : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        _animator.speed = 1.5f;
         _animator.Play(TapState, 0, 0f);
         Say(RivetSituation.Tapped);
     }
