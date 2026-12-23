@@ -20,6 +20,9 @@ public class MawangController : MonoBehaviour
 
     // Looty에게 이만큼 다가가면 멈춘다
     [SerializeField] private float _stopDistance = 1.8f;
+
+    // 발끝에서 이 높이까지는 발이 차지하는 자리로 본다. Looty가 여기에 걸치면 Looty를 앞에 그린다
+    [SerializeField] private float _footDepth = 0.4f;
     [SerializeField] private float _deathDuration = 1.2f;
 
     private readonly Dictionary<BossPatternType, MawangPatternState> _patternStates =
@@ -196,9 +199,10 @@ public class MawangController : MonoBehaviour
         GameFlowManager.Instance.GameClear();
     }
 
-    // 발이 더 아래에 있는 쪽을 앞에 그린다. 뒤로 갈 때는 Looty의 그림자(-1)보다도 뒤에 둔다
+    // Looty가 발 뒤로 완전히 넘어갔을 때만 마왕을 앞에 그린다. 뒤로 갈 때는 Looty의 그림자(-1)보다도 뒤에 둔다.
+    // 순서를 견주려면 스프라이트의 소팅 레이어가 Looty와 같아야 한다
     private void SortWithLooty()
     {
-        _spriteRenderer.sortingOrder = Position.y < _looty.GroundPosition.y ? 1 : -2;
+        _spriteRenderer.sortingOrder = Position.y + _footDepth < _looty.GroundPosition.y ? 1 : -2;
     }
 }
