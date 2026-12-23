@@ -86,8 +86,31 @@ public class CodexManager : SingletonBehaviour<CodexManager>
     // 지금 받을 수 있는 보상을 모두 받는다
     public bool TryClaim(string itemId)
     {
+        if (CurrencyManager.Instance == null || Claim(itemId) <= 0) return false;
+
+        Changed?.Invoke();
+
+        // 포인트와 수령 기록이 어긋나지 않도록 받는 즉시 함께 저장한다
+        if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();
+
+        return true;
+    }
+
+    // 모든 아이템의 받을 수 있는 보상을 받고 그 합을 돌려준다. 저장은 부른 쪽이 한다
+    public int ClaimAll()
+    {
+        if (CurrencyManager.Instance == null) return 0;
+
+        int skillPoint = _records.Keys.ToList().Sum(Claim);
+        if (skillPoint > 0) Changed?.Invoke();
+
+        return skillPoint;
+    }
+
+    private int Claim(string itemId)
+    {
         int skillPoint = GetReadySkillPoint(itemId);
-        if (skillPoint <= 0 || CurrencyManager.Instance == null) return false;
+        if (skillPoint <= 0) return 0;
 
         CodexRecord record = GetRecord(itemId);
         foreach (CodexReward reward in _rewards)
@@ -100,12 +123,7 @@ public class CodexManager : SingletonBehaviour<CodexManager>
 
         _records[itemId] = record;
         CurrencyManager.Instance.AddSkillPoint(skillPoint);
-        Changed?.Invoke();
-
-        // 포인트와 수령 기록이 어긋나지 않도록 받는 즉시 함께 저장한다
-        if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();
-
-        return true;
+        return skillPoint;
     }
 
     // 환생할 때 부른다. 발견 여부와 최초 획득 보상을 받은 기록만 남긴다

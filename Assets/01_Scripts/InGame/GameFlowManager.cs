@@ -40,6 +40,8 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
             _bossTimeLimit = gameData.BossTimeLimit;
         }
 
+        _farmingTimeLimit += SkillManager.GetValue(SkillType.FarmingTime);
+
         PlayerProgress progress = PlayerDataManager.Progress;
         if (progress == null) return;
 
@@ -133,6 +135,9 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
         if (!IsPlaying) return;
 
         Time.timeScale = 0f;
+
+        // 결과 화면이 받은 포인트를 보여 주므로 상태를 바꾸기 전에 정산한다
+        if (RebirthManager.Instance != null) RebirthManager.Instance.Settle();
         EndGame(GameState.GameOver);
     }
 

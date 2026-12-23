@@ -31,4 +31,10 @@ public class PlayerProgress
     // 모든 회차를 더한 강화 횟수와 클릭 수
     public int TotalUpgrades;
     public long TotalClicks;
+
+    // 배운 스킬. 환생해도 남는다
+    public List<SkillRecord> Skills;
+
+    // 환생 포인트를 정산하고 아직 새 회차를 시작하지 않았는지. true면 로그인한 뒤 환생 씬으로 간다
+    public bool IsRebirthing;
 }

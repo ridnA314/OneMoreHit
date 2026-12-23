@@ -18,9 +18,6 @@ public class UI_GameOverScreen : MonoBehaviour
     // 웹 빌드는 스스로 끌 수 없어 타이틀로 돌아간다
     [SerializeField] private string _titleSceneName = "TitleScene";
 
-    // 환생 포인트 지급 기준이 정해지면 이번에 받은 포인트를 보여 준다
-    private const string UndecidedText = "-";
-
     private void Awake()
     {
         _rebirthButton.onClick.AddListener(Rebirth);
@@ -48,19 +45,14 @@ public class UI_GameOverScreen : MonoBehaviour
         _runText.text = ResultText.GetRun(PlayRecordManager.Instance.RunCount);
         _bossHealthText.text = ResultText.GetCount(Mathf.CeilToInt(_mawang.CurrentHealth)) + " / "
             + ResultText.GetCount(Mathf.CeilToInt(_mawang.MaxHealth));
-        _rebirthPointText.text = UndecidedText;
+
+        int earnedPoint = RebirthManager.Instance == null ? 0 : RebirthManager.Instance.EarnedPoint;
+        _rebirthPointText.text = "+" + ResultText.GetCount(earnedPoint);
         _content.SetActive(true);
     }
 
     private void Rebirth()
     {
-        // 환생 씬은 아직 없다. 같은 이름으로 만들어 Build Settings에 넣으면 이어진다
-        if (!Application.CanStreamedLevelBeLoaded(_rebirthSceneName))
-        {
-            Debug.LogWarning($"UI_GameOverScreen: Build Settings에 {_rebirthSceneName}이 없습니다.");
-            return;
-        }
-
         SceneManager.LoadScene(_rebirthSceneName);
     }
 

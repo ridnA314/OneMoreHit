@@ -4,7 +4,7 @@ using UnityEngine;
 [DefaultExecutionOrder(-100)]
 public class PlayRecordManager : SingletonBehaviour<PlayRecordManager>
 {
-    // 첫 회차는 1이다. 환생을 구현하면 환생할 때마다 1씩 늘린다
+    // 첫 회차는 1이고, 환생할 때마다 1씩 는다
     public int RunCount { get; private set; } = 1;
 
     // 모든 회차에서 때리거나, 보따리를 열거나, 아이템을 판 클릭의 수
@@ -25,6 +25,12 @@ public class PlayRecordManager : SingletonBehaviour<PlayRecordManager>
     {
         progress.RunCount = RunCount;
         progress.TotalClicks = TotalClicks;
+    }
+
+    // 환생할 때 부른다
+    public void StartNextRun()
+    {
+        RunCount++;
     }
 
     public void AddClick()

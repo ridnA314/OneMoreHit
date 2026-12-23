@@ -11,6 +11,10 @@ public class Looty : MonoBehaviour, IHealth
     [SerializeField] private float _criticalMultiplier = 1.5f;
     [SerializeField] private Collider2D _footCollider;
 
+    // 신성 공격의 피해 배수와, 되살아난 뒤 피해를 받지 않는 시간(초)
+    private const float HolyMultiplier = 2f;
+    private const float ReviveProtection = 1f;
+
     private readonly LootyStatus _statusModifier = new LootyStatus();
     private readonly LootyStatus _statusMultiplier = new LootyStatus();
 
@@ -18,6 +22,9 @@ public class Looty : MonoBehaviour, IHealth
     private float _criticalChance;
     private float _criticalDamageBonus;
     private float _healthRegen;
+    private float _holyChance;
+    private float _reviveRatio;
+    private float _protectedUntil;
 
     public float MoveSpeed => _status.MoveSpeed * (1 + _statusMultiplier.MoveSpeed) + _statusModifier.MoveSpeed;
     public float AttackPower => _status.AttackPower * (1 + _statusMultiplier.AttackPower) + _statusModifier.AttackPower;
@@ -33,6 +40,7 @@ public class Looty : MonoBehaviour, IHealth
 
     // 잃은 체력과 공격이 온 위치
     public event Action<float, Vector2> Damaged;
+    public event Action Revived;
     public event Action Died;
 
     private void Awake()
@@ -78,26 +86,48 @@ public class Looty : MonoBehaviour, IHealth
         _criticalDamageBonus = UpgradeManager.GetBonus(UpgradeCombatEffect.CriticalDamage);
         _healthRegen = UpgradeManager.GetBonus(UpgradeCombatEffect.HealthRegen);
 
+        _statusModifier.MaxHealth = SkillManager.GetValue(SkillType.MaxHealth);
+        _statusModifier.AttackPower = SkillManager.GetValue(SkillType.AttackPower);
+        _holyChance = SkillManager.GetValue(SkillType.HolyAttack);
+        _reviveRatio = SkillManager.GetValue(SkillType.Revive);
+
         GetComponent<LootyMove>().EnterBattle(position);
         ResetStatus();
     }
 
-    // 이번 타격의 피해량을 정한다
-    public float RollDamage(out bool isCritical)
+    // 이번 타격의 피해량을 정한다. 치명타와 신성 공격은 따로 뽑고 함께 터지면 곱한다
+    public float RollDamage(out bool isCritical, out bool isHoly)
     {
         isCritical = Random.value < _criticalChance;
-        return isCritical ? AttackPower * (_criticalMultiplier + _criticalDamageBonus) : AttackPower;
+        isHoly = Random.value < _holyChance;
+
+        float damage = AttackPower;
+        if (isCritical) damage *= _criticalMultiplier + _criticalDamageBonus;
+        if (isHoly) damage *= HolyMultiplier;
+        return damage;
     }
 
     // source는 공격이 온 위치다. 그 반대쪽으로 밀려난다
     public void TakeDamage(float damage, Vector2 source)
     {
-        if (CurrentHealth <= 0f || !GameFlowManager.Instance.IsPlaying) return;
+        if (CurrentHealth <= 0f || !GameFlowManager.Instance.IsPlaying || Time.time < _protectedUntil) return;
 
         damage *= 1f - _damageReduction;
         SetHealth(CurrentHealth - damage);
         Damaged?.Invoke(damage, source);
-        if (CurrentHealth <= 0f) Died?.Invoke();
+        if (CurrentHealth > 0f) return;
+
+        if (_reviveRatio > 0f) Revive();
+        else Died?.Invoke();
+    }
+
+    // 마왕전마다 한 번만 되살아난다
+    private void Revive()
+    {
+        SetHealth(MaxHealth * _reviveRatio);
+        _reviveRatio = 0f;
+        _protectedUntil = Time.time + ReviveProtection;
+        Revived?.Invoke();
     }
 
     private void ResetStatus()

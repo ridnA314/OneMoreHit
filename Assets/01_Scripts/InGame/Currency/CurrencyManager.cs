@@ -47,6 +47,22 @@ public class CurrencyManager : SingletonBehaviour<CurrencyManager>
         Changed?.Invoke();
     }
 
+    public bool TrySpendSkillPoint(int amount)
+    {
+        if (amount < 0 || SkillPoint < amount) return false;
+
+        SkillPoint -= amount;
+        Changed?.Invoke();
+        return true;
+    }
+
+    // 환생할 때 부른다. 시작 골드는 번 골드로 치지 않는다
+    public void ResetRun(long startGold)
+    {
+        Gold = startGold;
+        Changed?.Invoke();
+    }
+
     public bool TrySpend(long amount)
     {
         if (amount < 0 || Gold < amount) return false;

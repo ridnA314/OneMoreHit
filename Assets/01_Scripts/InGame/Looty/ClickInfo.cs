@@ -12,12 +12,15 @@ public readonly struct ClickInfo
     public Vector2 HitPosition { get; }
     public ClickType ClickType { get; }
     public bool IsCritical { get; }
+    public bool IsHoly { get; }
 
-    public ClickInfo(double damage, Vector2 hitPosition, ClickType clickType, bool isCritical = false)
+    public ClickInfo(double damage, Vector2 hitPosition, ClickType clickType, bool isCritical = false,
+        bool isHoly = false)
     {
         Damage = damage;
         HitPosition = hitPosition;
         ClickType = clickType;
         IsCritical = isCritical;
+        IsHoly = isHoly;
     }
 }

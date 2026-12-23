@@ -114,6 +114,13 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         return IsStageCompleted(type, spec.Stage) ? UpgradeResult.StageCompleted : UpgradeResult.Success;
     }
 
+    // 환생할 때 부른다. 모든 회차에서 산 횟수는 남긴다
+    public void ResetRun()
+    {
+        _purchased.Clear();
+        Changed?.Invoke();
+    }
+
     // 등급과 무관한 효과의 합
     public static float GetBonus(UpgradeEffect effect)
     {

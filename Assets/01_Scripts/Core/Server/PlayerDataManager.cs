@@ -79,6 +79,8 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
     {
         if (_progress == null) return Task.CompletedTask;
 
+        // 저장을 기다리는 사이 씬이 바뀌어 매니저가 사라져도 값을 잃지 않게 지금 모은다
+        Capture();
         _isSaveRequested = true;
         _nextSaveTime = Time.unscaledTime + _saveInterval;
         if (_saveTask == null || _saveTask.IsCompleted) _saveTask = SaveRoutine();
@@ -91,7 +93,6 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
         while (_isSaveRequested && _progress != null)
         {
             _isSaveRequested = false;
-            Capture();
 
             // 실패하면 다음 저장 때 최신 값으로 다시 보낸다
             await ServerClient.Instance.Send<PlayerProgress>("PUT", GetProgressPath(_playerId), _progress);
@@ -105,6 +106,8 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
         if (CodexManager.Instance != null) CodexManager.Instance.WriteTo(_progress);
         if (PlayRecordManager.Instance != null) PlayRecordManager.Instance.WriteTo(_progress);
         if (GameFlowManager.Instance != null) GameFlowManager.Instance.WriteTo(_progress);
+        if (SkillManager.Instance != null) SkillManager.Instance.WriteTo(_progress);
+        if (RebirthManager.Instance != null) RebirthManager.Instance.WriteTo(_progress);
     }
 
     private bool OnWantsToQuit()

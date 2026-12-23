@@ -1,12 +1,13 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// 타이틀의 계정 화면. 로그인 창과 회원가입 창 중 하나만 보이고, 로그인하면 게임 씬으로 넘어간다
+// 타이틀의 계정 화면. 로그인 창과 회원가입 창 중 하나만 보이고, 로그인하면 게임 씬으로, 환생하다가 껐으면 환생 씬으로 넘어간다
 public class UI_AuthScreen : MonoBehaviour
 {
     [SerializeField] private UI_AuthForm _logInForm;
     [SerializeField] private UI_AuthForm _signUpForm;
     [SerializeField] private string _nextSceneName = "GameScene";
+    [SerializeField] private string _rebirthSceneName = "RebirthScene";
 
     private void Start()
     {
@@ -46,7 +47,7 @@ public class UI_AuthScreen : MonoBehaviour
 
         if (result.IsSuccess)
         {
-            SceneManager.LoadScene(_nextSceneName);
+            SceneManager.LoadScene(PlayerDataManager.Progress.IsRebirthing ? _rebirthSceneName : _nextSceneName);
             return;
         }
 

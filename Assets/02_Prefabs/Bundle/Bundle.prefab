@@ -42,7 +42,7 @@ SortingGroup:
   m_GameObject: {fileID: 4481792781928020317}
   m_Enabled: 1
   m_SortingLayerID: 1567231419
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_SortAtRoot: 0
   m_Sort3DAs2D: 0
@@ -124,7 +124,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1567231419
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
@@ -150,6 +150,7 @@ GameObject:
   - component: {fileID: 7246337513655000428}
   - component: {fileID: 1846368326399029401}
   - component: {fileID: 2952644244674435146}
+  - component: {fileID: 8805854524689758803}
   m_Layer: 0
   m_Name: Bundle
   m_TagString: Untagged
@@ -255,3 +256,21 @@ MonoBehaviour:
   _duration: 0.4
   _wobbleAngle: 14
   _burstScale: 1.4
+--- !u!114 &8805854524689758803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8815322413130301994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d836aa404672bc40a6912fa9be542d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialGlow
+  _spriteRenderer: {fileID: 5711692653839809607}
+  _glitchColorA: {r: 0.35, g: 1, b: 1, a: 1}
+  _glitchColorB: {r: 1, g: 0.4, b: 1, a: 1}
+  _glitchSpeed: 10
+  _holyColor: {r: 1, g: 0.85, b: 0.3, a: 1}
+  _holySpeed: 4

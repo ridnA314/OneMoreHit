@@ -26,6 +26,11 @@ public class LootyHitFeedback : MonoBehaviour
     [SerializeField] private Vector2 _stopDuration = new Vector2(0.04f, 0.1f);
     [SerializeField] private Vector2 _sparkScale = new Vector2(0.8f, 1.3f);
 
+    [Header("여신의 가호")]
+    [SerializeField] private string _reviveMessage = "여신의 가호!";
+    [SerializeField] private Color _reviveColor = new Color(1f, 0.85f, 0.35f);
+    [SerializeField] private float _reviveSparkScale = 2.5f;
+
     private Looty _looty;
     private LootyMove _move;
 
@@ -38,11 +43,13 @@ public class LootyHitFeedback : MonoBehaviour
     private void OnEnable()
     {
         _looty.Damaged += React;
+        _looty.Revived += ShowRevive;
     }
 
     private void OnDisable()
     {
         _looty.Damaged -= React;
+        _looty.Revived -= ShowRevive;
     }
 
     private void React(float damage, Vector2 source)
@@ -61,6 +68,12 @@ public class LootyHitFeedback : MonoBehaviour
         _audioSource.PlayOneShot(_hitClip);
         _cameraShaker.Shake(Pick(_shake, power), 0.3f);
         _hitStop.Play(Pick(_stopDuration, power));
+    }
+
+    private void ShowRevive()
+    {
+        _damageText.ShowMessage(_reviveMessage, _reviveColor);
+        _sparkPrefab.Show(transform.position, _reviveColor, _reviveSparkScale);
     }
 
     private static float Pick(Vector2 range, float power)

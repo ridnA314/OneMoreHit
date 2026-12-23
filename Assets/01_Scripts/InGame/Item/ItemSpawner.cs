@@ -20,6 +20,9 @@ public class ItemSpawner : MonoBehaviour
     // 아이템 이름이 같은 높이에 나란히 놓여 겹치지 않도록 둘레를 살짝 돌려 놓는다(도)
     private const float ScatterTilt = 15f;
 
+    // 신성 보따리에서 나온 아이템의 판매가 배수
+    private const float HolyPriceMultiplier = 2f;
+
     private IItemTable _itemTable;
 
     public event Action<Item> Spawned;
@@ -66,24 +69,27 @@ public class ItemSpawner : MonoBehaviour
             }
 
             // 판매가 강화는 아이템이 나오는 순간의 레벨로 정해진다
-            data.Price = Mathf.RoundToInt(data.Price * (1f + UpgradeManager.GetBonus(UpgradeEffect.ItemValue, data.Grade)));
+            float bonus = UpgradeManager.GetBonus(UpgradeEffect.ItemValue, data.Grade)
+                + SkillManager.GetValue(SkillType.ItemValue);
+            float multiplier = (1f + bonus) * (bundle.IsHoly ? HolyPriceMultiplier : 1f);
+            data.Price = Mathf.RoundToInt(data.Price * multiplier);
             rewards.Add(data);
         }
 
-        StartCoroutine(SpawnRoutine(rewards, bundle.transform.position));
+        StartCoroutine(SpawnRoutine(rewards, bundle.transform.position, bundle.IsHoly));
     }
 
-    private IEnumerator SpawnRoutine(List<ItemData> rewards, Vector2 origin)
+    private IEnumerator SpawnRoutine(List<ItemData> rewards, Vector2 origin, bool isHoly)
     {
         yield return new WaitForSeconds(_spawnDelay);
 
         for (int i = 0; i < rewards.Count; i++)
         {
-            Spawn(rewards[i], origin, GetRestPosition(origin, i, rewards.Count));
+            Spawn(rewards[i], origin, GetRestPosition(origin, i, rewards.Count), isHoly);
         }
     }
 
-    private void Spawn(ItemData data, Vector2 origin, Vector2 position)
+    private void Spawn(ItemData data, Vector2 origin, Vector2 position, bool isHoly)
     {
         if (!_spriteTable.TryGetSprite(data.Id, out Sprite sprite))
         {
@@ -91,7 +97,7 @@ public class ItemSpawner : MonoBehaviour
         }
 
         Item item = Instantiate(_itemPrefab, position, Quaternion.identity);
-        item.Initialize(data, sprite);
+        item.Initialize(data, sprite, isHoly);
         item.GetComponent<ItemAppearEffect>().LaunchFrom(origin);
         Spawned?.Invoke(item);
     }

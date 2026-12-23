@@ -86,8 +86,20 @@ public class BundleSpawner : MonoBehaviour
         }
 
         Bundle bundle = Instantiate(_bundlePrefab, GetSpawnPosition(), Quaternion.identity);
-        bundle.Initialize(grade, sprite);
+        bundle.Initialize(grade, sprite, Roll(SkillType.GlitchBundle), Roll(SkillType.HolyBundle));
+        if (bundle.IsGlitch) bundle.Opened += SpawnExtra;
         Spawned?.Invoke(bundle);
+    }
+
+    // 추가로 나온 보따리도 같은 확률로 글리치가 될 수 있다
+    private void SpawnExtra(Bundle bundle)
+    {
+        Spawn();
+    }
+
+    private static bool Roll(SkillType type)
+    {
+        return UnityEngine.Random.value < SkillManager.GetValue(type);
     }
 
     private Vector2 GetSpawnPosition()

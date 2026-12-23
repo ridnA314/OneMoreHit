@@ -11,11 +11,19 @@ public class Bundle : MonoBehaviour, IClickable
 
     public BundleGrade Grade { get; private set; }
 
+    // 열면 보따리가 하나 더 나온다
+    public bool IsGlitch { get; private set; }
+
+    // 나오는 아이템의 판매가가 오른다
+    public bool IsHoly { get; private set; }
+
     public event Action<Bundle> Opened;
 
-    public void Initialize(BundleGrade grade, Sprite sprite)
+    public void Initialize(BundleGrade grade, Sprite sprite, bool isGlitch, bool isHoly)
     {
         Grade = grade;
+        IsGlitch = isGlitch;
+        IsHoly = isHoly;
 
         // 스프라이트가 없으면 프리팹의 기본 스프라이트를 그대로 쓴다
         if (sprite != null) _spriteRenderer.sprite = sprite;

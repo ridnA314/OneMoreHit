@@ -91,8 +91,8 @@ public class LootyAttack : MonoBehaviour
 
             // 누른 위치와 클릭 파워로 클릭 정보를 만들어 둔다
             _target = target;
-            float damage = _looty.RollDamage(out bool isCritical);
-            _clickInfo = new ClickInfo(damage, hitPosition, ClickType.Manul, isCritical);
+            float damage = _looty.RollDamage(out bool isCritical, out bool isHoly);
+            _clickInfo = new ClickInfo(damage, hitPosition, ClickType.Manul, isCritical, isHoly);
             PlayRecordManager.Instance?.AddClick();
             _pendingHitCount++;
 

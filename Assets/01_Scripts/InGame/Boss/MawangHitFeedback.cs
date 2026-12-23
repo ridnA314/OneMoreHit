@@ -46,7 +46,7 @@ public class MawangHitFeedback : MonoBehaviour, IHitReaction
 
         _tint.Flash(isCritical ? 1f : _flashStrength);
         _recoil.Kick(direction * (isCritical ? _criticalRecoilDistance : _recoilDistance));
-        _damageText.Show(clickInfo.Damage, isCritical);
+        _damageText.Show(clickInfo.Damage, isCritical, clickInfo.IsHoly);
 
         Vector2 contact = _collider.ClosestPoint(attacker) + direction * SparkDepth;
         _sparkPrefab.Show(contact + Random.insideUnitCircle * SparkSpread,

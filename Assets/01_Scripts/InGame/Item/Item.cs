@@ -21,11 +21,15 @@ public class Item : MonoBehaviour, IClickable
 
     public ItemData Data { get; private set; }
 
+    // 신성 보따리에서 나왔는지
+    public bool IsHoly { get; private set; }
+
     public event Action<Item> Sold;
 
-    public void Initialize(ItemData data, Sprite sprite)
+    public void Initialize(ItemData data, Sprite sprite, bool isHoly)
     {
         Data = data;
+        IsHoly = isHoly;
 
         // 스프라이트가 없으면 프리팹의 기본 스프라이트를 그대로 쓴다
         if (sprite != null) _spriteRenderer.sprite = sprite;
