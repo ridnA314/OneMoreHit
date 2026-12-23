@@ -35,6 +35,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `UI/InGame/`: HUD. `UI/OutGame/`: 강화, 도감, 환생(스킬 트리), 로그인 화면 같은 메뉴 화면.
 - `Core/`: 양쪽에서 함께 쓰는 기반 코드.
 
+## 소리
+
+- 효과음은 `SfxManager.Play(SfxType)`, 배경음악은 `BgmManager.Play(BgmType)`로 튼다. 둘은 `02_Prefabs/Audio/AudioManager` 프리팹에 있고, 세 씬에 모두 놓여 있어 어느 씬을 바로 재생해도 소리가 난다. 씬이 바뀌어도 하나만 남는다. 멀리서 들리는 발소리(`DangerRumble`)만 자기 `AudioSource`를 쓴다.
+- 클립, 볼륨, 재생 간격, 높낮이 폭은 `08_Data/Audio/SoundTable`에서 조정한다. MP3는 앞의 0.048초가 비어 있어 효과음의 `StartTime`으로 건너뛴다.
+- 소리를 추가하려면 `SfxType`이나 `BgmType`의 맨 뒤에 넣고 `SoundTable`에 행을 만든다. 순서를 숫자로 저장하므로 바꾸지 않는다. 클립이 빈 행은 소리를 내지 않는다. `MamongWhimper`(맞을 때의 "우엥")와 `MamongCry`(크게 우는 소리)는 아직 클립이 없다.
+- 효과음과 배경음악은 `forceToMono`와 정규화를 켜고 볼륨은 표에서 줄인다. 이 설정을 끄거나 켜면 크기가 달라지므로 볼륨도 다시 맞춘다. 배경음악은 `CompressedInMemory`로 둔다.
+- 반복하는 배경음악은 WAV로 넣는다. MP3는 앞뒤에 무음이 붙어 반복할 때마다 끊긴다. 웹 빌드는 AAC로 압축되어 WAV도 10~28ms가 빈다. `OMH_Main`은 받은 파일이 MP3뿐이다.
+- 새 버튼에는 `UI_ButtonSound`를 붙이고 타이틀, 메인, 환생 중 맞는 소리를 고른다.
+- 타이틀과 환생 씬의 음악은 `SceneBgm`, `GameScene`의 음악은 `FieldBgm`이 고른다. 위험 3단계에서는 `DangerMeter.ImminentProgress`만큼 불길한 음악을 섞는다.
+
 ## 서버 데이터
 
 - 서버는 별도 저장소 `OneMoreHit-Server`(FastAPI)이고, 계정과 데이터는 Supabase에 있다. Unity는 Supabase를 직접 부르지 않고 `Core/Server/ServerClient`로 이 서버만 부른다. 주소는 `TitleScene`의 `AccountManager` 오브젝트에 붙은 `ServerClient`에 있고, 에디터는 `_editorUrl`(로컬 서버), 빌드는 `_buildUrl`(배포한 서버, https)을 쓴다. 웹 빌드를 올리는 도메인이 바뀌면 서버 `main.py`의 CORS 출처도 고친다.
@@ -74,7 +84,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 마왕전의 피격 연출은 `MawangHitFeedback`과 `LootyHitFeedback`에서 조정한다. 번쩍임은 `SpriteTint`가 `Settings/Shaders/Sprite-Lit-Flash` 머티리얼로 그린다. 마왕 그림의 위치와 크기는 `Recoil`(밀림)과 `Visual`(뛰는 높이, 배율)이 나눠 쓴다.
 - 마왕전의 앞뒤는 `MawangController.IsBehind()`(발끝에서 `_footDepth` 위로 넘어갔는지)로 정한다. `Looty` 레이어에서 Looty 0, Looty 그림자 -1, 마왕 2 또는 -2, 마왕 그림자 -4이고, 마왕 뒤에 떨어진 운석은 마왕 바로 뒤 번호를 쓴다. 그 밖의 운석은 `Effect` 레이어에서 모두의 앞에 그린다.
 - `Time.timeScale`은 `GameFlowManager`(게임 오버)와 `HitStop`(역경직)만 바꾼다.
-- 마왕의 상태 전환은 Animator가 아니라 `MawangController`가 한다. 패턴을 추가하려면 `BossPatternType`(서버와 DB의 enum 포함)과 `boss_patterns`에 넣고, `MawangPatternState`를 상속한 상태를 `_patternStates`에 등록한다. 때리는 시점은 각 상태에 프레임 번호로 적혀 있다.
+- 마왕의 상태 전환은 Animator가 아니라 `MawangController`가 한다. 패턴을 추가하려면 `BossPatternType`(서버와 DB의 enum 포함)과 `boss_patterns`에 넣고, `MawangPatternState`를 상속한 상태를 `_patternStates`에 등록한다. 때리는 시점과 소리를 내는 시점(`Sounds`)은 각 상태에 프레임 번호로 적혀 있다.
 - 두 Animator Controller 모두 **파라미터와 트랜지션이 하나도 없다**. 상태만 있고 기본 상태는 `LootyIdleL`, `MamongIdle`이다. 상태 전환 로직은 아직 구현되지 않았다.
 
 ## Git
