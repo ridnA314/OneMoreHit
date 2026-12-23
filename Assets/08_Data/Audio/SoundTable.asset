@@ -1,0 +1,217 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 734414a81d35348449df7394dc62d2c1, type: 3}
+  m_Name: SoundTable
+  m_EditorClassIdentifier: Assembly-CSharp::SoundTableSO
+  _bgms:
+  - Type: 0
+    Clip: {fileID: 8300000, guid: 5ce8b565f772fe34d9c1c3e268a35872, type: 3}
+    Volume: 0.25
+  - Type: 1
+    Clip: {fileID: 8300000, guid: c596c9c38b3b7274d882b5a043371a3f, type: 3}
+    Volume: 0.3
+  - Type: 2
+    Clip: {fileID: 8300000, guid: 151cfb8737b09dc41ace978fee8d487c, type: 3}
+    Volume: 0.26
+  - Type: 3
+    Clip: {fileID: 8300000, guid: 9c55759e6f474f5458ec97c79ffdc26c, type: 3}
+    Volume: 0.33
+  - Type: 4
+    Clip: {fileID: 8300000, guid: e1ec932d7c91cdc4ebeff2127ab80e10, type: 3}
+    Volume: 0.36
+  _sfxs:
+  - Type: 0
+    Clip: {fileID: 8300000, guid: dc343a9c5e711fe4e9fb8f7d4bda0532, type: 3}
+    Volume: 0.2
+    StartTime: 0.048
+    MinInterval: 0.05
+    PitchVariation: 0
+  - Type: 1
+    Clip: {fileID: 8300000, guid: e9fbdfe220fd55c4eb1dbef7165b956a, type: 3}
+    Volume: 0.7
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 2
+    Clip: {fileID: 8300000, guid: 06d124da33a66d9488a123189d51e7b5, type: 3}
+    Volume: 0.25
+    StartTime: 0.048
+    MinInterval: 0.05
+    PitchVariation: 0
+  - Type: 3
+    Clip: {fileID: 8300000, guid: 87181a1dd93d0f4488223d6f1b4bb1e5, type: 3}
+    Volume: 0.3
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 4
+    Clip: {fileID: 8300000, guid: 4109c5d09813fcd488a79ebe24f92184, type: 3}
+    Volume: 0.2
+    StartTime: 0.048
+    MinInterval: 0.05
+    PitchVariation: 0
+  - Type: 5
+    Clip: {fileID: 8300000, guid: 5951f3791fea7b34ba15112d2aedeb94, type: 3}
+    Volume: 0.4
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 6
+    Clip: {fileID: 8300000, guid: 3bd630ac53732ac4090dbf1c630a928b, type: 3}
+    Volume: 0.3
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 7
+    Clip: {fileID: 8300000, guid: de49377ca64cdaf4e83839cebd870353, type: 3}
+    Volume: 0.3
+    StartTime: 0.048
+    MinInterval: 0.1
+    PitchVariation: 0
+  - Type: 8
+    Clip: {fileID: 8300000, guid: 7d46f257b04c2814ab6911f2d8c4e7e2, type: 3}
+    Volume: 0.4
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 9
+    Clip: {fileID: 8300000, guid: ab0355936d781ae4e81175c38c09d1e2, type: 3}
+    Volume: 0.4
+    StartTime: 0.048
+    MinInterval: 0.1
+    PitchVariation: 0
+  - Type: 10
+    Clip: {fileID: 8300000, guid: f6b8449c3efc2c34ba50112aacf4653a, type: 3}
+    Volume: 0.4
+    StartTime: 0.048
+    MinInterval: 0.06
+    PitchVariation: 0.08
+  - Type: 11
+    Clip: {fileID: 0}
+    Volume: 0.5
+    StartTime: 0
+    MinInterval: 1.2
+    PitchVariation: 0.06
+  - Type: 12
+    Clip: {fileID: 0}
+    Volume: 0.5
+    StartTime: 0
+    MinInterval: 0.5
+    PitchVariation: 0
+  - Type: 13
+    Clip: {fileID: 8300000, guid: 8f82ccec8bfa97045963b78f2f9bc56b, type: 3}
+    Volume: 0.3
+    StartTime: 0.048
+    MinInterval: 0.08
+    PitchVariation: 0.05
+  - Type: 14
+    Clip: {fileID: 8300000, guid: bd07cfe22edb3d94096c4fcb8a52f818, type: 3}
+    Volume: 0.9
+    StartTime: 0.048
+    MinInterval: 0.08
+    PitchVariation: 0.05
+  - Type: 15
+    Clip: {fileID: 8300000, guid: 5df09ed3420f22748bdf56245e7f3a98, type: 3}
+    Volume: 0.65
+    StartTime: 0.048
+    MinInterval: 0.08
+    PitchVariation: 0.05
+  - Type: 16
+    Clip: {fileID: 8300000, guid: 125ff16fc46e0414c9d18fcaf83a0a74, type: 3}
+    Volume: 0.45
+    StartTime: 0.048
+    MinInterval: 0.08
+    PitchVariation: 0
+  - Type: 17
+    Clip: {fileID: 8300000, guid: c7b893e410535054ba5ab67c70bd7b7d, type: 3}
+    Volume: 0.6
+    StartTime: 0
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 18
+    Clip: {fileID: 8300000, guid: dc1dc427b703037408928a51e2244460, type: 3}
+    Volume: 0.9
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 19
+    Clip: {fileID: 8300000, guid: bfd8ac27eb2b4aa42a68f909efc2d74a, type: 3}
+    Volume: 0.7
+    StartTime: 0.048
+    MinInterval: 0.05
+    PitchVariation: 0
+  - Type: 20
+    Clip: {fileID: 8300000, guid: 699e9f0b76cabb5428d163cec15d59ea, type: 3}
+    Volume: 0.55
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 21
+    Clip: {fileID: 8300000, guid: 562e3cb9abe0984499d95d04f213a79f, type: 3}
+    Volume: 0.5
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0.04
+  - Type: 22
+    Clip: {fileID: 8300000, guid: cc9abfbeca8b74240a4e6c2bfe6a0842, type: 3}
+    Volume: 0.4
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 23
+    Clip: {fileID: 8300000, guid: ffccddb6139df134abf36ba843389773, type: 3}
+    Volume: 0.55
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0.04
+  - Type: 24
+    Clip: {fileID: 8300000, guid: 94a573a09c70f3b498c58177644ddacb, type: 3}
+    Volume: 0.45
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 25
+    Clip: {fileID: 8300000, guid: 45551434e3626c24699b5a7132d7ccf6, type: 3}
+    Volume: 0.65
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 26
+    Clip: {fileID: 8300000, guid: a97685218827a3e45aa0675c41ec19b2, type: 3}
+    Volume: 0.9
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 27
+    Clip: {fileID: 8300000, guid: 5b59615f00e06c1498f588b0ef5a6e4e, type: 3}
+    Volume: 1
+    StartTime: 0
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 28
+    Clip: {fileID: 8300000, guid: f0b95814c7a7ec047a5c81552598b908, type: 3}
+    Volume: 0.51
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 29
+    Clip: {fileID: 8300000, guid: 469e205a307c3514ab0ebd5876ebdc0e, type: 3}
+    Volume: 0.48
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 30
+    Clip: {fileID: 8300000, guid: 1a98804612a9316479d2c02be09f701b, type: 3}
+    Volume: 0.39
+    StartTime: 0.048
+    MinInterval: 0
+    PitchVariation: 0
