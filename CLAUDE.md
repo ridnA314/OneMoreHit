@@ -47,7 +47,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `players.run_time`은 이번 회차에 파밍한 시간, `run_count`는 회차다. 환생하면 `run_time`을 0으로 되돌리고 `run_count`를 늘린다. `play_time`과 `total_`로 시작하는 값은 모든 회차를 더한다.
 - 환생과 스킬 트리의 규칙은 `Assets/07_Docs/SkillTreeSpec.md`에 있다. 스킬의 비용과 수치는 `skill_specs` 테이블, 노드의 위치·앞 스킬·아이콘은 `08_Data/Skill/SkillTreeLayout`에서 조정한다. `value`는 그 레벨의 총 수치라 레벨끼리 더하지 않는다.
 - 환생 포인트는 `skill_point`다. 마왕에게 지면 `RebirthManager.Settle()`이 포인트를 정산하고 `is_rebirthing`을 켠다. 켜진 계정은 로그인하면 `RebirthScene`으로 간다. 회차마다 초기화할 값을 늘리면 `RebirthManager.StartNextRun()`에도 넣는다.
-- 스킬을 추가하려면 `SkillType`(맨 뒤에), `SkillText`, `SkillTreeLayout`, `SkillSpecTable`, 서버의 `SkillType`, DB의 `skill_type`과 `skill_specs`를 함께 고친다. `players.skills`에 enum 순서를 숫자로 저장하므로 순서를 바꾸지 않는다.
+- 스킬을 추가하려면 `SkillType`(맨 뒤에), `SkillText`, `SkillTreeLayout`, `SkillSpecTable`, 서버의 `SkillType`, DB의 `skill_type`과 `skill_specs`를 함께 고친다. `players.skills`에 enum 순서를 숫자로 저장하므로 순서를 바꾸지 않는다. DB에는 enum → 서버 배포 → `skill_specs` 행 순서로 넣는다. 행이 없는 스킬은 트리에 보이지 않는다.
 - `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`, `SkillType`은 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
 - 강화 종류를 추가하려면 `UpgradeType`(맨 뒤에), `PlayerProgress`와 `UpgradeManager`의 `ReadFrom`·`WriteTo`, `UpgradeText`, `UpgradeSpriteTable`, 서버의 `schemas.py`, `players`의 `*_upgrades` 컬럼을 함께 고친다. DB에는 enum과 컬럼 → 서버 배포 → `upgrade_specs` 행 순서로 넣는다. 예전 서버는 모르는 종류의 행이 있으면 `/game-data`가 실패한다.
 
