@@ -32,11 +32,19 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     {
         base.Awake();
 
-        // 서버 테이블이 먼저 들어왔다면 덮어쓰지 않는다
-        if (_specs == null) SetSpecTable(_localSpecTable);
+        ReadFrom(PlayerDataManager.Progress);
+        SetSpecTable(PlayerDataManager.GameData ?? (IUpgradeSpecTable)_localSpecTable);
     }
 
-    // 서버에서 테이블을 받으면 이 메서드로 교체한다. 진행도는 종류별 구매 횟수로 이어진다
+    public void WriteTo(PlayerProgress progress)
+    {
+        progress.WeaponUpgrades = GetPurchased(UpgradeType.Weapon);
+        progress.HelmetUpgrades = GetPurchased(UpgradeType.Helmet);
+        progress.RingUpgrades = GetPurchased(UpgradeType.Ring);
+        progress.AmuletUpgrades = GetPurchased(UpgradeType.Amulet);
+    }
+
+    // 플레이 중에 테이블을 교체할 때 쓴다. 진행도는 종류별 구매 횟수로 이어진다
     public void SetSpecTable(IUpgradeSpecTable specTable)
     {
         if (specTable == null) return;
@@ -91,6 +99,10 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
         _purchased[type] = GetPurchased(type) + 1;
         Changed?.Invoke();
+
+        // 골드와 강화를 함께 잃지 않도록 사는 즉시 저장한다
+        if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();
+
         return IsStageCompleted(type, spec.Stage) ? UpgradeResult.StageCompleted : UpgradeResult.Success;
     }
 
@@ -120,6 +132,16 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         }
 
         return bonus;
+    }
+
+    private void ReadFrom(PlayerProgress progress)
+    {
+        if (progress == null) return;
+
+        _purchased[UpgradeType.Weapon] = progress.WeaponUpgrades;
+        _purchased[UpgradeType.Helmet] = progress.HelmetUpgrades;
+        _purchased[UpgradeType.Ring] = progress.RingUpgrades;
+        _purchased[UpgradeType.Amulet] = progress.AmuletUpgrades;
     }
 
     private int GetPurchased(UpgradeType type)

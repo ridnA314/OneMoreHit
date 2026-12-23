@@ -19,8 +19,7 @@ public class ItemSpawner : MonoBehaviour
 
     private void Awake()
     {
-        // 서버 테이블이 먼저 들어왔다면 덮어쓰지 않는다
-        _itemTable ??= _localItemTable;
+        _itemTable ??= PlayerDataManager.GameData ?? (IItemTable)_localItemTable;
     }
 
     private void OnEnable()
@@ -33,7 +32,7 @@ public class ItemSpawner : MonoBehaviour
         _bundleSpawner.Spawned -= Register;
     }
 
-    // 서버에서 테이블을 받으면 이 메서드로 교체한다
+    // 플레이 중에 테이블을 교체할 때 쓴다
     public void SetItemTable(IItemTable itemTable)
     {
         if (itemTable == null) return;

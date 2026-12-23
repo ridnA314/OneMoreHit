@@ -5,11 +5,19 @@ using UnityEngine;
 public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 {
     public GameState CurrentState { get; private set; } = GameState.Ready;
-    public float GameTimer { get; private set; } = 0f;
+
+    // 계정의 누적 플레이 시간(초). 오래 쌓여도 프레임 시간이 버려지지 않도록 double로 센다
+    public double GameTimer { get; private set; }
 
     public bool IsPlaying => Instance != null && CurrentState == GameState.Playing;
 
     public event Action<GameState, GameState> StateChanged;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (PlayerDataManager.Progress != null) GameTimer = PlayerDataManager.Progress.PlayTime;
+    }
 
     private void Start()
     {
@@ -56,9 +64,9 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
         ChangeState(GameState.GameOver);
     }
 
-    public static bool TryGetPlayTime(out float time)
+    public static bool TryGetPlayTime(out double time)
     {
-        time = 0f;
+        time = 0;
         if (Instance == null) return false;
 
         time = Instance.GameTimer;

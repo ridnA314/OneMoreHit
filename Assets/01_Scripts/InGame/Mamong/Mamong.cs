@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class Mamong : MonoBehaviour
 {
+    // 서버의 기획 데이터가 있으면 그 값으로 바뀐다
     [SerializeField] private int _maxTearGauge = 40;
 
     private IHitReaction[] _hitReactions;
@@ -19,6 +20,7 @@ public class Mamong : MonoBehaviour
     private void Awake()
     {
         _hitReactions = GetComponents<IHitReaction>();
+        if (PlayerDataManager.GameData != null) _maxTearGauge = PlayerDataManager.GameData.MaxTearGauge;
     }
 
     private void OnEnable()

@@ -32,9 +32,9 @@ public class UI_GoldPerSecond : MonoBehaviour
     private void Refresh()
     {
         if (CurrencyManager.Instance == null) return;
-        if (!GameFlowManager.TryGetPlayTime(out float time)) return;
+        if (!GameFlowManager.TryGetPlayTime(out double time)) return;
 
-        double goldPerSecond = time > 0f ? CurrencyManager.Instance.AccumulatedGold / (double)time : 0;
+        double goldPerSecond = time > 0 ? CurrencyManager.Instance.AccumulatedGold / time : 0;
         _goldPerSecText.text = Format(goldPerSecond);
     }
 

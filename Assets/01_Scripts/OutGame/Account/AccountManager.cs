@@ -1,11 +1,11 @@
 using System.Threading.Tasks;
 using UnityEngine;
 
-// 가입과 로그인의 입구. 입력을 검사해 인증 서비스에 넘기고, 로그인한 계정을 씬이 바뀌어도 들고 있는다
+// 가입과 로그인의 입구. 입력을 검사해 인증 서비스에 넘기고, 로그인하면 플레이어 데이터까지 불러온다. 로그인한 계정을 씬이 바뀌어도 들고 있는다
 [DefaultExecutionOrder(-100)]
 public class AccountManager : SingletonBehaviour<AccountManager>
 {
-    private IAuthService _authService = new LocalAuthService();
+    private IAuthService _authService = new ServerAuthService();
 
     // 로그인 전에는 null
     public Account Current { get; private set; }
@@ -21,7 +21,7 @@ public class AccountManager : SingletonBehaviour<AccountManager>
         DontDestroyOnLoad(gameObject);
     }
 
-    // API 서버나 Supabase를 붙일 때 이 메서드로 로컬 인증을 교체한다
+    // 다른 인증으로 바꿀 때 쓴다
     public void SetAuthService(IAuthService authService)
     {
         if (authService == null) return;
@@ -36,8 +36,16 @@ public class AccountManager : SingletonBehaviour<AccountManager>
         if (!EmailSpecification.IsSatisfiedBy(email)) return AuthResult.Fail(AuthFailReason.InvalidEmail);
 
         AuthResult result = await _authService.LogIn(email, password);
-        if (result.IsSuccess) Current = result.Account;
+        if (!result.IsSuccess) return result;
 
+        // 데이터를 받지 못하면 로그인도 하지 않은 것으로 되돌린다
+        if (!await PlayerDataManager.Instance.Load(result.Account.Id))
+        {
+            await _authService.LogOut();
+            return AuthResult.Fail(AuthFailReason.ServiceUnavailable);
+        }
+
+        Current = result.Account;
         return result;
     }
 
@@ -52,6 +60,8 @@ public class AccountManager : SingletonBehaviour<AccountManager>
 
     public async Task LogOut()
     {
+        await PlayerDataManager.Instance.Save();
+        PlayerDataManager.Instance.Clear();
         Current = null;
         await _authService.LogOut();
     }

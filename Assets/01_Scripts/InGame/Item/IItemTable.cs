@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-// 아이템 목록의 출처. 지금은 SO가 구현하고, 서버 데이터도 이 인터페이스로 제공한다
+// 아이템 목록의 출처. 서버에서 받은 GameData가 구현하고, 로그인 없이 재생할 때는 SO가 대신한다
 public interface IItemTable
 {
     IReadOnlyList<ItemData> Items { get; }

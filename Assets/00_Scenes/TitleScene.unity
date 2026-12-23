@@ -332,6 +332,8 @@ GameObject:
   m_Component:
   - component: {fileID: 217104513}
   - component: {fileID: 572069865}
+  - component: {fileID: 572069866}
+  - component: {fileID: 572069867}
   m_Layer: 0
   m_Name: AccountManager
   m_TagString: Untagged
@@ -366,6 +368,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db873321bdc599d2bffae1a868fa4a6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AccountManager
+--- !u!114 &572069866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 712955235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5604bb4c280c4f75aa5e04f25db80cb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ServerClient
+  _baseUrl: http://127.0.0.1:8000
+  _timeoutSeconds: 10
+--- !u!114 &572069867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 712955235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29ea9359b88436e8a73131a05c26ef6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDataManager
+  _saveInterval: 30
 --- !u!1 &746371367
 GameObject:
   m_ObjectHideFlags: 0
