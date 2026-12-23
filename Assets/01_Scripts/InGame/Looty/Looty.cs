@@ -27,7 +27,7 @@ public class Looty : MonoBehaviour, IHealth
     public float BaseMoveSpeed => _status.MoveSpeed;
 
     // 발밑의 위치. 공격을 맞았는지는 이 점으로 가린다
-    public Vector2 GroundPosition => (Vector2)transform.position + _footCollider.offset;
+    public Vector2 GroundPosition => transform.TransformPoint(_footCollider.offset);
 
     public event Action HealthChanged;
     public event Action Damaged;

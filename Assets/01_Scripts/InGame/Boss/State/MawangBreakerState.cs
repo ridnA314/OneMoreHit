@@ -57,15 +57,30 @@ public class MawangBreakerState : MawangPatternState
     private void StartLeap()
     {
         _isLeaping = true;
-        Boss.Animation.Continue(Motion, Boss.GetFacingToLooty());
-
-        // 검이 표적에 떨어지도록 검이 닿는 거리만큼 앞에 내린다
-        Vector2 swordOffset = GetSwordOffset(Boss.Animation.Facing) * Boss.Scale;
         _start = Boss.Position;
-        _landing = Boss.Clamp(Boss.Looty.GroundPosition - swordOffset);
-        _target = _landing + swordOffset;
+
+        Vector2 aim = Boss.Looty.GroundPosition;
+        FacingDirection facing = Boss.GetFacingToLooty();
+        SetLanding(aim, facing);
+
+        // 구석에 막혀 검이 표적에서 벗어나면, 자리가 넓은 쪽에서 내려친다
+        if (GroundArea.GetDistance(_target, aim) > Pattern.HitRange * 0.5f)
+        {
+            facing = Boss.IsRoomOnRight(aim) ? FacingDirection.West : FacingDirection.East;
+            SetLanding(aim, facing);
+        }
+
+        Boss.Animation.Continue(Motion, facing);
         _height = BaseHeight + Vector2.Distance(_start, _landing) * HeightPerDistance;
         Boss.ShowWarning(_target, Pattern.HitRange, HitTime - Elapsed);
+    }
+
+    // 검이 표적에 떨어지도록 검이 닿는 거리만큼 앞에 내린다
+    private void SetLanding(Vector2 aim, FacingDirection facing)
+    {
+        Vector2 swordOffset = GetSwordOffset(facing) * Boss.Scale;
+        _landing = Boss.Clamp(aim - swordOffset);
+        _target = _landing + swordOffset;
     }
 
     private void Leap(float progress)

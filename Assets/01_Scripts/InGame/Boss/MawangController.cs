@@ -16,7 +16,7 @@ public class MawangController : MonoBehaviour
     [SerializeField] private AudioClip _impactClip;
 
     // 발이 닿을 수 있는 바닥(월드 좌표)
-    [SerializeField] private Rect _moveArea = new Rect(-8f, -3.7f, 16f, 4.7f);
+    [SerializeField] private Rect _moveArea = new Rect(-8f, -3.7f, 16f, 4.1f);
 
     // Looty에게 이만큼 다가가면 멈춘다
     [SerializeField] private float _stopDistance = 1.8f;
@@ -39,8 +39,8 @@ public class MawangController : MonoBehaviour
     public Meteor MeteorPrefab => _meteorPrefab;
     public float DeathDuration => _deathDuration;
 
-    // 스프라이트의 배율. 그림에서 잰 거리에 곱해 쓴다
-    public float Scale => _animation.transform.lossyScale.y;
+    // 스프라이트의 배율. 그림에서 잰 거리에 곱해 쓴다. 맞아서 찌그러진 만큼은 넣지 않는다
+    public float Scale => transform.lossyScale.y * _animation.transform.localScale.y;
 
     public Vector2 Position
     {
@@ -48,10 +48,10 @@ public class MawangController : MonoBehaviour
         set => transform.position = Clamp(value);
     }
 
-    // 발이 바닥에서 떠 있는 높이. 그림자는 바닥에 남는다
+    // 발이 바닥에서 떠 있는 높이(월드 좌표). 그림자는 바닥에 남는다
     public float Height
     {
-        set => _animation.transform.localPosition = Vector3.up * value;
+        set => _animation.transform.localPosition = Vector3.up * (value / transform.lossyScale.y);
     }
 
     private void Awake()
@@ -174,6 +174,12 @@ public class MawangController : MonoBehaviour
         return new Vector2(
             Mathf.Clamp(position.x, _moveArea.xMin, _moveArea.xMax),
             Mathf.Clamp(position.y, _moveArea.yMin, _moveArea.yMax));
+    }
+
+    // 움직일 수 있는 바닥에서 이 위치의 오른쪽이 더 넓은지
+    public bool IsRoomOnRight(Vector2 position)
+    {
+        return position.x < _moveArea.center.x;
     }
 
     private bool IsReady(BossPatternType pattern)

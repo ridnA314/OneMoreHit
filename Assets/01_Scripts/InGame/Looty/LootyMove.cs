@@ -8,8 +8,8 @@ public class LootyMove : MonoBehaviour
     [SerializeField] private float _acceleration = 30f;
     [SerializeField] private float _deceleration = 40f;
 
-    // 마왕전에서 벗어날 수 없는 영역(월드 좌표)
-    [SerializeField] private Rect _battleArea = new Rect(-8f, -2.85f, 16f, 4.7f);
+    // 마왕전에서 벗어날 수 없는 영역(월드 좌표). 발이 닿는 바닥이 MawangController의 _moveArea와 같아야 한다
+    [SerializeField] private Rect _battleArea = new Rect(-8f, -3.02f, 16f, 4.1f);
 
     private Looty _looty;
     private LootyStateMachine _lootyStateMachine;
