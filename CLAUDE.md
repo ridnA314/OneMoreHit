@@ -62,6 +62,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Git
 
+- 작업은 `main` 브랜치에서 바로 한다. 사용자가 따로 요청하지 않으면 새 브랜치나 워크트리를 만들지 않는다.
 - `.gitattributes`: `* text=auto`(LF 정규화).
 - `Library/`, `Temp/`, `Obj/`, `Logs/`, `UserSettings/`, `Build(s)/`, `.idea/`, `.vscode/`는 무시된다.
 - 커밋 메시지와 PR 본문에 Claude를 협력자로 표시하지 않는다. `Co-Authored-By: Claude ...`, `Generated with Claude Code` 같은 문구를 넣지 말 것.
