@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 // 결과 화면에 쓰는 기록 중 다른 매니저가 갖지 않는 회차와 클릭 수
@@ -9,6 +10,8 @@ public class PlayRecordManager : SingletonBehaviour<PlayRecordManager>
 
     // 모든 회차에서 때리거나, 보따리를 열거나, 아이템을 판 클릭의 수
     public long TotalClicks { get; private set; }
+
+    public event Action Clicked;
 
     protected override void Awake()
     {
@@ -36,5 +39,6 @@ public class PlayRecordManager : SingletonBehaviour<PlayRecordManager>
     public void AddClick()
     {
         TotalClicks++;
+        Clicked?.Invoke();
     }
 }

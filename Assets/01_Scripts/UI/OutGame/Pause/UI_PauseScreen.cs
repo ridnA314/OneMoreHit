@@ -9,13 +9,16 @@ public class UI_PauseScreen : MonoBehaviour
 {
     [SerializeField] private GameObject _content;
     [SerializeField] private Button _resumeButton;
+    [SerializeField] private Button _consentButton;
     [SerializeField] private Button _quitButton;
+    [SerializeField] private UI_PlayLogConsentScreen _consentScreen;
 
     private bool IsOpen => _content.activeSelf;
 
     private void Awake()
     {
         _resumeButton.onClick.AddListener(Close);
+        _consentButton.onClick.AddListener(_consentScreen.Open);
         _quitButton.onClick.AddListener(GameQuitter.Quit);
         _content.SetActive(false);
     }
@@ -24,13 +27,16 @@ public class UI_PauseScreen : MonoBehaviour
     {
         if (Keyboard.current == null || !Keyboard.current.escapeKey.wasPressedThisFrame) return;
 
-        if (IsOpen) Close();
+        // 위에 뜬 화면부터 닫는다
+        if (_consentScreen.IsOpen) _consentScreen.Cancel();
+        else if (IsOpen) Close();
         else if (GameFlowManager.Instance.IsPlaying) Open();
     }
 
     private void Open()
     {
         GameFlowManager.Instance.Pause(stopTime: true);
+        _consentButton.interactable = PlayLogManager.Instance != null && PlayLogManager.Instance.IsAvailable;
         _content.SetActive(true);
     }
 

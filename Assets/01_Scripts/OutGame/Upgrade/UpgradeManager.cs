@@ -32,6 +32,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     public int TotalPurchaseCount { get; private set; }
 
     public event Action Changed;
+    public event Action<UpgradeSpec> Purchased;
 
     protected override void Awake()
     {
@@ -107,6 +108,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         _purchased[type] = GetPurchased(type) + 1;
         TotalPurchaseCount++;
         Changed?.Invoke();
+        Purchased?.Invoke(spec);
 
         // 골드와 강화를 함께 잃지 않도록 사는 즉시 저장한다
         if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();

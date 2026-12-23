@@ -45,6 +45,7 @@ public class AccountManager : SingletonBehaviour<AccountManager>
             return AuthResult.Fail(AuthFailReason.ServiceUnavailable);
         }
 
+        await PlayLogManager.Instance.Load(result.Account.Id);
         Current = result.Account;
         return result;
     }
@@ -62,6 +63,7 @@ public class AccountManager : SingletonBehaviour<AccountManager>
     {
         await PlayerDataManager.Instance.Save();
         PlayerDataManager.Instance.Clear();
+        PlayLogManager.Instance.Clear();
         Current = null;
         await _authService.LogOut();
     }

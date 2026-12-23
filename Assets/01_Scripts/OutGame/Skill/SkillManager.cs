@@ -29,7 +29,13 @@ public class SkillManager : SingletonBehaviour<SkillManager>
 
     public void WriteTo(PlayerProgress progress)
     {
-        progress.Skills = _levels
+        progress.Skills = GetRecords();
+    }
+
+    // 배운 스킬의 목록
+    public List<SkillRecord> GetRecords()
+    {
+        return _levels
             .Where(pair => pair.Value > 0)
             .Select(pair => new SkillRecord { Type = pair.Key, Level = pair.Value })
             .ToList();

@@ -96,6 +96,7 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
 
             // 실패하면 다음 저장 때 최신 값으로 다시 보낸다
             await ServerClient.Instance.Send<PlayerProgress>("PUT", GetProgressPath(_playerId), _progress);
+            if (PlayLogManager.Instance != null) await PlayLogManager.Instance.Save();
         }
     }
 

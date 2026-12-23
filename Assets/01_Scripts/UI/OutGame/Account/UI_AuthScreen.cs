@@ -1,11 +1,13 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// 타이틀의 계정 화면. 로그인 창과 회원가입 창 중 하나만 보이고, 로그인하면 게임 씬으로, 환생하다가 껐으면 환생 씬으로 넘어간다
+// 타이틀의 계정 화면. 로그인 창과 회원가입 창 중 하나만 보이고, 로그인하면 게임 씬으로, 환생하다가 껐으면 환생 씬으로 넘어간다.
+// 플레이 기록을 제공할지 아직 답하지 않은 계정에는 넘어가기 전에 묻는다
 public class UI_AuthScreen : MonoBehaviour
 {
     [SerializeField] private UI_AuthForm _logInForm;
     [SerializeField] private UI_AuthForm _signUpForm;
+    [SerializeField] private UI_PlayLogConsentScreen _consentScreen;
     [SerializeField] private string _nextSceneName = "GameScene";
     [SerializeField] private string _rebirthSceneName = "RebirthScene";
 
@@ -15,6 +17,7 @@ public class UI_AuthScreen : MonoBehaviour
         _logInForm.Submitted += LogIn;
         _signUpForm.SwitchClicked += ShowLogIn;
         _signUpForm.Submitted += SignUp;
+        _consentScreen.Answered += EnterGame;
 
         ShowLogIn();
     }
@@ -48,12 +51,18 @@ public class UI_AuthScreen : MonoBehaviour
         if (result.IsSuccess)
         {
             SfxManager.Play(SfxType.LogInSuccess);
-            SceneManager.LoadScene(PlayerDataManager.Progress.IsRebirthing ? _rebirthSceneName : _nextSceneName);
+            if (PlayLogManager.Instance.NeedsAnswer) _consentScreen.Open();
+            else EnterGame();
             return;
         }
 
         _logInForm.SetInteractable(true);
         _logInForm.ShowFail(result.FailReason.Value);
+    }
+
+    private void EnterGame()
+    {
+        SceneManager.LoadScene(PlayerDataManager.Progress.IsRebirthing ? _rebirthSceneName : _nextSceneName);
     }
 
     private async void SignUp()
