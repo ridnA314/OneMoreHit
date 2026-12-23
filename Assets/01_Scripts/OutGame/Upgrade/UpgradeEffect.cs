@@ -12,4 +12,7 @@ public enum UpgradeEffect
 
     // 한 번에 나오는 보따리를 값만큼 늘린다
     BundleCount,
+
+    // 보따리 하나에서 나오는 아이템을 값만큼 늘린다
+    ItemCount,
 }

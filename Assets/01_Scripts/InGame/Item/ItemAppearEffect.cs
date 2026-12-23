@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// 아이템이 보따리 위로 솟았다가 내려와 둥실거리는 연출
+// 아이템이 보따리 위로 솟았다가 놓일 자리로 내려와 둥실거리는 연출
 public class ItemAppearEffect : MonoBehaviour
 {
     [SerializeField] private Transform _visual;
@@ -13,6 +13,7 @@ public class ItemAppearEffect : MonoBehaviour
     private const float PopRatio = 0.4f;
 
     private Vector3 _restPosition;
+    private Vector3 _launchOffset;
     private float _elapsed;
 
     private void Awake()
@@ -32,7 +33,13 @@ public class ItemAppearEffect : MonoBehaviour
         float height = progress < 1f
             ? 4f * _riseHeight * progress * (1f - progress)
             : _floatHeight * Mathf.Sin((_elapsed - _duration) * _floatSpeed);
-        _visual.localPosition = _restPosition + Vector3.up * height;
+        _visual.localPosition = _restPosition + _launchOffset * (1f - progress) + Vector3.up * height;
+    }
+
+    // 이 위치(월드 좌표)에서 튀어나와 제자리로 날아간다
+    public void LaunchFrom(Vector2 position)
+    {
+        _launchOffset = position - (Vector2)transform.position;
     }
 
     public void Finish()

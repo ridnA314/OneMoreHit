@@ -1,8 +1,9 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
-// 보따리가 열리면 그 등급의 아이템 하나를 보따리 자리에 생성한다
+// 보따리가 열리면 그 등급의 아이템을 보따리 자리에 생성한다. 여러 개가 나오면 둘레에 흩어 놓는다
 public class ItemSpawner : MonoBehaviour
 {
     [SerializeField] private BundleSpawner _bundleSpawner;
@@ -12,6 +13,12 @@ public class ItemSpawner : MonoBehaviour
 
     // 보따리가 부풀어 터지는 시점과 맞춘다
     [SerializeField] private float _spawnDelay = 0.26f;
+
+    // 여러 개가 나올 때 보따리에서 떨어지는 거리. 서로 겹쳐 눌리지 않을 만큼 띄운다
+    [SerializeField] private Vector2 _scatterRadius = new Vector2(1.4f, 1.05f);
+
+    // 아이템 이름이 같은 높이에 나란히 놓여 겹치지 않도록 둘레를 살짝 돌려 놓는다(도)
+    private const float ScatterTilt = 15f;
 
     private IItemTable _itemTable;
 
@@ -42,28 +49,42 @@ public class ItemSpawner : MonoBehaviour
 
     private void Register(Bundle bundle)
     {
-        bundle.Opened += SpawnItem;
+        bundle.Opened += SpawnItems;
     }
 
-    private void SpawnItem(Bundle bundle)
+    private void SpawnItems(Bundle bundle)
     {
-        // 보상은 여는 순간 한 번만 정한다
-        if (!ItemPicker.TryPick(_itemTable.Items, bundle.Grade, out ItemData data))
+        // 보상은 여는 순간 한 번만 정한다. 여러 개면 하나씩 따로 뽑는다
+        int count = 1 + Mathf.RoundToInt(UpgradeManager.GetBonus(UpgradeEffect.ItemCount));
+        List<ItemData> rewards = new List<ItemData>(count);
+        for (int i = 0; i < count; i++)
         {
-            Debug.LogWarning($"ItemSpawner: {bundle.Grade} 등급의 아이템이 없습니다.");
-            return;
+            if (!ItemPicker.TryPick(_itemTable.Items, bundle.Grade, out ItemData data))
+            {
+                Debug.LogWarning($"ItemSpawner: {bundle.Grade} 등급의 아이템이 없습니다.");
+                return;
+            }
+
+            // 판매가 강화는 아이템이 나오는 순간의 레벨로 정해진다
+            data.Price = Mathf.RoundToInt(data.Price * (1f + UpgradeManager.GetBonus(UpgradeEffect.ItemValue, data.Grade)));
+            rewards.Add(data);
         }
 
-        // 판매가 강화는 아이템이 나오는 순간의 레벨로 정해진다
-        data.Price = Mathf.RoundToInt(data.Price * (1f + UpgradeManager.GetBonus(UpgradeEffect.ItemValue, data.Grade)));
-
-        StartCoroutine(SpawnRoutine(data, bundle.transform.position));
+        StartCoroutine(SpawnRoutine(rewards, bundle.transform.position));
     }
 
-    private IEnumerator SpawnRoutine(ItemData data, Vector3 position)
+    private IEnumerator SpawnRoutine(List<ItemData> rewards, Vector2 origin)
     {
         yield return new WaitForSeconds(_spawnDelay);
 
+        for (int i = 0; i < rewards.Count; i++)
+        {
+            Spawn(rewards[i], origin, GetRestPosition(origin, i, rewards.Count));
+        }
+    }
+
+    private void Spawn(ItemData data, Vector2 origin, Vector2 position)
+    {
         if (!_spriteTable.TryGetSprite(data.Id, out Sprite sprite))
         {
             Debug.LogWarning($"ItemSpawner: {data.Id}의 스프라이트가 없습니다.");
@@ -71,6 +92,21 @@ public class ItemSpawner : MonoBehaviour
 
         Item item = Instantiate(_itemPrefab, position, Quaternion.identity);
         item.Initialize(data, sprite);
+        item.GetComponent<ItemAppearEffect>().LaunchFrom(origin);
         Spawned?.Invoke(item);
+    }
+
+    private Vector2 GetRestPosition(Vector2 origin, int index, int count)
+    {
+        if (count == 1) return origin;
+
+        // 가장자리의 보따리에서 나와도 HUD에 가리지 않게 필드 안쪽으로 당긴다
+        Rect area = _bundleSpawner.SpawnArea;
+        Vector2 center = new Vector2(
+            Mathf.Clamp(origin.x, area.xMin + _scatterRadius.x, area.xMax - _scatterRadius.x),
+            Mathf.Clamp(origin.y, area.yMin + _scatterRadius.y, area.yMax - _scatterRadius.y));
+
+        float angle = (ScatterTilt + 360f * index / count) * Mathf.Deg2Rad;
+        return center + Vector2.Scale(new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)), _scatterRadius);
     }
 }

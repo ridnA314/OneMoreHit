@@ -23,6 +23,8 @@ public class BundleSpawner : MonoBehaviour
 
     private IBundleDropTable _dropTable;
 
+    public Rect SpawnArea => _spawnArea;
+
     public event Action<Bundle> Spawned;
 
     private void Awake()
