@@ -61,9 +61,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 환생과 스킬 트리의 규칙은 `Assets/07_Docs/SkillTreeSpec.md`에 있다. 스킬의 비용과 수치는 `skill_specs` 테이블, 노드의 위치·앞 스킬·아이콘은 `08_Data/Skill/SkillTreeLayout`에서 조정한다. `value`는 그 레벨의 총 수치라 레벨끼리 더하지 않는다.
 - 환생 포인트는 `skill_point`다. 마왕에게 지면 `RebirthManager.Settle()`이 포인트를 정산하고 `is_rebirthing`을 켠다. 켜진 계정은 로그인하면 `RebirthScene`으로 간다. 회차마다 초기화할 값을 늘리면 `RebirthManager.StartNextRun()`에도 넣는다.
 - 스킬을 추가하려면 `SkillType`(맨 뒤에), `SkillText`, `SkillTreeLayout`, `SkillSpecTable`, 서버의 `SkillType`, DB의 `skill_type`과 `skill_specs`를 함께 고친다. `players.skills`에 enum 순서를 숫자로 저장하므로 순서를 바꾸지 않는다. DB에는 enum → 서버 배포 → `skill_specs` 행 순서로 넣는다. 행이 없는 스킬은 트리에 보이지 않는다.
+- 말풍선 대사는 `rivet_speeches`(대장장이 리벳)와 `goddess_speeches`(환생 화면의 여신) 테이블에서 조정한다. 대사 하나가 한 행이고, 고치면 빌드 없이 다음 로그인부터 반영된다. 서버가 대사를 보내지 않거나 테이블이 비어 있으면 `RivetSpeechTable`과 `GoddessSpeechTable`(SO)을 쓴다. 말풍선은 `UI_SpeechBubble`을 함께 쓴다.
+- 말하는 상황을 추가하려면 `RivetSituation`이나 `GoddessSituation`(맨 뒤에), 서버의 같은 이름 enum, DB의 `rivet_situation`이나 `goddess_situation`을 함께 고치고 `Say()`를 부른다. DB에는 enum → 서버 배포 → 대사 행 순서로 넣는다. 예전 서버는 모르는 상황의 행이 있으면 `/game-data`가 실패한다.
 - 플레이 기록은 동의한 계정만 `play_runs`에 회차마다 한 행씩 저장한다. 규칙과 조회 SQL은 `Assets/07_Docs/PlayLogSpec.md`에 있다. `PlayLogManager`가 동의와 기록을 들고 있고, `GameScene`의 `PlayRunRecorder`가 적으며, 진행도를 저장할 때 함께 보낸다.
 - 플레이 기록에 항목을 늘리려면 `PlayRun`, 서버의 `schemas.py`, `play_runs`(컬럼과 insert·update 권한)를 함께 고치고, 동의 문구에 없는 항목이면 문구도 고쳐 `PlayLogConsent.CurrentVersion`을 올린다. DB → 서버 배포 → 클라이언트 순서로 넣는다.
-- `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`, `SkillType`, `PlayRunResult`는 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
+- `BundleGrade`, `UpgradeType`, `UpgradeEffect`, `UpgradeCombatEffect`, `BossPatternType`, `SkillType`, `PlayRunResult`, `RivetSituation`, `GoddessSituation`은 이름과 순서가 서버의 enum, DB의 enum과 같아야 한다.
 - 강화 종류를 추가하려면 `UpgradeType`(맨 뒤에), `PlayerProgress`와 `UpgradeManager`의 `ReadFrom`·`WriteTo`, `UpgradeText`, `UpgradeSpriteTable`, 서버의 `schemas.py`, `players`의 `*_upgrades` 컬럼을 함께 고친다. DB에는 enum과 컬럼 → 서버 배포 → `upgrade_specs` 행 순서로 넣는다. 예전 서버는 모르는 종류의 행이 있으면 `/game-data`가 실패한다.
 
 ## 씬
