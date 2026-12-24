@@ -290,6 +290,8 @@ MonoBehaviour:
   _novaBeam: {fileID: 4567678825828729924}
   _shockWavePrefab: {fileID: 8994437761156156377, guid: a3da0a81487f7674a9f5e0b373c30b61, type: 3}
   _chargeCrackPrefab: {fileID: 6615741144033390027, guid: 8792699c1aec6044f8a478108116a820, type: 3}
+  _volleyPrefab: {fileID: 8903332394297105240, guid: 2eba478e42fc18248865dd8997427c57, type: 3}
+  _leapDustPrefab: {fileID: 710173563798716915, guid: 7a41cd090b830544d943ebdb54b40bec, type: 3}
   _frontEffect: {fileID: 565149095952791890}
   _cameraShaker: {fileID: 0}
   _moveArea:

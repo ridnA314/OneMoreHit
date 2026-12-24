@@ -16,4 +16,6 @@ public enum MawangMotion
     Collapsing,
     Groggy,
     Recovering,
+
+    Retreating,
 }

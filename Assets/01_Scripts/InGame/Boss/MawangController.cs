@@ -20,6 +20,10 @@ public class MawangController : MonoBehaviour
 
     // 기를 모으는 마왕을 때렸을 때 튀는 불꽃
     [SerializeField] private HitSpark _chargeCrackPrefab;
+    [SerializeField] private MagicVolley _volleyPrefab;
+
+    // 뛰어오르고 내려앉을 때 발밑에 이는 먼지
+    [SerializeField] private HitSpark _leapDustPrefab;
 
     // 마왕의 몸 바로 앞에 그리는 효과(손에 모이는 기운, 그로기의 파편과 별). 그림은 마왕의 클립이 바꾼다
     [SerializeField] private SpriteRenderer _frontEffect;
@@ -39,6 +43,9 @@ public class MawangController : MonoBehaviour
         new Dictionary<BossPatternType, MawangPatternState>();
     private readonly Dictionary<BossPatternType, float> _readyTimes = new Dictionary<BossPatternType, float>();
 
+    // CloseDuration이 있는 패턴마다, Looty가 쓰는 거리 안에 붙어 있던 시간(초)
+    private readonly Dictionary<BossPatternType, float> _closeTimes = new Dictionary<BossPatternType, float>();
+
     private SpriteRenderer _spriteRenderer;
     private MawangChaseState _chaseState;
     private MawangWindupState _windupState;
@@ -54,6 +61,8 @@ public class MawangController : MonoBehaviour
     public NovaBeam NovaBeam => _novaBeam;
     public ShockWave ShockWavePrefab => _shockWavePrefab;
     public HitSpark ChargeCrackPrefab => _chargeCrackPrefab;
+    public MagicVolley VolleyPrefab => _volleyPrefab;
+    public HitSpark LeapDustPrefab => _leapDustPrefab;
     public SpriteRenderer SpriteRenderer => _spriteRenderer;
     public float DeathDuration => _deathDuration;
 
@@ -87,6 +96,7 @@ public class MawangController : MonoBehaviour
         _patternStates[BossPatternType.Breaker] = new MawangBreakerState(this);
         _patternStates[BossPatternType.Nova] = new MawangNovaState(this);
         _patternStates[BossPatternType.ShockWave] = new MawangShockWaveState(this);
+        _patternStates[BossPatternType.RetreatShot] = new MawangRetreatShotState(this);
     }
 
     private void OnEnable()
@@ -114,6 +124,7 @@ public class MawangController : MonoBehaviour
         if (!GameFlowManager.Instance.IsPlaying && _current != _deadState) return;
 
         if (_current == null) Chase();
+        TrackCloseness(Time.deltaTime);
         _current.Tick(Time.deltaTime);
     }
 
@@ -139,6 +150,7 @@ public class MawangController : MonoBehaviour
     public void StartPattern(BossPattern pattern)
     {
         _readyTimes[pattern.Pattern] = Time.time + pattern.Cooldown;
+        _closeTimes[pattern.Pattern] = 0f;
 
         MawangPatternState next = _patternStates[pattern.Pattern];
         next.SetPattern(pattern);
@@ -214,12 +226,32 @@ public class MawangController : MonoBehaviour
         return position.x < _moveArea.center.x;
     }
 
-    private bool IsReady(BossPatternType pattern)
+    // 붙어 있으면 쌓이고 떨어지면 같은 빠르기로 줄어든다. 맞고 잠깐 밀려난 정도로는 처음부터 다시 세지 않는다.
+    // 그로기는 마음껏 때리라고 주는 시간이라 세지 않는다
+    private void TrackCloseness(float deltaTime)
+    {
+        if (_current == _groggyState) return;
+
+        float distance = GroundArea.GetDistance(Position, _looty.GroundPosition);
+        for (int i = 0; i < Mawang.Patterns.Count; i++)
+        {
+            BossPattern pattern = Mawang.Patterns[i];
+            if (pattern.CloseDuration <= 0f) continue;
+
+            _closeTimes.TryGetValue(pattern.Pattern, out float closeTime);
+            closeTime += distance <= pattern.MaxRange ? deltaTime : -deltaTime;
+            _closeTimes[pattern.Pattern] = Mathf.Clamp(closeTime, 0f, pattern.CloseDuration);
+        }
+    }
+
+    private bool IsReady(BossPattern pattern)
     {
         // 서버에만 있고 아직 구현하지 않은 패턴은 고르지 않는다
-        if (!_patternStates.ContainsKey(pattern)) return false;
+        if (!_patternStates.ContainsKey(pattern.Pattern)) return false;
+        if (_readyTimes.TryGetValue(pattern.Pattern, out float readyTime) && Time.time < readyTime) return false;
 
-        return !_readyTimes.TryGetValue(pattern, out float readyTime) || Time.time >= readyTime;
+        _closeTimes.TryGetValue(pattern.Pattern, out float closeTime);
+        return closeTime >= pattern.CloseDuration;
     }
 
     private void OnDamaged()

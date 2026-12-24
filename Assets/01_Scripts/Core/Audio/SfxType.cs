@@ -58,4 +58,9 @@ public enum SfxType
     // 마왕의 그로기. 모으던 기가 깨지는 소리와 무릎을 꿇는 소리
     MawangShatter,
     MawangKneel,
+
+    // 마왕의 백스텝 투사체. 뛰어오르고, 마법탄을 쏘고, 땅을 짚는 소리
+    RetreatLeap,
+    RetreatVolley,
+    RetreatLand,
 }

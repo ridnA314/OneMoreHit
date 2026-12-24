@@ -1,0 +1,694 @@
+fileFormatVersion: 2
+guid: b18a35caf3ff0da41ba7d31a5485e025
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5435478131017670111
+    second: Maou_Retreat_Dust_0
+  - first:
+      213: 2427912460561063485
+    second: Maou_Retreat_Dust_1
+  - first:
+      213: -5665150949559710535
+    second: Maou_Retreat_Dust_2
+  - first:
+      213: 4693060489366002513
+    second: Maou_Retreat_Dust_3
+  - first:
+      213: 343832680450689906
+    second: Maou_Retreat_Dust_4
+  - first:
+      213: 292713826369503858
+    second: Maou_Retreat_Dust_5
+  - first:
+      213: 7389524895088790593
+    second: Maou_Retreat_Dust_6
+  - first:
+      213: 9113291670903663349
+    second: Maou_Retreat_Dust_7
+  - first:
+      213: -7622138459679083808
+    second: Maou_Retreat_Dust_8
+  - first:
+      213: -6096696945070945550
+    second: Maou_Retreat_Dust_9
+  - first:
+      213: 5663735428117424607
+    second: Maou_Retreat_Dust_10
+  - first:
+      213: 9140120152109379014
+    second: Maou_Retreat_Dust_11
+  - first:
+      213: 4751085945970394126
+    second: Maou_Retreat_Dust_12
+  - first:
+      213: -6209327825490142486
+    second: Maou_Retreat_Dust_13
+  - first:
+      213: -8353084466643321185
+    second: Maou_Retreat_Dust_14
+  - first:
+      213: -4439262019245564191
+    second: Maou_Retreat_Dust_15
+  - first:
+      213: -8385568834626309028
+    second: Maou_Retreat_Dust_16
+  - first:
+      213: 6735560447789993190
+    second: Maou_Retreat_Dust_17
+  - first:
+      213: 7959130605026091942
+    second: Maou_Retreat_Dust_18
+  - first:
+      213: 2841750991298312707
+    second: Maou_Retreat_Dust_19
+  - first:
+      213: -4731929051384911804
+    second: Maou_Retreat_Dust_20
+  - first:
+      213: 7094129376571951847
+    second: Maou_Retreat_Dust_21
+  - first:
+      213: -8552663704018560449
+    second: Maou_Retreat_Dust_22
+  - first:
+      213: -2470480319341694508
+    second: Maou_Retreat_Dust_23
+  - first:
+      213: 3478662969328254790
+    second: Maou_Retreat_Dust_24
+  - first:
+      213: 1216702207490832720
+    second: Maou_Retreat_Dust_25
+  - first:
+      213: 8531821604114088690
+    second: Maou_Retreat_Dust_26
+  - first:
+      213: -5426381293676317641
+    second: Maou_Retreat_Dust_27
+  - first:
+      213: 7562055754175722720
+    second: Maou_Retreat_Dust_28
+  - first:
+      213: 4492817833646600537
+    second: Maou_Retreat_Dust_29
+  - first:
+      213: -9156731014989208994
+    second: Maou_Retreat_Dust_30
+  - first:
+      213: 436178725649593135
+    second: Maou_Retreat_Dust_31
+  - first:
+      213: 3800374718782438300
+    second: Maou_Retreat_Dust_32
+  - first:
+      213: 8960486710704554166
+    second: Maou_Retreat_Dust_33
+  - first:
+      213: -4075861899121625661
+    second: Maou_Retreat_Dust_34
+  - first:
+      213: 3467836291816176627
+    second: Maou_Retreat_Dust_35
+  - first:
+      213: -6466782895903601511
+    second: Maou_Retreat_Dust_36
+  - first:
+      213: -6101026579810943815
+    second: Maou_Retreat_Dust_37
+  - first:
+      213: -1504079162941056762
+    second: Maou_Retreat_Dust_38
+  - first:
+      213: -5812958547384180467
+    second: Maou_Retreat_Dust_39
+  - first:
+      213: 4275066673873031527
+    second: Maou_Retreat_Dust_40
+  - first:
+      213: 629122915426853348
+    second: Maou_Retreat_Dust_41
+  - first:
+      213: -2892392753476607443
+    second: Maou_Retreat_Dust_42
+  - first:
+      213: -6053642158231287524
+    second: Maou_Retreat_Dust_43
+  - first:
+      213: 4088366156885658810
+    second: Maou_Retreat_Dust_44
+  - first:
+      213: 2023044043203791752
+    second: Maou_Retreat_Dust_45
+  - first:
+      213: -681476763378691566
+    second: Maou_Retreat_Dust_46
+  - first:
+      213: 634368327976839777
+    second: Maou_Retreat_Dust_47
+  - first:
+      213: 1806579615801567669
+    second: Maou_Retreat_Dust_48
+  - first:
+      213: 2023117679314332582
+    second: Maou_Retreat_Dust_49
+  - first:
+      213: -1665475871133567469
+    second: Maou_Retreat_Dust_50
+  - first:
+      213: -6205448195255148360
+    second: Maou_Retreat_Dust_51
+  - first:
+      213: -6723600983092723806
+    second: Maou_Retreat_Dust_52
+  - first:
+      213: -9219746535872697652
+    second: Maou_Retreat_Dust_53
+  - first:
+      213: -7318162474424238280
+    second: Maou_Retreat_Dust_54
+  - first:
+      213: -5785136774766172351
+    second: Maou_Retreat_Dust_55
+  - first:
+      213: -47873748478095054
+    second: Maou_Retreat_Dust_56
+  - first:
+      213: -1855339700296463969
+    second: Maou_Retreat_Dust_57
+  - first:
+      213: -3082782082223293025
+    second: Maou_Retreat_Dust_58
+  - first:
+      213: 7330681413657930996
+    second: Maou_Retreat_Dust_59
+  - first:
+      213: 3273858514808771890
+    second: Maou_Retreat_Dust_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433e6f3f388755f4e8086c64310e7329
+      internalID: 5435478131017670111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a653828cc440a4cbe454c2c2651bc6
+      internalID: 2427912460561063485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f940ee3ddede19408fdc52a802d56e6
+      internalID: -5665150949559710535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a1559ea6aa87741a08af5dd27b34b0
+      internalID: 4693060489366002513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cf4ef33a3e0d874db6b0f9298add604
+      internalID: 343832680450689906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb57a3899c4217c4f97aad6e3a52d5a1
+      internalID: 292713826369503858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c30ac5827b5c640800a4492110c4ac
+      internalID: 7389524895088790593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de10dd848adf54849a35b38a70bcafd9
+      internalID: 9113291670903663349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a667787285bde7418f0272f21a956c3
+      internalID: -7622138459679083808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a86064ffe1596249bef5d683c30ad4c
+      internalID: -6096696945070945550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e940fd474fcf648afc5315c6768a5b
+      internalID: 5663735428117424607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49783f3a484b88545813294a8245c903
+      internalID: 9140120152109379014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18dc0426e4cdcc74f9beb06fc6751579
+      internalID: 4751085945970394126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6602ba836068e564daaf30a35cef7d92
+      internalID: -6209327825490142486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03123ede43200541ac678e850301d48
+      internalID: -8353084466643321185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_Dust_15
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d813d7c8e97a4744baf0cbfd1cb10988
+      internalID: -4439262019245564191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a5ed1e86661e196498b9a64de3805427
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_Retreat_Dust_0: 5435478131017670111
+      Maou_Retreat_Dust_1: 2427912460561063485
+      Maou_Retreat_Dust_10: 5663735428117424607
+      Maou_Retreat_Dust_11: 9140120152109379014
+      Maou_Retreat_Dust_12: 4751085945970394126
+      Maou_Retreat_Dust_13: -6209327825490142486
+      Maou_Retreat_Dust_14: -8353084466643321185
+      Maou_Retreat_Dust_15: -4439262019245564191
+      Maou_Retreat_Dust_2: -5665150949559710535
+      Maou_Retreat_Dust_3: 4693060489366002513
+      Maou_Retreat_Dust_4: 343832680450689906
+      Maou_Retreat_Dust_5: 292713826369503858
+      Maou_Retreat_Dust_6: 7389524895088790593
+      Maou_Retreat_Dust_7: 9113291670903663349
+      Maou_Retreat_Dust_8: -7622138459679083808
+      Maou_Retreat_Dust_9: -6096696945070945550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

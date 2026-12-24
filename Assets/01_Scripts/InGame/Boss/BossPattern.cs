@@ -33,4 +33,7 @@ public struct BossPattern
 
     // 그로기에 빠져 무릎을 꿇고 있는 시간(초). 쓰러지고 일어나는 동작은 더해진다
     public float GroggyDuration;
+
+    // Looty가 MaxRange 안에 이만큼(초) 붙어 있어야 쓴다. 조건이 차면 가중치와 상관없이 먼저 고른다. 0이면 따지지 않는다
+    public float CloseDuration;
 }

@@ -1,0 +1,5162 @@
+fileFormatVersion: 2
+guid: 47d470c8e3b0de54196857f4c348842d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6000917352885825024
+    second: Maou_Retreat_WithFX_0
+  - first:
+      213: 1040754489580722409
+    second: Maou_Retreat_WithFX_1
+  - first:
+      213: 2021678092519861067
+    second: Maou_Retreat_WithFX_2
+  - first:
+      213: 8712778161751017796
+    second: Maou_Retreat_WithFX_3
+  - first:
+      213: -8138846068503281432
+    second: Maou_Retreat_WithFX_4
+  - first:
+      213: 2307799874205959247
+    second: Maou_Retreat_WithFX_5
+  - first:
+      213: 5903494763141444899
+    second: Maou_Retreat_WithFX_6
+  - first:
+      213: -4497381108491218614
+    second: Maou_Retreat_WithFX_7
+  - first:
+      213: 6380571673543997641
+    second: Maou_Retreat_WithFX_8
+  - first:
+      213: -317080026762801271
+    second: Maou_Retreat_WithFX_9
+  - first:
+      213: 2782528328283202701
+    second: Maou_Retreat_WithFX_10
+  - first:
+      213: -866808498454540569
+    second: Maou_Retreat_WithFX_11
+  - first:
+      213: -3883409844734769228
+    second: Maou_Retreat_WithFX_12
+  - first:
+      213: -4648466976540401074
+    second: Maou_Retreat_WithFX_13
+  - first:
+      213: 7898469271883762117
+    second: Maou_Retreat_WithFX_14
+  - first:
+      213: 6099350136692331409
+    second: Maou_Retreat_WithFX_15
+  - first:
+      213: -463664702753400015
+    second: Maou_Retreat_WithFX_16
+  - first:
+      213: -5485253055637500553
+    second: Maou_Retreat_WithFX_17
+  - first:
+      213: -5165979105826869818
+    second: Maou_Retreat_WithFX_18
+  - first:
+      213: 1136539063736694998
+    second: Maou_Retreat_WithFX_19
+  - first:
+      213: -7453980915134548954
+    second: Maou_Retreat_WithFX_20
+  - first:
+      213: 1791948898104245493
+    second: Maou_Retreat_WithFX_21
+  - first:
+      213: -8040753111223523292
+    second: Maou_Retreat_WithFX_22
+  - first:
+      213: -8320396229270415168
+    second: Maou_Retreat_WithFX_23
+  - first:
+      213: 8106643858737034632
+    second: Maou_Retreat_WithFX_24
+  - first:
+      213: 8048782677648134823
+    second: Maou_Retreat_WithFX_25
+  - first:
+      213: -7102827251202640571
+    second: Maou_Retreat_WithFX_26
+  - first:
+      213: -4868674365904763997
+    second: Maou_Retreat_WithFX_27
+  - first:
+      213: 1108327842074754308
+    second: Maou_Retreat_WithFX_28
+  - first:
+      213: 6929221779221628327
+    second: Maou_Retreat_WithFX_29
+  - first:
+      213: 8103023989461450197
+    second: Maou_Retreat_WithFX_30
+  - first:
+      213: 3424305180323905644
+    second: Maou_Retreat_WithFX_31
+  - first:
+      213: -5210463070350245653
+    second: Maou_Retreat_WithFX_32
+  - first:
+      213: 4189011143217112871
+    second: Maou_Retreat_WithFX_33
+  - first:
+      213: -1639864309176354540
+    second: Maou_Retreat_WithFX_34
+  - first:
+      213: 4852113271308849742
+    second: Maou_Retreat_WithFX_35
+  - first:
+      213: -3203435211805661999
+    second: Maou_Retreat_WithFX_36
+  - first:
+      213: 5611784019210087550
+    second: Maou_Retreat_WithFX_37
+  - first:
+      213: -5596954186655192156
+    second: Maou_Retreat_WithFX_38
+  - first:
+      213: -6063530638675199017
+    second: Maou_Retreat_WithFX_39
+  - first:
+      213: -7934796530708214317
+    second: Maou_Retreat_WithFX_40
+  - first:
+      213: -5936853018056200577
+    second: Maou_Retreat_WithFX_41
+  - first:
+      213: 7402730726865982297
+    second: Maou_Retreat_WithFX_42
+  - first:
+      213: -7227008792960969032
+    second: Maou_Retreat_WithFX_43
+  - first:
+      213: -6916129804691831523
+    second: Maou_Retreat_WithFX_44
+  - first:
+      213: 1818241522495575686
+    second: Maou_Retreat_WithFX_45
+  - first:
+      213: -6055752625800566677
+    second: Maou_Retreat_WithFX_46
+  - first:
+      213: -6990849521865385085
+    second: Maou_Retreat_WithFX_47
+  - first:
+      213: 2061818729349261678
+    second: Maou_Retreat_WithFX_48
+  - first:
+      213: 6299648441872650463
+    second: Maou_Retreat_WithFX_49
+  - first:
+      213: -5293994676060224482
+    second: Maou_Retreat_WithFX_50
+  - first:
+      213: 5358686509054351484
+    second: Maou_Retreat_WithFX_51
+  - first:
+      213: -7106440018120489066
+    second: Maou_Retreat_WithFX_52
+  - first:
+      213: 8341976383337374684
+    second: Maou_Retreat_WithFX_53
+  - first:
+      213: -5190051644499088927
+    second: Maou_Retreat_WithFX_54
+  - first:
+      213: 750388763729972732
+    second: Maou_Retreat_WithFX_55
+  - first:
+      213: 87565175369729908
+    second: Maou_Retreat_WithFX_56
+  - first:
+      213: 7934678109516051281
+    second: Maou_Retreat_WithFX_57
+  - first:
+      213: 3564572424438026142
+    second: Maou_Retreat_WithFX_58
+  - first:
+      213: 3437916320762335018
+    second: Maou_Retreat_WithFX_59
+  - first:
+      213: -4563913014129226392
+    second: Maou_Retreat_WithFX_60
+  - first:
+      213: 499722473272549979
+    second: Maou_Retreat_WithFX_61
+  - first:
+      213: 5718514612174493139
+    second: Maou_Retreat_WithFX_62
+  - first:
+      213: -5610471311867262178
+    second: Maou_Retreat_WithFX_63
+  - first:
+      213: -6158706179129042830
+    second: Maou_Retreat_WithFX_64
+  - first:
+      213: -5150937473520679433
+    second: Maou_Retreat_WithFX_65
+  - first:
+      213: 6222740999716431464
+    second: Maou_Retreat_WithFX_66
+  - first:
+      213: 5748725652869389604
+    second: Maou_Retreat_WithFX_67
+  - first:
+      213: 5239925264844126299
+    second: Maou_Retreat_WithFX_68
+  - first:
+      213: 1488292689824667911
+    second: Maou_Retreat_WithFX_69
+  - first:
+      213: 6621335716661957555
+    second: Maou_Retreat_WithFX_70
+  - first:
+      213: 5949820795711658800
+    second: Maou_Retreat_WithFX_71
+  - first:
+      213: -4865393802086670926
+    second: Maou_Retreat_WithFX_72
+  - first:
+      213: 4799411041688495522
+    second: Maou_Retreat_WithFX_73
+  - first:
+      213: 7066574099810049015
+    second: Maou_Retreat_WithFX_74
+  - first:
+      213: 3373081757621543737
+    second: Maou_Retreat_WithFX_75
+  - first:
+      213: -6406002299018177514
+    second: Maou_Retreat_WithFX_76
+  - first:
+      213: 6112477469589234199
+    second: Maou_Retreat_WithFX_77
+  - first:
+      213: -8322230898973262725
+    second: Maou_Retreat_WithFX_78
+  - first:
+      213: -3611025556409528877
+    second: Maou_Retreat_WithFX_79
+  - first:
+      213: 2600705455991094010
+    second: Maou_Retreat_WithFX_80
+  - first:
+      213: 4525545060308402571
+    second: Maou_Retreat_WithFX_81
+  - first:
+      213: 1853325106642228689
+    second: Maou_Retreat_WithFX_82
+  - first:
+      213: -2787248215184387813
+    second: Maou_Retreat_WithFX_83
+  - first:
+      213: -3224026401979933232
+    second: Maou_Retreat_WithFX_84
+  - first:
+      213: 2507408102199675621
+    second: Maou_Retreat_WithFX_85
+  - first:
+      213: 7346536453968076736
+    second: Maou_Retreat_WithFX_86
+  - first:
+      213: -1637164758164881962
+    second: Maou_Retreat_WithFX_87
+  - first:
+      213: 8908135028141701153
+    second: Maou_Retreat_WithFX_88
+  - first:
+      213: -5768351932581124437
+    second: Maou_Retreat_WithFX_89
+  - first:
+      213: 6502497764585408356
+    second: Maou_Retreat_WithFX_90
+  - first:
+      213: -2383832705940011372
+    second: Maou_Retreat_WithFX_91
+  - first:
+      213: -5097308114868443262
+    second: Maou_Retreat_WithFX_92
+  - first:
+      213: -3294574957738976821
+    second: Maou_Retreat_WithFX_93
+  - first:
+      213: 6755350687177831100
+    second: Maou_Retreat_WithFX_94
+  - first:
+      213: 3948647183991261149
+    second: Maou_Retreat_WithFX_95
+  - first:
+      213: 5205768053258383679
+    second: Maou_Retreat_WithFX_96
+  - first:
+      213: 1322210897878082163
+    second: Maou_Retreat_WithFX_97
+  - first:
+      213: 535398938220270228
+    second: Maou_Retreat_WithFX_98
+  - first:
+      213: -581795545842968823
+    second: Maou_Retreat_WithFX_99
+  - first:
+      213: -2310890927699038847
+    second: Maou_Retreat_WithFX_100
+  - first:
+      213: -592941875977800921
+    second: Maou_Retreat_WithFX_101
+  - first:
+      213: 392919549711987018
+    second: Maou_Retreat_WithFX_102
+  - first:
+      213: 9200920526772734023
+    second: Maou_Retreat_WithFX_103
+  - first:
+      213: 3680441047132079181
+    second: Maou_Retreat_WithFX_104
+  - first:
+      213: 6304829157963726949
+    second: Maou_Retreat_WithFX_105
+  - first:
+      213: 1598648937558657692
+    second: Maou_Retreat_WithFX_106
+  - first:
+      213: -4850961226561918507
+    second: Maou_Retreat_WithFX_107
+  - first:
+      213: -6213532090025282036
+    second: Maou_Retreat_WithFX_108
+  - first:
+      213: -5950292864493394009
+    second: Maou_Retreat_WithFX_109
+  - first:
+      213: -4302596017674986338
+    second: Maou_Retreat_WithFX_110
+  - first:
+      213: 2203296585727098712
+    second: Maou_Retreat_WithFX_111
+  - first:
+      213: 301019279270978626
+    second: Maou_Retreat_WithFX_112
+  - first:
+      213: 8630693423134386345
+    second: Maou_Retreat_WithFX_113
+  - first:
+      213: 2767822860460348192
+    second: Maou_Retreat_WithFX_114
+  - first:
+      213: -2863282526989628313
+    second: Maou_Retreat_WithFX_115
+  - first:
+      213: -7392264024546774478
+    second: Maou_Retreat_WithFX_116
+  - first:
+      213: 4498958592247397155
+    second: Maou_Retreat_WithFX_117
+  - first:
+      213: -4421959587522033856
+    second: Maou_Retreat_WithFX_118
+  - first:
+      213: 289278817431500857
+    second: Maou_Retreat_WithFX_119
+  - first:
+      213: 369322714228521083
+    second: Maou_Retreat_WithFX_120
+  - first:
+      213: 43837257086353366
+    second: Maou_Retreat_WithFX_121
+  - first:
+      213: 3348680326934776980
+    second: Maou_Retreat_WithFX_122
+  - first:
+      213: -6046321377934791045
+    second: Maou_Retreat_WithFX_123
+  - first:
+      213: 7170263686639118489
+    second: Maou_Retreat_WithFX_124
+  - first:
+      213: 1599986000351108141
+    second: Maou_Retreat_WithFX_125
+  - first:
+      213: 6797466118002791189
+    second: Maou_Retreat_WithFX_126
+  - first:
+      213: 4959864902740913771
+    second: Maou_Retreat_WithFX_127
+  - first:
+      213: 859018659671624315
+    second: Maou_Retreat_WithFX_128
+  - first:
+      213: 8016764594212785048
+    second: Maou_Retreat_WithFX_129
+  - first:
+      213: -8129179354977552958
+    second: Maou_Retreat_WithFX_130
+  - first:
+      213: -8242410010448077185
+    second: Maou_Retreat_WithFX_131
+  - first:
+      213: 9201228494153711993
+    second: Maou_Retreat_WithFX_132
+  - first:
+      213: 3880955255118932386
+    second: Maou_Retreat_WithFX_133
+  - first:
+      213: -6155636408249376382
+    second: Maou_Retreat_WithFX_134
+  - first:
+      213: -5503607645801245185
+    second: Maou_Retreat_WithFX_135
+  - first:
+      213: 8912614963142464464
+    second: Maou_Retreat_WithFX_136
+  - first:
+      213: -2147800644919489772
+    second: Maou_Retreat_WithFX_137
+  - first:
+      213: 7741254071899763669
+    second: Maou_Retreat_WithFX_138
+  - first:
+      213: 7479841969689277397
+    second: Maou_Retreat_WithFX_139
+  - first:
+      213: -1410112111008269775
+    second: Maou_Retreat_WithFX_140
+  - first:
+      213: 6121263521231853885
+    second: Maou_Retreat_WithFX_141
+  - first:
+      213: 3867087943102965139
+    second: Maou_Retreat_WithFX_142
+  - first:
+      213: 491697387226558221
+    second: Maou_Retreat_WithFX_143
+  - first:
+      213: 6768989815112284109
+    second: Maou_Retreat_WithFX_144
+  - first:
+      213: 3844477941405694149
+    second: Maou_Retreat_WithFX_145
+  - first:
+      213: -1239034516548090157
+    second: Maou_Retreat_WithFX_146
+  - first:
+      213: -4078258786657029935
+    second: Maou_Retreat_WithFX_147
+  - first:
+      213: -7805703125498791811
+    second: Maou_Retreat_WithFX_148
+  - first:
+      213: 3103422109744675664
+    second: Maou_Retreat_WithFX_149
+  - first:
+      213: 4675824069033152979
+    second: Maou_Retreat_WithFX_150
+  - first:
+      213: -5952247514839269669
+    second: Maou_Retreat_WithFX_151
+  - first:
+      213: -823938748748542875
+    second: Maou_Retreat_WithFX_152
+  - first:
+      213: -9055741194291078311
+    second: Maou_Retreat_WithFX_153
+  - first:
+      213: 246888492343162779
+    second: Maou_Retreat_WithFX_154
+  - first:
+      213: 4152950364433947689
+    second: Maou_Retreat_WithFX_155
+  - first:
+      213: 7292713346245677089
+    second: Maou_Retreat_WithFX_156
+  - first:
+      213: 614849512614645178
+    second: Maou_Retreat_WithFX_157
+  - first:
+      213: 2473138636451873580
+    second: Maou_Retreat_WithFX_158
+  - first:
+      213: 3716294986347346935
+    second: Maou_Retreat_WithFX_159
+  - first:
+      213: -4554067688719868675
+    second: Maou_Retreat_WithFX_160
+  - first:
+      213: 2042807654590684837
+    second: Maou_Retreat_WithFX_161
+  - first:
+      213: 4996445268037372006
+    second: Maou_Retreat_WithFX_162
+  - first:
+      213: 9044987541467084732
+    second: Maou_Retreat_WithFX_163
+  - first:
+      213: -7632116502593496216
+    second: Maou_Retreat_WithFX_164
+  - first:
+      213: -5937725433969521912
+    second: Maou_Retreat_WithFX_165
+  - first:
+      213: 4734511175737132728
+    second: Maou_Retreat_WithFX_166
+  - first:
+      213: 6921686332915963075
+    second: Maou_Retreat_WithFX_167
+  - first:
+      213: 9186089191174335135
+    second: Maou_Retreat_WithFX_168
+  - first:
+      213: 6346055467038645838
+    second: Maou_Retreat_WithFX_169
+  - first:
+      213: 4182145802736603109
+    second: Maou_Retreat_WithFX_170
+  - first:
+      213: -3012599728019730964
+    second: Maou_Retreat_WithFX_171
+  - first:
+      213: 3753849404008056632
+    second: Maou_Retreat_WithFX_172
+  - first:
+      213: -2348764085814096790
+    second: Maou_Retreat_WithFX_173
+  - first:
+      213: -5961347154194391419
+    second: Maou_Retreat_WithFX_174
+  - first:
+      213: 3054635139024149184
+    second: Maou_Retreat_WithFX_175
+  - first:
+      213: 556607197208356152
+    second: Maou_Retreat_WithFX_176
+  - first:
+      213: -4488181014305306871
+    second: Maou_Retreat_WithFX_177
+  - first:
+      213: -756569472735557974
+    second: Maou_Retreat_WithFX_178
+  - first:
+      213: -6516452736837500892
+    second: Maou_Retreat_WithFX_179
+  - first:
+      213: 1379086223190452648
+    second: Maou_Retreat_WithFX_180
+  - first:
+      213: -762188307945424803
+    second: Maou_Retreat_WithFX_181
+  - first:
+      213: -764313462160697263
+    second: Maou_Retreat_WithFX_182
+  - first:
+      213: -1279977165779728140
+    second: Maou_Retreat_WithFX_183
+  - first:
+      213: -2040492716624557332
+    second: Maou_Retreat_WithFX_184
+  - first:
+      213: -738730314662719377
+    second: Maou_Retreat_WithFX_185
+  - first:
+      213: -5482209454054066067
+    second: Maou_Retreat_WithFX_186
+  - first:
+      213: -8478430856117818464
+    second: Maou_Retreat_WithFX_187
+  - first:
+      213: 5854032477003311753
+    second: Maou_Retreat_WithFX_188
+  - first:
+      213: -136387058909900201
+    second: Maou_Retreat_WithFX_189
+  - first:
+      213: 7458086581496171260
+    second: Maou_Retreat_WithFX_190
+  - first:
+      213: -4640266791263285902
+    second: Maou_Retreat_WithFX_191
+  - first:
+      213: 266140768202723321
+    second: Maou_Retreat_WithFX_192
+  - first:
+      213: -3533314293094087475
+    second: Maou_Retreat_WithFX_193
+  - first:
+      213: 4246725838690949667
+    second: Maou_Retreat_WithFX_194
+  - first:
+      213: 526942446317968150
+    second: Maou_Retreat_WithFX_195
+  - first:
+      213: -7394187698034008613
+    second: Maou_Retreat_WithFX_196
+  - first:
+      213: 158413365156556396
+    second: Maou_Retreat_WithFX_197
+  - first:
+      213: -9180139836768675276
+    second: Maou_Retreat_WithFX_198
+  - first:
+      213: -5198997431005195099
+    second: Maou_Retreat_WithFX_199
+  - first:
+      213: 7940874169987939543
+    second: Maou_Retreat_WithFX_200
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec5e1c34a798b4478bb40b0b03f887e
+      internalID: 6000917352885825024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf7668630c67274dbd154368daa0503
+      internalID: 1040754489580722409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4ce2b1bc3429d940bc57098035e78d8
+      internalID: 2021678092519861067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8b236339f352b43aaec5008623bc80
+      internalID: 8712778161751017796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf8c43e072bda142892f5684d820874
+      internalID: -8138846068503281432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d8233e5f5ad9b4aa23d4b30171ed73
+      internalID: 2307799874205959247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b45882933c4e9ab4f9e3e36a3d4eca6e
+      internalID: 5903494763141444899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e813c10c5ea9a94eb5889df07363dde
+      internalID: -4497381108491218614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_8
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f55e4644368be8f4e9a6328589774b6e
+      internalID: 6380571673543997641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_9
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a999e639288ac46b47b0bea539c06a
+      internalID: -317080026762801271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_10
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 241b6c5cf03b1f64397522678b46d621
+      internalID: 2782528328283202701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_11
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd5ed98eddb60d94aae462094710bf87
+      internalID: -866808498454540569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6a2fff83e03b8b42b8a0fa8334a069d
+      internalID: -3883409844734769228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_13
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5e2cc8d7290858438620534a058f202
+      internalID: -4648466976540401074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_14
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c45778893b5ec9440b41100e24c4d82f
+      internalID: 7898469271883762117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_15
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2816
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704c4cde75c6f024fb4467763802edc3
+      internalID: 6099350136692331409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf2b55c24573da4589e058107aa9363
+      internalID: -463664702753400015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35956460c6c9af84fb5ad388540ce0b3
+      internalID: -5485253055637500553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74dd747b4601a740925759ddd67405d
+      internalID: -5165979105826869818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db26eda6673711c4ba066ecc0f38ebf6
+      internalID: 1136539063736694998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6777a5576dc2b5a4d9d6eed2a4acdfa2
+      internalID: -7453980915134548954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_21
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20232fcebafed44a9d597de635666da
+      internalID: 1791948898104245493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_22
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c6c67ac8a60f64296aa12d0594e284
+      internalID: -8040753111223523292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_23
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55804ffdd0cf1934ca83cf326083a208
+      internalID: -8320396229270415168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_24
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b49b129afb0d84a8389932322a7b98
+      internalID: 8106643858737034632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_25
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 161a6ab70cfbd7b4eb88295562dbab2f
+      internalID: 8048782677648134823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_26
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b4a4620bc3a3bd4ab9c616d0b78f2be
+      internalID: -7102827251202640571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_27
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 884ce58bf1940a5408f0a81550f27fd0
+      internalID: -4868674365904763997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_28
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d655bcb5022b054b8180b8cdd8cb2fa
+      internalID: 1108327842074754308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_29
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a1869fe7145ba64f83c38ee9ad81e0b
+      internalID: 6929221779221628327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_30
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c48994ad7277a74ea76125ac803a631
+      internalID: 8103023989461450197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_31
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2560
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76d994fd863920a4ea09816fa179b3f2
+      internalID: 3424305180323905644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e7b8351e6cf12b46b33c170e058a49c
+      internalID: -5210463070350245653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba816a5a95fb95e4ea5cac628bdae901
+      internalID: 4189011143217112871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9753dc2d8ea9ef241bed35a119174fe6
+      internalID: -1639864309176354540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_35
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82405c4f60d8d8445ad1815bee2f8729
+      internalID: 4852113271308849742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_36
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61cbf2ecd179ece4db279f5aa69a9459
+      internalID: -3203435211805661999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_37
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8794cbbbe5dd040a5fe6f7c16c4f7d
+      internalID: 5611784019210087550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_38
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee773cd2ce274846a2d662fd30affa9
+      internalID: -5596954186655192156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_39
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73050c248eecd4f49b7807962e4686e8
+      internalID: -6063530638675199017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_40
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4432c0a4b5f7a2e4b8140ce2228c6d5e
+      internalID: -7934796530708214317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_41
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22273c4565716334590fbf5751c61f51
+      internalID: -5936853018056200577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_42
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c04c42d54cd43842b8061946d020cce
+      internalID: 7402730726865982297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_43
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a115343dfc6ec4b8993429b094f306
+      internalID: -7227008792960969032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_44
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 235dc3a1191fdcd499cc196905738763
+      internalID: -6916129804691831523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_45
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5fa06556ef6ad44f9a2172158ba93a0
+      internalID: 1818241522495575686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_46
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 646319322e496c54f9191296b1cdedd4
+      internalID: -6055752625800566677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_47
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a14c27eabf80f2246b345e79944927d1
+      internalID: -6990849521865385085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43cad58321dc93e408245eca1325ddb6
+      internalID: 2061818729349261678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_49
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa86a84b738d28849867a69b943b1b47
+      internalID: 6299648441872650463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_50
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34da4a0bd91f7944bbe587f73be317c6
+      internalID: -5293994676060224482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_51
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfebccac141f65a4988c3b7ffcc4284e
+      internalID: 5358686509054351484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_52
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10319a62a5c0ad44fa25830364d0d7b8
+      internalID: -7106440018120489066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_53
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fbe82d4534ea8449819d844add00746
+      internalID: 8341976383337374684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_54
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f4abdd5458ee9f4ca9e4542f69e8388
+      internalID: -5190051644499088927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_55
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da5e2fb58ca5cb4fb3858729331ea92
+      internalID: 750388763729972732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_56
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa85cce6677f7c044b96b740bb315c8d
+      internalID: 87565175369729908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_57
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd2ce64f77e6b64d9c6fb61ef7be54d
+      internalID: 7934678109516051281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_58
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78b60c7fd236f344bc4c1d79ace1f3d
+      internalID: 3564572424438026142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_59
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b440d39df4c29e04f812b7b41b2c09f5
+      internalID: 3437916320762335018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_60
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 710694af25c05ba499837c7cf66a2955
+      internalID: -4563913014129226392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_61
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac391f414327eef4da79efbdd3703a21
+      internalID: 499722473272549979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_62
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea14e314fb488646a46674d6c994009
+      internalID: 5718514612174493139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_63
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e93a34b50066524ea3a7a1d9802fb1f
+      internalID: -5610471311867262178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 582b9d925ac7eca46a4cc8831c74f918
+      internalID: -6158706179129042830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_65
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e197c4020b3fd8a4a91b65ba5e64e9ec
+      internalID: -5150937473520679433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_66
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b36ff88b1d66bd4b9ec90a7b05c4ba9
+      internalID: 6222740999716431464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_67
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea7157768929d343a354a0ecee86bdd
+      internalID: 5748725652869389604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_68
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66f27d257ab2ca644938ec6a50f0f561
+      internalID: 5239925264844126299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_69
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d9f22bf839b8b543a843dad08ab9997
+      internalID: 1488292689824667911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_70
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ad0d315b2655e448cbe7c3bacb4d94
+      internalID: 6621335716661957555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_71
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf722fc2fecd864a97b23a37a2fc48e
+      internalID: 5949820795711658800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_72
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30815bd9d77ba564f91bb203fa35d260
+      internalID: -4865393802086670926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_73
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398ee687644a10a4f8ef27324a9b7cd1
+      internalID: 4799411041688495522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_74
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52fadd9e5fd05644bce429bdebadcdd
+      internalID: 7066574099810049015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_75
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a03a7b163dbecca489c7b92805f4158d
+      internalID: 3373081757621543737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_76
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1ea2d9cdb5e0b4589436c3ab9588f8
+      internalID: -6406002299018177514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_77
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d082a5d961a274448b3686bf3478734d
+      internalID: 6112477469589234199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_78
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96783cd3469ea8844bd00f3d8384c917
+      internalID: -8322230898973262725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_79
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d869b9f496b5864eabb07b618f79c81
+      internalID: -3611025556409528877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1697b2528a7e4ec45acd4c5d9b7a68aa
+      internalID: 2600705455991094010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_81
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77ab7ca1022b93a4f9e5ff547b7431e0
+      internalID: 4525545060308402571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_82
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed7ca232306aed940a28787c2a97c3d9
+      internalID: 1853325106642228689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_83
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f32502c66d564842b6a442dc7220a78
+      internalID: -2787248215184387813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_84
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: befc4a15ecb561f45ab3aaca841dc670
+      internalID: -3224026401979933232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_85
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f4e1f0a7f2d6747a05bd09c4b98d44
+      internalID: 2507408102199675621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_86
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a381c9deda0cf3d4e8015a4a7b80b289
+      internalID: 7346536453968076736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_87
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77bf7172df19a5044b795a04ca5aa5f1
+      internalID: -1637164758164881962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_88
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24d7f9c3d64a024479fd65256732eb87
+      internalID: 8908135028141701153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_89
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8c95814e8ab23b498974ff5d2c61bc3
+      internalID: -5768351932581124437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_90
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f459166dfcc4e498a97209500f830f
+      internalID: 6502497764585408356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_91
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 574fa091c61fdb3418fc4e6b9b4f832d
+      internalID: -2383832705940011372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_92
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d8d3b3501955c43a4de01aed6c392a
+      internalID: -5097308114868443262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_93
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce3c5c4b17db7184297d4c04dd905374
+      internalID: -3294574957738976821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_94
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ba33b83b4cb1a84ca1fd8bccae88ac4
+      internalID: 6755350687177831100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_95
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 363d0309027a26240a9a5a6b610ab7cb
+      internalID: 3948647183991261149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5cf0153ba6dab244841937f1c8eca21
+      internalID: 5205768053258383679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_97
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a601755d8260ff46932cbf535e075b6
+      internalID: 1322210897878082163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_98
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd62084fbb6147e47896cd65dec5f845
+      internalID: 535398938220270228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_99
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b58492cf4676144874a20d016ce194
+      internalID: -581795545842968823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_100
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a06b11adc29dd94ab24a804d0b05d15
+      internalID: -2310890927699038847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_101
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1aead768a696a244827df9aeafe19fd
+      internalID: -592941875977800921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_102
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 628a50100ad468b4e96d0e4af129f38c
+      internalID: 392919549711987018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_103
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da68d7529ca603542a2df8c71dc28de3
+      internalID: 9200920526772734023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_104
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9238c0ea24b774d44ad2a7fc0cfc04d8
+      internalID: 3680441047132079181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_105
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fad9e1b43bb67c43b7a0074e239db1c
+      internalID: 6304829157963726949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_106
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c446942569d1f4b458623ef3bc7ad515
+      internalID: 1598648937558657692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_107
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083769329af22ce4ca267da5f2c29223
+      internalID: -4850961226561918507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_108
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5681fec3a2dd84a4181dddff085a3abf
+      internalID: -6213532090025282036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_109
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c11452b0eb8fc469eb8b2d64afe6e6
+      internalID: -5950292864493394009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_110
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b36600e77069e8439175f0a5fe3098f
+      internalID: -4302596017674986338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_111
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa99a332c13d20540b6edc3d5ff161cb
+      internalID: 2203296585727098712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_112
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a817ead438fc50e40898717bca5c0ba0
+      internalID: 301019279270978626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_113
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e303f212a990844900fe110d327083
+      internalID: 8630693423134386345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_114
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a59a6bdad627d445923bfe4a4a298da
+      internalID: 2767822860460348192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_115
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20789daea2db979488cdc5efaeeaf74c
+      internalID: -2863282526989628313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_116
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a7e8a5c86f4a048b161dd3474610ad
+      internalID: -7392264024546774478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_117
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f142d7a4a9e6fcf40b31a8b2fda4edd7
+      internalID: 4498958592247397155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_118
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d009f3af2057adc47a3b13be07c935ed
+      internalID: -4421959587522033856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_119
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 593192c228911dc49af5af77c3d4fd76
+      internalID: 289278817431500857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_120
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a6cc6b8cf4eb944b82d54c11abd1ae
+      internalID: 369322714228521083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_121
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ee2a9aa77c70f44a62174aef445c77
+      internalID: 43837257086353366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_122
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40de2fe3a69cf8c40be619272184e84e
+      internalID: 3348680326934776980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_123
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc156042152e7ef4c92ef432335ca970
+      internalID: -6046321377934791045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_124
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36cd607899b1e34ca4e8e1a470741a0
+      internalID: 7170263686639118489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_125
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 745a49338ac63e44baeb213e6f6b8422
+      internalID: 1599986000351108141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_126
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ca82d57873181468a6a6127addce62
+      internalID: 6797466118002791189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_127
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 403bfbb7ecdbdfa429cf3084d6680970
+      internalID: 4959864902740913771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97900423cb1d75c4291c849b5745b38b
+      internalID: 859018659671624315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_129
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3573cf82172233946b2b0db704dc9abb
+      internalID: 8016764594212785048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_130
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3714de9956256e4b881f5a2fc4e3ada
+      internalID: -8129179354977552958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_131
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b556fbe6af445a4885d68d6fe0d7c7f
+      internalID: -8242410010448077185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_132
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 951bf51a08366f4418fb6be73640a4a9
+      internalID: 9201228494153711993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_133
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac8a9b7b6e49d34b9ad24b573f0acd0
+      internalID: 3880955255118932386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_134
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2817e04e8c3e109458f85ad4735ad460
+      internalID: -6155636408249376382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_135
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c897427751d22cf41ba7b77ffee5c62b
+      internalID: -5503607645801245185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_136
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56211d11408784459fa3162cba28096
+      internalID: 8912614963142464464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_137
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b88ad6c8cfd989489e8a7d157162f83
+      internalID: -2147800644919489772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_138
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72538346503e03b4b8b2903efc1f20c3
+      internalID: 7741254071899763669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_139
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3afa14fa862e40a49a92f73b111a507b
+      internalID: 7479841969689277397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_140
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4756a3f28539db144846bb3dcbcb4250
+      internalID: -1410112111008269775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_141
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5513d117fd81d4689b450e51eb9db0
+      internalID: 6121263521231853885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_142
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a012ea80c1a7174183afa04ca355079
+      internalID: 3867087943102965139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_143
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02049e044fbad44a9992597a3350603
+      internalID: 491697387226558221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_144
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb4680b534ce984a98e185cb3f2ba13
+      internalID: 6768989815112284109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_145
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe6c45f42ee340349a669056b4dc42f3
+      internalID: 3844477941405694149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_146
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1376a7cd381c84141b433e43cc14025f
+      internalID: -1239034516548090157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_147
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5187728e0c77bd84bac606bdef81162f
+      internalID: -4078258786657029935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_148
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d615b6d4d136840a9acfa047310bc1
+      internalID: -7805703125498791811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_149
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b840bfd457cce3b438e9033194d61065
+      internalID: 3103422109744675664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_150
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2e7f357a244f53438cb0ee46869bdaa
+      internalID: 4675824069033152979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_151
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44002706536963d4ab62dfcd677b8f92
+      internalID: -5952247514839269669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_152
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf9e30e4006ee304692e53c104d943d4
+      internalID: -823938748748542875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_153
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 656044e11e2b1e64fb4d49a0ab436837
+      internalID: -9055741194291078311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_154
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b3d3e47cb337643a910e4f02b5e53d
+      internalID: 246888492343162779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_155
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddac79fd7dc4f3244bfc9b209e2d94e7
+      internalID: 4152950364433947689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_156
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5535553fb97c0142986d62a5f0ebb25
+      internalID: 7292713346245677089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_157
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91183d244dfe32448b4965c48750b5b3
+      internalID: 614849512614645178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_158
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 618aefdfda90fcf4483af51c0557b3df
+      internalID: 2473138636451873580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_159
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9761490655e6ad548b8eb756bf640b61
+      internalID: 3716294986347346935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5e11e205addd849873dc16e6656e7a
+      internalID: -4554067688719868675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_161
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1704f95e0640ea245ab9e697c4c6417f
+      internalID: 2042807654590684837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_162
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ea4d875273ea54aa452234fadb765c
+      internalID: 4996445268037372006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_163
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14544fda3ae347e4aba84ef6bff80653
+      internalID: 9044987541467084732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_164
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3173b7800079630408a128e0e057a9e8
+      internalID: -7632116502593496216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_165
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6736aaa5b98e10240a792b4ec38dc8ec
+      internalID: -5937725433969521912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_166
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e54568ac62d2f4d91f7a158bd75678
+      internalID: 4734511175737132728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_167
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 630af92b05e90814a90ee85541229342
+      internalID: 6921686332915963075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_168
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e312a086225f84ea8f371388720885
+      internalID: 9186089191174335135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_169
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff6ce0f3d8ed05f4490c83edbc7fa6dc
+      internalID: 6346055467038645838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_170
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a83dcba75a51f347bc415e50a54be3a
+      internalID: 4182145802736603109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_171
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487fb3a1d565f264fba8f3f90f07862e
+      internalID: -3012599728019730964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_172
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26b6a86810d9f9499d760331d8ad28c
+      internalID: 3753849404008056632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_173
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a8247107b8fef94ba468c62c6ea17c5
+      internalID: -2348764085814096790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_174
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c1542108415f54d881031aea9b8c02
+      internalID: -5961347154194391419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_175
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01ccf194c10c26c47b5c8ddcfb6b0265
+      internalID: 3054635139024149184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_176
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b5a7c1550f0a048a6df1106c3be028
+      internalID: 556607197208356152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_177
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d35b676e6766f241ad59e070307a8d6
+      internalID: -4488181014305306871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_178
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e068ba4792b10e4594dbeded392b228
+      internalID: -756569472735557974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_179
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 814a6a33d7a5f6a40b3f625635d4e7db
+      internalID: -6516452736837500892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_180
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c45984be80740d84098b3b08bc311ab5
+      internalID: 1379086223190452648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_181
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faff8a306a44c3a4f9eabbf7769db85d
+      internalID: -762188307945424803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_182
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28d84c90c1109540a56f578695c3470
+      internalID: -764313462160697263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_183
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c472a84325aec51479c71612cc43d9c4
+      internalID: -1279977165779728140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_184
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f83b64343db517c46a5ec191fea7303c
+      internalID: -2040492716624557332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_185
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95bb9a71a9a85fd4bafa959e874b7033
+      internalID: -738730314662719377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_186
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f29e1daaafc954f9877e90006f47f3
+      internalID: -5482209454054066067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_187
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82dce182c3e6f54da5319690aebaed2
+      internalID: -8478430856117818464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_188
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f5a857f0d535254a947da73586c6393
+      internalID: 5854032477003311753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_189
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 425d871a1b0528e4fac1d1093c157696
+      internalID: -136387058909900201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_190
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2ac1b31e7221b742aabcb6d46a47a17
+      internalID: 7458086581496171260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Retreat_WithFX_191
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f65d7ebdfb2e5a4cb8cc370876cff37
+      internalID: -4640266791263285902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fafedd96b919d654ca6ea515e591028d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_Retreat_WithFX_0: 6000917352885825024
+      Maou_Retreat_WithFX_1: 1040754489580722409
+      Maou_Retreat_WithFX_10: 2782528328283202701
+      Maou_Retreat_WithFX_100: -2310890927699038847
+      Maou_Retreat_WithFX_101: -592941875977800921
+      Maou_Retreat_WithFX_102: 392919549711987018
+      Maou_Retreat_WithFX_103: 9200920526772734023
+      Maou_Retreat_WithFX_104: 3680441047132079181
+      Maou_Retreat_WithFX_105: 6304829157963726949
+      Maou_Retreat_WithFX_106: 1598648937558657692
+      Maou_Retreat_WithFX_107: -4850961226561918507
+      Maou_Retreat_WithFX_108: -6213532090025282036
+      Maou_Retreat_WithFX_109: -5950292864493394009
+      Maou_Retreat_WithFX_11: -866808498454540569
+      Maou_Retreat_WithFX_110: -4302596017674986338
+      Maou_Retreat_WithFX_111: 2203296585727098712
+      Maou_Retreat_WithFX_112: 301019279270978626
+      Maou_Retreat_WithFX_113: 8630693423134386345
+      Maou_Retreat_WithFX_114: 2767822860460348192
+      Maou_Retreat_WithFX_115: -2863282526989628313
+      Maou_Retreat_WithFX_116: -7392264024546774478
+      Maou_Retreat_WithFX_117: 4498958592247397155
+      Maou_Retreat_WithFX_118: -4421959587522033856
+      Maou_Retreat_WithFX_119: 289278817431500857
+      Maou_Retreat_WithFX_12: -3883409844734769228
+      Maou_Retreat_WithFX_120: 369322714228521083
+      Maou_Retreat_WithFX_121: 43837257086353366
+      Maou_Retreat_WithFX_122: 3348680326934776980
+      Maou_Retreat_WithFX_123: -6046321377934791045
+      Maou_Retreat_WithFX_124: 7170263686639118489
+      Maou_Retreat_WithFX_125: 1599986000351108141
+      Maou_Retreat_WithFX_126: 6797466118002791189
+      Maou_Retreat_WithFX_127: 4959864902740913771
+      Maou_Retreat_WithFX_128: 859018659671624315
+      Maou_Retreat_WithFX_129: 8016764594212785048
+      Maou_Retreat_WithFX_13: -4648466976540401074
+      Maou_Retreat_WithFX_130: -8129179354977552958
+      Maou_Retreat_WithFX_131: -8242410010448077185
+      Maou_Retreat_WithFX_132: 9201228494153711993
+      Maou_Retreat_WithFX_133: 3880955255118932386
+      Maou_Retreat_WithFX_134: -6155636408249376382
+      Maou_Retreat_WithFX_135: -5503607645801245185
+      Maou_Retreat_WithFX_136: 8912614963142464464
+      Maou_Retreat_WithFX_137: -2147800644919489772
+      Maou_Retreat_WithFX_138: 7741254071899763669
+      Maou_Retreat_WithFX_139: 7479841969689277397
+      Maou_Retreat_WithFX_14: 7898469271883762117
+      Maou_Retreat_WithFX_140: -1410112111008269775
+      Maou_Retreat_WithFX_141: 6121263521231853885
+      Maou_Retreat_WithFX_142: 3867087943102965139
+      Maou_Retreat_WithFX_143: 491697387226558221
+      Maou_Retreat_WithFX_144: 6768989815112284109
+      Maou_Retreat_WithFX_145: 3844477941405694149
+      Maou_Retreat_WithFX_146: -1239034516548090157
+      Maou_Retreat_WithFX_147: -4078258786657029935
+      Maou_Retreat_WithFX_148: -7805703125498791811
+      Maou_Retreat_WithFX_149: 3103422109744675664
+      Maou_Retreat_WithFX_15: 6099350136692331409
+      Maou_Retreat_WithFX_150: 4675824069033152979
+      Maou_Retreat_WithFX_151: -5952247514839269669
+      Maou_Retreat_WithFX_152: -823938748748542875
+      Maou_Retreat_WithFX_153: -9055741194291078311
+      Maou_Retreat_WithFX_154: 246888492343162779
+      Maou_Retreat_WithFX_155: 4152950364433947689
+      Maou_Retreat_WithFX_156: 7292713346245677089
+      Maou_Retreat_WithFX_157: 614849512614645178
+      Maou_Retreat_WithFX_158: 2473138636451873580
+      Maou_Retreat_WithFX_159: 3716294986347346935
+      Maou_Retreat_WithFX_16: -463664702753400015
+      Maou_Retreat_WithFX_160: -4554067688719868675
+      Maou_Retreat_WithFX_161: 2042807654590684837
+      Maou_Retreat_WithFX_162: 4996445268037372006
+      Maou_Retreat_WithFX_163: 9044987541467084732
+      Maou_Retreat_WithFX_164: -7632116502593496216
+      Maou_Retreat_WithFX_165: -5937725433969521912
+      Maou_Retreat_WithFX_166: 4734511175737132728
+      Maou_Retreat_WithFX_167: 6921686332915963075
+      Maou_Retreat_WithFX_168: 9186089191174335135
+      Maou_Retreat_WithFX_169: 6346055467038645838
+      Maou_Retreat_WithFX_17: -5485253055637500553
+      Maou_Retreat_WithFX_170: 4182145802736603109
+      Maou_Retreat_WithFX_171: -3012599728019730964
+      Maou_Retreat_WithFX_172: 3753849404008056632
+      Maou_Retreat_WithFX_173: -2348764085814096790
+      Maou_Retreat_WithFX_174: -5961347154194391419
+      Maou_Retreat_WithFX_175: 3054635139024149184
+      Maou_Retreat_WithFX_176: 556607197208356152
+      Maou_Retreat_WithFX_177: -4488181014305306871
+      Maou_Retreat_WithFX_178: -756569472735557974
+      Maou_Retreat_WithFX_179: -6516452736837500892
+      Maou_Retreat_WithFX_18: -5165979105826869818
+      Maou_Retreat_WithFX_180: 1379086223190452648
+      Maou_Retreat_WithFX_181: -762188307945424803
+      Maou_Retreat_WithFX_182: -764313462160697263
+      Maou_Retreat_WithFX_183: -1279977165779728140
+      Maou_Retreat_WithFX_184: -2040492716624557332
+      Maou_Retreat_WithFX_185: -738730314662719377
+      Maou_Retreat_WithFX_186: -5482209454054066067
+      Maou_Retreat_WithFX_187: -8478430856117818464
+      Maou_Retreat_WithFX_188: 5854032477003311753
+      Maou_Retreat_WithFX_189: -136387058909900201
+      Maou_Retreat_WithFX_19: 1136539063736694998
+      Maou_Retreat_WithFX_190: 7458086581496171260
+      Maou_Retreat_WithFX_191: -4640266791263285902
+      Maou_Retreat_WithFX_2: 2021678092519861067
+      Maou_Retreat_WithFX_20: -7453980915134548954
+      Maou_Retreat_WithFX_21: 1791948898104245493
+      Maou_Retreat_WithFX_22: -8040753111223523292
+      Maou_Retreat_WithFX_23: -8320396229270415168
+      Maou_Retreat_WithFX_24: 8106643858737034632
+      Maou_Retreat_WithFX_25: 8048782677648134823
+      Maou_Retreat_WithFX_26: -7102827251202640571
+      Maou_Retreat_WithFX_27: -4868674365904763997
+      Maou_Retreat_WithFX_28: 1108327842074754308
+      Maou_Retreat_WithFX_29: 6929221779221628327
+      Maou_Retreat_WithFX_3: 8712778161751017796
+      Maou_Retreat_WithFX_30: 8103023989461450197
+      Maou_Retreat_WithFX_31: 3424305180323905644
+      Maou_Retreat_WithFX_32: -5210463070350245653
+      Maou_Retreat_WithFX_33: 4189011143217112871
+      Maou_Retreat_WithFX_34: -1639864309176354540
+      Maou_Retreat_WithFX_35: 4852113271308849742
+      Maou_Retreat_WithFX_36: -3203435211805661999
+      Maou_Retreat_WithFX_37: 5611784019210087550
+      Maou_Retreat_WithFX_38: -5596954186655192156
+      Maou_Retreat_WithFX_39: -6063530638675199017
+      Maou_Retreat_WithFX_4: -8138846068503281432
+      Maou_Retreat_WithFX_40: -7934796530708214317
+      Maou_Retreat_WithFX_41: -5936853018056200577
+      Maou_Retreat_WithFX_42: 7402730726865982297
+      Maou_Retreat_WithFX_43: -7227008792960969032
+      Maou_Retreat_WithFX_44: -6916129804691831523
+      Maou_Retreat_WithFX_45: 1818241522495575686
+      Maou_Retreat_WithFX_46: -6055752625800566677
+      Maou_Retreat_WithFX_47: -6990849521865385085
+      Maou_Retreat_WithFX_48: 2061818729349261678
+      Maou_Retreat_WithFX_49: 6299648441872650463
+      Maou_Retreat_WithFX_5: 2307799874205959247
+      Maou_Retreat_WithFX_50: -5293994676060224482
+      Maou_Retreat_WithFX_51: 5358686509054351484
+      Maou_Retreat_WithFX_52: -7106440018120489066
+      Maou_Retreat_WithFX_53: 8341976383337374684
+      Maou_Retreat_WithFX_54: -5190051644499088927
+      Maou_Retreat_WithFX_55: 750388763729972732
+      Maou_Retreat_WithFX_56: 87565175369729908
+      Maou_Retreat_WithFX_57: 7934678109516051281
+      Maou_Retreat_WithFX_58: 3564572424438026142
+      Maou_Retreat_WithFX_59: 3437916320762335018
+      Maou_Retreat_WithFX_6: 5903494763141444899
+      Maou_Retreat_WithFX_60: -4563913014129226392
+      Maou_Retreat_WithFX_61: 499722473272549979
+      Maou_Retreat_WithFX_62: 5718514612174493139
+      Maou_Retreat_WithFX_63: -5610471311867262178
+      Maou_Retreat_WithFX_64: -6158706179129042830
+      Maou_Retreat_WithFX_65: -5150937473520679433
+      Maou_Retreat_WithFX_66: 6222740999716431464
+      Maou_Retreat_WithFX_67: 5748725652869389604
+      Maou_Retreat_WithFX_68: 5239925264844126299
+      Maou_Retreat_WithFX_69: 1488292689824667911
+      Maou_Retreat_WithFX_7: -4497381108491218614
+      Maou_Retreat_WithFX_70: 6621335716661957555
+      Maou_Retreat_WithFX_71: 5949820795711658800
+      Maou_Retreat_WithFX_72: -4865393802086670926
+      Maou_Retreat_WithFX_73: 4799411041688495522
+      Maou_Retreat_WithFX_74: 7066574099810049015
+      Maou_Retreat_WithFX_75: 3373081757621543737
+      Maou_Retreat_WithFX_76: -6406002299018177514
+      Maou_Retreat_WithFX_77: 6112477469589234199
+      Maou_Retreat_WithFX_78: -8322230898973262725
+      Maou_Retreat_WithFX_79: -3611025556409528877
+      Maou_Retreat_WithFX_8: 6380571673543997641
+      Maou_Retreat_WithFX_80: 2600705455991094010
+      Maou_Retreat_WithFX_81: 4525545060308402571
+      Maou_Retreat_WithFX_82: 1853325106642228689
+      Maou_Retreat_WithFX_83: -2787248215184387813
+      Maou_Retreat_WithFX_84: -3224026401979933232
+      Maou_Retreat_WithFX_85: 2507408102199675621
+      Maou_Retreat_WithFX_86: 7346536453968076736
+      Maou_Retreat_WithFX_87: -1637164758164881962
+      Maou_Retreat_WithFX_88: 8908135028141701153
+      Maou_Retreat_WithFX_89: -5768351932581124437
+      Maou_Retreat_WithFX_9: -317080026762801271
+      Maou_Retreat_WithFX_90: 6502497764585408356
+      Maou_Retreat_WithFX_91: -2383832705940011372
+      Maou_Retreat_WithFX_92: -5097308114868443262
+      Maou_Retreat_WithFX_93: -3294574957738976821
+      Maou_Retreat_WithFX_94: 6755350687177831100
+      Maou_Retreat_WithFX_95: 3948647183991261149
+      Maou_Retreat_WithFX_96: 5205768053258383679
+      Maou_Retreat_WithFX_97: 1322210897878082163
+      Maou_Retreat_WithFX_98: 535398938220270228
+      Maou_Retreat_WithFX_99: -581795545842968823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

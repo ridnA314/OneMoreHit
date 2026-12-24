@@ -29,6 +29,7 @@ MonoBehaviour:
     HealthThreshold: 0
     BreakHits: 0
     GroggyDuration: 0
+    CloseDuration: 0
   - Pattern: 1
     DamageMultiplier: 1.5
     MinRange: 0
@@ -40,6 +41,7 @@ MonoBehaviour:
     HealthThreshold: 0
     BreakHits: 0
     GroggyDuration: 0
+    CloseDuration: 0
   - Pattern: 2
     DamageMultiplier: 2
     MinRange: 2
@@ -51,6 +53,7 @@ MonoBehaviour:
     HealthThreshold: 0
     BreakHits: 0
     GroggyDuration: 0
+    CloseDuration: 0
   - Pattern: 3
     DamageMultiplier: 3
     MinRange: 2
@@ -62,6 +65,7 @@ MonoBehaviour:
     HealthThreshold: 0
     BreakHits: 0
     GroggyDuration: 0
+    CloseDuration: 0
   - Pattern: 4
     DamageMultiplier: 3
     MinRange: 0
@@ -73,6 +77,7 @@ MonoBehaviour:
     HealthThreshold: 0.25
     BreakHits: 0
     GroggyDuration: 0
+    CloseDuration: 0
   - Pattern: 5
     DamageMultiplier: 3
     MinRange: 0
@@ -84,3 +89,16 @@ MonoBehaviour:
     HealthThreshold: 0
     BreakHits: 10
     GroggyDuration: 2.4
+    CloseDuration: 0
+  - Pattern: 6
+    DamageMultiplier: 1.5
+    MinRange: 0
+    MaxRange: 3
+    HitRange: 14
+    Windup: 0
+    Cooldown: 10
+    Weight: 1
+    HealthThreshold: 0
+    BreakHits: 0
+    GroggyDuration: 0
+    CloseDuration: 4

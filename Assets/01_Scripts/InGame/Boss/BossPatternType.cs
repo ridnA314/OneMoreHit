@@ -18,4 +18,7 @@ public enum BossPatternType
 
     // 충격파. 기를 모아 땅을 내려쳐 넓게 퍼뜨린다. 기를 모으는 동안 많이 맞으면 끊기고 그로기에 빠진다
     ShockWave,
+
+    // 백스텝 투사체. Looty가 오래 붙어 있으면 뒤로 크게 뛰며 마법탄을 부채꼴로 쏜다
+    RetreatShot,
 }
