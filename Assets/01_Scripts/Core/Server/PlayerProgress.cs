@@ -37,4 +37,7 @@ public class PlayerProgress
 
     // 환생 포인트를 정산하고 아직 새 회차를 시작하지 않았는지. true면 로그인한 뒤 환생 씬으로 간다
     public bool IsRebirthing;
+
+    // 게임에 처음 들어가면 뜨는 조작 안내를 확인했는지. 진행도가 아니므로 새로 시작해도 남는다
+    public bool IsGuideSeen;
 }

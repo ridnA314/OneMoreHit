@@ -51,8 +51,8 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
     private void Start()
     {
-        //TEST
-        StartGame();
+        // 처음 들어온 계정은 조작 안내에서 확인을 눌러야 시작한다
+        if (!PlayerDataManager.NeedsGuide) StartGame();
     }
 
     private void Update()

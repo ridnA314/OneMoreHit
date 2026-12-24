@@ -26,6 +26,9 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
     public static GameData GameData => Instance == null ? null : Instance._gameData;
     public static PlayerProgress Progress => Instance == null ? null : Instance._progress;
 
+    // 게임에 처음 들어온 계정인지. 로그인하지 않았으면 저장할 곳이 없으므로 묻지 않는다
+    public static bool NeedsGuide => Progress != null && !Progress.IsGuideSeen;
+
     private void OnEnable()
     {
         Application.wantsToQuit += OnWantsToQuit;
@@ -72,6 +75,14 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
         _playerId = null;
         _gameData = null;
         _progress = null;
+    }
+
+    public void ConfirmGuide()
+    {
+        if (_progress == null) return;
+
+        _progress.IsGuideSeen = true;
+        Save();
     }
 
     // 저장 중에 다시 부르면 지금 저장이 끝난 뒤 최신 값으로 한 번 더 저장한다
