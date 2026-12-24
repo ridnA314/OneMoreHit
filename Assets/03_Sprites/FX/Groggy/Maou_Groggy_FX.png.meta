@@ -1,0 +1,3802 @@
+fileFormatVersion: 2
+guid: 5fd37c249703d9c478c4b0d847894c98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3116397517840478071
+    second: Maou_Groggy_FX_0
+  - first:
+      213: 6064414687276590503
+    second: Maou_Groggy_FX_1
+  - first:
+      213: -4447038696386502567
+    second: Maou_Groggy_FX_2
+  - first:
+      213: -3101982230959396300
+    second: Maou_Groggy_FX_3
+  - first:
+      213: 4336018187822021114
+    second: Maou_Groggy_FX_4
+  - first:
+      213: 6937234051421966609
+    second: Maou_Groggy_FX_5
+  - first:
+      213: 173596546645129911
+    second: Maou_Groggy_FX_6
+  - first:
+      213: 9117737354689534905
+    second: Maou_Groggy_FX_7
+  - first:
+      213: 7969410028016291276
+    second: Maou_Groggy_FX_8
+  - first:
+      213: -5304743892510000332
+    second: Maou_Groggy_FX_9
+  - first:
+      213: 3277223252542643795
+    second: Maou_Groggy_FX_10
+  - first:
+      213: 6135750339992351273
+    second: Maou_Groggy_FX_11
+  - first:
+      213: -277538985322337413
+    second: Maou_Groggy_FX_12
+  - first:
+      213: 3524916245032004021
+    second: Maou_Groggy_FX_13
+  - first:
+      213: -5006092298573011814
+    second: Maou_Groggy_FX_14
+  - first:
+      213: -3278273382883537184
+    second: Maou_Groggy_FX_15
+  - first:
+      213: -3869964404972198292
+    second: Maou_Groggy_FX_16
+  - first:
+      213: -4170597099183541836
+    second: Maou_Groggy_FX_17
+  - first:
+      213: -4234750596662975698
+    second: Maou_Groggy_FX_18
+  - first:
+      213: -7287388813795395473
+    second: Maou_Groggy_FX_19
+  - first:
+      213: 2888762710413415126
+    second: Maou_Groggy_FX_20
+  - first:
+      213: 1210195497156646097
+    second: Maou_Groggy_FX_21
+  - first:
+      213: 5632728358920518037
+    second: Maou_Groggy_FX_22
+  - first:
+      213: -2294796068641812271
+    second: Maou_Groggy_FX_23
+  - first:
+      213: -2880086957221304788
+    second: Maou_Groggy_FX_24
+  - first:
+      213: -2089288705947605995
+    second: Maou_Groggy_FX_25
+  - first:
+      213: -6156844140033586133
+    second: Maou_Groggy_FX_26
+  - first:
+      213: 2304890735069121059
+    second: Maou_Groggy_FX_27
+  - first:
+      213: -8036889333169598942
+    second: Maou_Groggy_FX_28
+  - first:
+      213: 3045439512097792796
+    second: Maou_Groggy_FX_29
+  - first:
+      213: -8461693433430129216
+    second: Maou_Groggy_FX_30
+  - first:
+      213: -722663210741453896
+    second: Maou_Groggy_FX_31
+  - first:
+      213: 8961147629640911449
+    second: Maou_Groggy_FX_32
+  - first:
+      213: 3600131276242894018
+    second: Maou_Groggy_FX_33
+  - first:
+      213: -776878017863756697
+    second: Maou_Groggy_FX_34
+  - first:
+      213: 8464825522912090090
+    second: Maou_Groggy_FX_35
+  - first:
+      213: 6542976513634126933
+    second: Maou_Groggy_FX_36
+  - first:
+      213: -970820216433874110
+    second: Maou_Groggy_FX_37
+  - first:
+      213: 8501980331936075728
+    second: Maou_Groggy_FX_38
+  - first:
+      213: 7429136408180955331
+    second: Maou_Groggy_FX_39
+  - first:
+      213: -4818068336278181442
+    second: Maou_Groggy_FX_40
+  - first:
+      213: -5379439551169172022
+    second: Maou_Groggy_FX_41
+  - first:
+      213: 5662552494019472157
+    second: Maou_Groggy_FX_42
+  - first:
+      213: 1848369267974836959
+    second: Maou_Groggy_FX_43
+  - first:
+      213: 4496655337868779984
+    second: Maou_Groggy_FX_44
+  - first:
+      213: -139904599788316617
+    second: Maou_Groggy_FX_45
+  - first:
+      213: 5875328656702176447
+    second: Maou_Groggy_FX_46
+  - first:
+      213: -6631141425123181637
+    second: Maou_Groggy_FX_47
+  - first:
+      213: -6125291857773375324
+    second: Maou_Groggy_FX_48
+  - first:
+      213: -6704523082253747811
+    second: Maou_Groggy_FX_49
+  - first:
+      213: -3079485063656611694
+    second: Maou_Groggy_FX_50
+  - first:
+      213: -9091473724164513548
+    second: Maou_Groggy_FX_51
+  - first:
+      213: -7673896898368879475
+    second: Maou_Groggy_FX_52
+  - first:
+      213: -4146606245488835954
+    second: Maou_Groggy_FX_53
+  - first:
+      213: 5522190950733334966
+    second: Maou_Groggy_FX_54
+  - first:
+      213: 128190111917419292
+    second: Maou_Groggy_FX_55
+  - first:
+      213: -3129541744276834503
+    second: Maou_Groggy_FX_56
+  - first:
+      213: 7195906744748173181
+    second: Maou_Groggy_FX_57
+  - first:
+      213: -5068974599934611536
+    second: Maou_Groggy_FX_58
+  - first:
+      213: -9095405670693242850
+    second: Maou_Groggy_FX_59
+  - first:
+      213: 7080111069977921508
+    second: Maou_Groggy_FX_60
+  - first:
+      213: -4342396010250058635
+    second: Maou_Groggy_FX_61
+  - first:
+      213: 3356460993145534701
+    second: Maou_Groggy_FX_62
+  - first:
+      213: -4268395758564801811
+    second: Maou_Groggy_FX_63
+  - first:
+      213: -8261025344080446978
+    second: Maou_Groggy_FX_64
+  - first:
+      213: 7936937288694913591
+    second: Maou_Groggy_FX_65
+  - first:
+      213: -8028961894574286110
+    second: Maou_Groggy_FX_66
+  - first:
+      213: 5756527191616228066
+    second: Maou_Groggy_FX_67
+  - first:
+      213: 8479627352663242430
+    second: Maou_Groggy_FX_68
+  - first:
+      213: 737773380590471571
+    second: Maou_Groggy_FX_69
+  - first:
+      213: -42254092817583168
+    second: Maou_Groggy_FX_70
+  - first:
+      213: -1717673607492129959
+    second: Maou_Groggy_FX_71
+  - first:
+      213: 2932864269840191565
+    second: Maou_Groggy_FX_72
+  - first:
+      213: -5390818479595312839
+    second: Maou_Groggy_FX_73
+  - first:
+      213: -2674686164334918196
+    second: Maou_Groggy_FX_74
+  - first:
+      213: 2179098841774848496
+    second: Maou_Groggy_FX_75
+  - first:
+      213: 2861090576042487377
+    second: Maou_Groggy_FX_76
+  - first:
+      213: 178481699695395020
+    second: Maou_Groggy_FX_77
+  - first:
+      213: 3924470781544408001
+    second: Maou_Groggy_FX_78
+  - first:
+      213: 1479572791519476714
+    second: Maou_Groggy_FX_79
+  - first:
+      213: 4184935303063896883
+    second: Maou_Groggy_FX_80
+  - first:
+      213: 7405188031075847336
+    second: Maou_Groggy_FX_81
+  - first:
+      213: -8941443358979556186
+    second: Maou_Groggy_FX_82
+  - first:
+      213: 6062382546162432478
+    second: Maou_Groggy_FX_83
+  - first:
+      213: -5773422389855592697
+    second: Maou_Groggy_FX_84
+  - first:
+      213: -4593695751274652843
+    second: Maou_Groggy_FX_85
+  - first:
+      213: -890755724977975938
+    second: Maou_Groggy_FX_86
+  - first:
+      213: 7905102602368915370
+    second: Maou_Groggy_FX_87
+  - first:
+      213: 4774610430720302053
+    second: Maou_Groggy_FX_88
+  - first:
+      213: -1580728758910541067
+    second: Maou_Groggy_FX_89
+  - first:
+      213: -452883945846519705
+    second: Maou_Groggy_FX_90
+  - first:
+      213: 3837256112205914774
+    second: Maou_Groggy_FX_91
+  - first:
+      213: -3893015630671232416
+    second: Maou_Groggy_FX_92
+  - first:
+      213: 7488068063630978794
+    second: Maou_Groggy_FX_93
+  - first:
+      213: 7586704839270177234
+    second: Maou_Groggy_FX_94
+  - first:
+      213: -3753298395995516075
+    second: Maou_Groggy_FX_95
+  - first:
+      213: -1538546741307064282
+    second: Maou_Groggy_FX_96
+  - first:
+      213: 761883594723591408
+    second: Maou_Groggy_FX_97
+  - first:
+      213: -1723767992814458044
+    second: Maou_Groggy_FX_98
+  - first:
+      213: -582652383001563335
+    second: Maou_Groggy_FX_99
+  - first:
+      213: -8602079105735489791
+    second: Maou_Groggy_FX_100
+  - first:
+      213: -2612353884972737191
+    second: Maou_Groggy_FX_101
+  - first:
+      213: 7265777730550875689
+    second: Maou_Groggy_FX_102
+  - first:
+      213: -7243744887558377149
+    second: Maou_Groggy_FX_103
+  - first:
+      213: -1937479841793518881
+    second: Maou_Groggy_FX_104
+  - first:
+      213: -2579562360872429226
+    second: Maou_Groggy_FX_105
+  - first:
+      213: 9018541178832419649
+    second: Maou_Groggy_FX_106
+  - first:
+      213: 6564043634937469497
+    second: Maou_Groggy_FX_107
+  - first:
+      213: 6510422967899356331
+    second: Maou_Groggy_FX_108
+  - first:
+      213: -9151455325564222594
+    second: Maou_Groggy_FX_109
+  - first:
+      213: -6178954435183438899
+    second: Maou_Groggy_FX_110
+  - first:
+      213: -5749002964523728515
+    second: Maou_Groggy_FX_111
+  - first:
+      213: -361327727953839179
+    second: Maou_Groggy_FX_112
+  - first:
+      213: -2357476601847021068
+    second: Maou_Groggy_FX_113
+  - first:
+      213: 5071907709371893766
+    second: Maou_Groggy_FX_114
+  - first:
+      213: -2209635273783439327
+    second: Maou_Groggy_FX_115
+  - first:
+      213: 2585528565092777131
+    second: Maou_Groggy_FX_116
+  - first:
+      213: -8503536330143696043
+    second: Maou_Groggy_FX_117
+  - first:
+      213: -3932188704155861864
+    second: Maou_Groggy_FX_118
+  - first:
+      213: -8478670341885136002
+    second: Maou_Groggy_FX_119
+  - first:
+      213: -7774643107366813590
+    second: Maou_Groggy_FX_120
+  - first:
+      213: -2907794849604297039
+    second: Maou_Groggy_FX_121
+  - first:
+      213: 4279941408452550586
+    second: Maou_Groggy_FX_122
+  - first:
+      213: -5846836326162017353
+    second: Maou_Groggy_FX_123
+  - first:
+      213: -3350874612640485884
+    second: Maou_Groggy_FX_124
+  - first:
+      213: -1600473411202218529
+    second: Maou_Groggy_FX_125
+  - first:
+      213: -3138702905168480519
+    second: Maou_Groggy_FX_126
+  - first:
+      213: 1545975838781049460
+    second: Maou_Groggy_FX_127
+  - first:
+      213: 8044379326120119179
+    second: Maou_Groggy_FX_128
+  - first:
+      213: 8443653780596250125
+    second: Maou_Groggy_FX_129
+  - first:
+      213: 5834817650952517157
+    second: Maou_Groggy_FX_130
+  - first:
+      213: -3926897973539040201
+    second: Maou_Groggy_FX_131
+  - first:
+      213: -8878933608321399755
+    second: Maou_Groggy_FX_132
+  - first:
+      213: 7022930277883349918
+    second: Maou_Groggy_FX_133
+  - first:
+      213: 3439448865366769036
+    second: Maou_Groggy_FX_134
+  - first:
+      213: -437936468910724909
+    second: Maou_Groggy_FX_135
+  - first:
+      213: -217326534300921635
+    second: Maou_Groggy_FX_136
+  - first:
+      213: 8982132867543608573
+    second: Maou_Groggy_FX_137
+  - first:
+      213: -6714467508611679851
+    second: Maou_Groggy_FX_138
+  - first:
+      213: 7783895985879001630
+    second: Maou_Groggy_FX_139
+  - first:
+      213: -3798290661635590753
+    second: Maou_Groggy_FX_140
+  - first:
+      213: -2063419852077873402
+    second: Maou_Groggy_FX_141
+  - first:
+      213: 8909038163454030858
+    second: Maou_Groggy_FX_142
+  - first:
+      213: -8833797654039478719
+    second: Maou_Groggy_FX_143
+  - first:
+      213: -5658365304440632662
+    second: Maou_Groggy_FX_144
+  - first:
+      213: 685418560485880415
+    second: Maou_Groggy_FX_145
+  - first:
+      213: 2746540538949024046
+    second: Maou_Groggy_FX_146
+  - first:
+      213: -4730181339890692675
+    second: Maou_Groggy_FX_147
+  - first:
+      213: -2428379777707658094
+    second: Maou_Groggy_FX_148
+  - first:
+      213: -6694823231844094299
+    second: Maou_Groggy_FX_149
+  - first:
+      213: -5326051489802149409
+    second: Maou_Groggy_FX_150
+  - first:
+      213: -3813855946736516989
+    second: Maou_Groggy_FX_151
+  - first:
+      213: -4890683541592490153
+    second: Maou_Groggy_FX_152
+  - first:
+      213: -664872984263298189
+    second: Maou_Groggy_FX_153
+  - first:
+      213: -8286231650274778726
+    second: Maou_Groggy_FX_154
+  - first:
+      213: -8137183875303500238
+    second: Maou_Groggy_FX_155
+  - first:
+      213: -7550712025594131331
+    second: Maou_Groggy_FX_156
+  - first:
+      213: -6070111908337765826
+    second: Maou_Groggy_FX_157
+  - first:
+      213: -5978054098312848992
+    second: Maou_Groggy_FX_158
+  - first:
+      213: 3633916476739926657
+    second: Maou_Groggy_FX_159
+  - first:
+      213: -3119104162830547442
+    second: Maou_Groggy_FX_160
+  - first:
+      213: 8858221772092093745
+    second: Maou_Groggy_FX_161
+  - first:
+      213: 3459112258930984455
+    second: Maou_Groggy_FX_162
+  - first:
+      213: 2996796218353219871
+    second: Maou_Groggy_FX_163
+  - first:
+      213: -6643167605416475586
+    second: Maou_Groggy_FX_164
+  - first:
+      213: 4009029222293812559
+    second: Maou_Groggy_FX_165
+  - first:
+      213: 6691472965592218782
+    second: Maou_Groggy_FX_166
+  - first:
+      213: 4459532546827248352
+    second: Maou_Groggy_FX_167
+  - first:
+      213: -7511182218619571763
+    second: Maou_Groggy_FX_168
+  - first:
+      213: 5572702118020683799
+    second: Maou_Groggy_FX_169
+  - first:
+      213: 6098014092985752953
+    second: Maou_Groggy_FX_170
+  - first:
+      213: 2391974517766814246
+    second: Maou_Groggy_FX_171
+  - first:
+      213: 6502973722144390233
+    second: Maou_Groggy_FX_172
+  - first:
+      213: -3574280295019585534
+    second: Maou_Groggy_FX_173
+  - first:
+      213: 1912717605372124162
+    second: Maou_Groggy_FX_174
+  - first:
+      213: -6329391966471617256
+    second: Maou_Groggy_FX_175
+  - first:
+      213: 2101253817142666453
+    second: Maou_Groggy_FX_176
+  - first:
+      213: -3463565465072815669
+    second: Maou_Groggy_FX_177
+  - first:
+      213: 5192560214049849979
+    second: Maou_Groggy_FX_178
+  - first:
+      213: 7440692941139142625
+    second: Maou_Groggy_FX_179
+  - first:
+      213: 7984222006566801927
+    second: Maou_Groggy_FX_180
+  - first:
+      213: 1282154029533731421
+    second: Maou_Groggy_FX_181
+  - first:
+      213: -417148177967532480
+    second: Maou_Groggy_FX_182
+  - first:
+      213: -3374495656843170059
+    second: Maou_Groggy_FX_183
+  - first:
+      213: 8991538984800385542
+    second: Maou_Groggy_FX_184
+  - first:
+      213: -118648150091899263
+    second: Maou_Groggy_FX_185
+  - first:
+      213: 4936686407258562009
+    second: Maou_Groggy_FX_186
+  - first:
+      213: -3582104302960375539
+    second: Maou_Groggy_FX_187
+  - first:
+      213: -5683175284569667201
+    second: Maou_Groggy_FX_188
+  - first:
+      213: 387142519949973491
+    second: Maou_Groggy_FX_189
+  - first:
+      213: -9158263949416128005
+    second: Maou_Groggy_FX_190
+  - first:
+      213: -4082620986696819274
+    second: Maou_Groggy_FX_191
+  - first:
+      213: 3194184168492499154
+    second: Maou_Groggy_FX_192
+  - first:
+      213: 1390779537180299892
+    second: Maou_Groggy_FX_193
+  - first:
+      213: -3316895763241032693
+    second: Maou_Groggy_FX_194
+  - first:
+      213: 3380338615672888808
+    second: Maou_Groggy_FX_195
+  - first:
+      213: 2613210243270085801
+    second: Maou_Groggy_FX_196
+  - first:
+      213: 3970732813529157645
+    second: Maou_Groggy_FX_197
+  - first:
+      213: -3357943871845213979
+    second: Maou_Groggy_FX_198
+  - first:
+      213: -3861218402717272418
+    second: Maou_Groggy_FX_199
+  - first:
+      213: 8058897104527509891
+    second: Maou_Groggy_FX_200
+  - first:
+      213: 6468166773968037887
+    second: Maou_Groggy_FX_201
+  - first:
+      213: 1318405782382055835
+    second: Maou_Groggy_FX_202
+  - first:
+      213: -7314979009148088215
+    second: Maou_Groggy_FX_203
+  - first:
+      213: 1106733007222085301
+    second: Maou_Groggy_FX_204
+  - first:
+      213: -5115076291278270413
+    second: Maou_Groggy_FX_205
+  - first:
+      213: 2999845889855462373
+    second: Maou_Groggy_FX_206
+  - first:
+      213: 2472801909885380249
+    second: Maou_Groggy_FX_207
+  - first:
+      213: 9186364159129047275
+    second: Maou_Groggy_FX_208
+  - first:
+      213: 8836763741020263386
+    second: Maou_Groggy_FX_209
+  - first:
+      213: -2429391445622289335
+    second: Maou_Groggy_FX_210
+  - first:
+      213: -921377379839784091
+    second: Maou_Groggy_FX_211
+  - first:
+      213: -8222284576972348921
+    second: Maou_Groggy_FX_212
+  - first:
+      213: -487650046255167918
+    second: Maou_Groggy_FX_213
+  - first:
+      213: -4488854707076375846
+    second: Maou_Groggy_FX_214
+  - first:
+      213: 7767246927484782078
+    second: Maou_Groggy_FX_215
+  - first:
+      213: -7090724017575272089
+    second: Maou_Groggy_FX_216
+  - first:
+      213: 7073750718673602422
+    second: Maou_Groggy_FX_217
+  - first:
+      213: 7325742800462410953
+    second: Maou_Groggy_FX_218
+  - first:
+      213: -2536203944921291265
+    second: Maou_Groggy_FX_219
+  - first:
+      213: -6704402680800818184
+    second: Maou_Groggy_FX_220
+  - first:
+      213: -4714916864430828028
+    second: Maou_Groggy_FX_221
+  - first:
+      213: -832289136696589294
+    second: Maou_Groggy_FX_222
+  - first:
+      213: 6070880413121231826
+    second: Maou_Groggy_FX_223
+  - first:
+      213: 2905614519330988052
+    second: Maou_Groggy_FX_224
+  - first:
+      213: 7341645204983431039
+    second: Maou_Groggy_FX_225
+  - first:
+      213: -6386417042688019177
+    second: Maou_Groggy_FX_226
+  - first:
+      213: -4281028096212820870
+    second: Maou_Groggy_FX_227
+  - first:
+      213: 8806834251458283632
+    second: Maou_Groggy_FX_228
+  - first:
+      213: -8610163676751814385
+    second: Maou_Groggy_FX_229
+  - first:
+      213: 2544462381216642569
+    second: Maou_Groggy_FX_230
+  - first:
+      213: -5886956306005935173
+    second: Maou_Groggy_FX_231
+  - first:
+      213: 1003607400167481898
+    second: Maou_Groggy_FX_232
+  - first:
+      213: 6296675111277576832
+    second: Maou_Groggy_FX_233
+  - first:
+      213: 7030012375816631763
+    second: Maou_Groggy_FX_234
+  - first:
+      213: 7981956087175519652
+    second: Maou_Groggy_FX_235
+  - first:
+      213: 4415948334426607132
+    second: Maou_Groggy_FX_236
+  - first:
+      213: 7087873608211852777
+    second: Maou_Groggy_FX_237
+  - first:
+      213: -5334835937156855009
+    second: Maou_Groggy_FX_238
+  - first:
+      213: -5404881695214829667
+    second: Maou_Groggy_FX_239
+  - first:
+      213: 4684772241475127598
+    second: Maou_Groggy_FX_240
+  - first:
+      213: 6169903470027451821
+    second: Maou_Groggy_FX_241
+  - first:
+      213: -8792907312368803028
+    second: Maou_Groggy_FX_242
+  - first:
+      213: 948739364410866673
+    second: Maou_Groggy_FX_243
+  - first:
+      213: 5989263885206587688
+    second: Maou_Groggy_FX_244
+  - first:
+      213: -8253788107075007870
+    second: Maou_Groggy_FX_245
+  - first:
+      213: 4697053014146552371
+    second: Maou_Groggy_FX_246
+  - first:
+      213: -6176893666085574326
+    second: Maou_Groggy_FX_247
+  - first:
+      213: -8224863861592657384
+    second: Maou_Groggy_FX_248
+  - first:
+      213: 5475176361280735463
+    second: Maou_Groggy_FX_249
+  - first:
+      213: -6740641607645296671
+    second: Maou_Groggy_FX_250
+  - first:
+      213: 4355198373238365072
+    second: Maou_Groggy_FX_251
+  - first:
+      213: 199168121126628065
+    second: Maou_Groggy_FX_252
+  - first:
+      213: -7812890146111001340
+    second: Maou_Groggy_FX_253
+  - first:
+      213: -2869924957245373200
+    second: Maou_Groggy_FX_254
+  - first:
+      213: -7308038977053713399
+    second: Maou_Groggy_FX_255
+  - first:
+      213: 1274426450256575815
+    second: Maou_Groggy_FX_256
+  - first:
+      213: 4254075840165675765
+    second: Maou_Groggy_FX_257
+  - first:
+      213: 3258124275431035394
+    second: Maou_Groggy_FX_258
+  - first:
+      213: 7683447028541991269
+    second: Maou_Groggy_FX_259
+  - first:
+      213: -4243677576042391786
+    second: Maou_Groggy_FX_260
+  - first:
+      213: -1615138206815036053
+    second: Maou_Groggy_FX_261
+  - first:
+      213: 8997602000031171973
+    second: Maou_Groggy_FX_262
+  - first:
+      213: 7650255685692719843
+    second: Maou_Groggy_FX_263
+  - first:
+      213: 9198150653495391073
+    second: Maou_Groggy_FX_264
+  - first:
+      213: -8134273594229657681
+    second: Maou_Groggy_FX_265
+  - first:
+      213: -6563430532320627715
+    second: Maou_Groggy_FX_266
+  - first:
+      213: -7677306977486014373
+    second: Maou_Groggy_FX_267
+  - first:
+      213: 6609600150553495644
+    second: Maou_Groggy_FX_268
+  - first:
+      213: -7635473098270527463
+    second: Maou_Groggy_FX_269
+  - first:
+      213: -3699741740103866532
+    second: Maou_Groggy_FX_270
+  - first:
+      213: 189705657339737040
+    second: Maou_Groggy_FX_271
+  - first:
+      213: -4845125915349795184
+    second: Maou_Groggy_FX_272
+  - first:
+      213: 9205887488837903775
+    second: Maou_Groggy_FX_273
+  - first:
+      213: 5014310584039773935
+    second: Maou_Groggy_FX_274
+  - first:
+      213: -823559433781111894
+    second: Maou_Groggy_FX_275
+  - first:
+      213: -5379104104005373039
+    second: Maou_Groggy_FX_276
+  - first:
+      213: 66190652991286926
+    second: Maou_Groggy_FX_277
+  - first:
+      213: -7298395084940193069
+    second: Maou_Groggy_FX_278
+  - first:
+      213: 2616808319796545757
+    second: Maou_Groggy_FX_279
+  - first:
+      213: -4826019682292645168
+    second: Maou_Groggy_FX_280
+  - first:
+      213: -5455087740068565349
+    second: Maou_Groggy_FX_281
+  - first:
+      213: -8523301119103032647
+    second: Maou_Groggy_FX_282
+  - first:
+      213: 5171857318366771262
+    second: Maou_Groggy_FX_283
+  - first:
+      213: 1321551771637592375
+    second: Maou_Groggy_FX_284
+  - first:
+      213: -884073528759933008
+    second: Maou_Groggy_FX_285
+  - first:
+      213: -5333938536737049200
+    second: Maou_Groggy_FX_286
+  - first:
+      213: 8160975709537347062
+    second: Maou_Groggy_FX_287
+  - first:
+      213: 1633493001071827060
+    second: Maou_Groggy_FX_288
+  - first:
+      213: 7744778888075307576
+    second: Maou_Groggy_FX_289
+  - first:
+      213: -6274256719598911940
+    second: Maou_Groggy_FX_290
+  - first:
+      213: -9220417644769386062
+    second: Maou_Groggy_FX_291
+  - first:
+      213: 6420224596930034015
+    second: Maou_Groggy_FX_292
+  - first:
+      213: 180763047670550161
+    second: Maou_Groggy_FX_293
+  - first:
+      213: 7807422799928813346
+    second: Maou_Groggy_FX_294
+  - first:
+      213: 7419629149682209310
+    second: Maou_Groggy_FX_295
+  - first:
+      213: -3175109939208880573
+    second: Maou_Groggy_FX_296
+  - first:
+      213: -372942402244877944
+    second: Maou_Groggy_FX_297
+  - first:
+      213: -5451625218788373313
+    second: Maou_Groggy_FX_298
+  - first:
+      213: 8115359918001684762
+    second: Maou_Groggy_FX_299
+  - first:
+      213: 7566118178228864678
+    second: Maou_Groggy_FX_300
+  - first:
+      213: 2807955068066706486
+    second: Maou_Groggy_FX_301
+  - first:
+      213: 949813833803571651
+    second: Maou_Groggy_FX_302
+  - first:
+      213: 7358789312229040464
+    second: Maou_Groggy_FX_303
+  - first:
+      213: -5255276887623441332
+    second: Maou_Groggy_FX_304
+  - first:
+      213: 1501635072467867785
+    second: Maou_Groggy_FX_305
+  - first:
+      213: -2228002450053257525
+    second: Maou_Groggy_FX_306
+  - first:
+      213: -5597936611622940107
+    second: Maou_Groggy_FX_307
+  - first:
+      213: 7535618231377238471
+    second: Maou_Groggy_FX_308
+  - first:
+      213: 2211999322376923068
+    second: Maou_Groggy_FX_309
+  - first:
+      213: 8936182491375442285
+    second: Maou_Groggy_FX_310
+  - first:
+      213: 8238024485819005532
+    second: Maou_Groggy_FX_311
+  - first:
+      213: 6812464564396831017
+    second: Maou_Groggy_FX_312
+  - first:
+      213: -1778836340247105392
+    second: Maou_Groggy_FX_313
+  - first:
+      213: 6553281912659069710
+    second: Maou_Groggy_FX_314
+  - first:
+      213: -8042422501130863705
+    second: Maou_Groggy_FX_315
+  - first:
+      213: 2830741179524237133
+    second: Maou_Groggy_FX_316
+  - first:
+      213: 4806639166651667422
+    second: Maou_Groggy_FX_317
+  - first:
+      213: -8254310176722290189
+    second: Maou_Groggy_FX_318
+  - first:
+      213: 9013370842615297858
+    second: Maou_Groggy_FX_319
+  - first:
+      213: -9156646752057060155
+    second: Maou_Groggy_FX_320
+  - first:
+      213: 1083429969771894786
+    second: Maou_Groggy_FX_321
+  - first:
+      213: -5631122138749816303
+    second: Maou_Groggy_FX_322
+  - first:
+      213: -625560646011718537
+    second: Maou_Groggy_FX_323
+  - first:
+      213: 3620712344282222263
+    second: Maou_Groggy_FX_324
+  - first:
+      213: 6428399967679314532
+    second: Maou_Groggy_FX_325
+  - first:
+      213: -2347608477628355302
+    second: Maou_Groggy_FX_326
+  - first:
+      213: -6134812586606724385
+    second: Maou_Groggy_FX_327
+  - first:
+      213: -3541853946166600173
+    second: Maou_Groggy_FX_328
+  - first:
+      213: -4344313920799281174
+    second: Maou_Groggy_FX_329
+  - first:
+      213: -2356707020023450992
+    second: Maou_Groggy_FX_330
+  - first:
+      213: -6579893235988615971
+    second: Maou_Groggy_FX_331
+  - first:
+      213: -2376053677402951389
+    second: Maou_Groggy_FX_332
+  - first:
+      213: 5322692606749318838
+    second: Maou_Groggy_FX_333
+  - first:
+      213: 4627569918329325286
+    second: Maou_Groggy_FX_334
+  - first:
+      213: -1734342552037599845
+    second: Maou_Groggy_FX_335
+  - first:
+      213: 901149413459528078
+    second: Maou_Groggy_FX_336
+  - first:
+      213: 4337785784995189040
+    second: Maou_Groggy_FX_337
+  - first:
+      213: -6009308735112896679
+    second: Maou_Groggy_FX_338
+  - first:
+      213: -2495664900900978514
+    second: Maou_Groggy_FX_339
+  - first:
+      213: 7803510287010868209
+    second: Maou_Groggy_FX_340
+  - first:
+      213: -5571693670627604673
+    second: Maou_Groggy_FX_341
+  - first:
+      213: 3886671814480723926
+    second: Maou_Groggy_FX_342
+  - first:
+      213: 3329413721841414196
+    second: Maou_Groggy_FX_343
+  - first:
+      213: 1002590326343127117
+    second: Maou_Groggy_FX_344
+  - first:
+      213: 2451422161918232532
+    second: Maou_Groggy_FX_345
+  - first:
+      213: 6684032082133359645
+    second: Maou_Groggy_FX_346
+  - first:
+      213: 4639097502377977981
+    second: Maou_Groggy_FX_347
+  - first:
+      213: -7767704840958287942
+    second: Maou_Groggy_FX_348
+  - first:
+      213: 6602547965696270395
+    second: Maou_Groggy_FX_349
+  - first:
+      213: -4756657391846273740
+    second: Maou_Groggy_FX_350
+  - first:
+      213: -3179915986962344780
+    second: Maou_Groggy_FX_351
+  - first:
+      213: -2827464483655154845
+    second: Maou_Groggy_FX_352
+  - first:
+      213: -5664338393238247455
+    second: Maou_Groggy_FX_353
+  - first:
+      213: -2705047169132029875
+    second: Maou_Groggy_FX_354
+  - first:
+      213: -2258678695622684433
+    second: Maou_Groggy_FX_355
+  - first:
+      213: -2380848077946210498
+    second: Maou_Groggy_FX_356
+  - first:
+      213: 6132764950913695904
+    second: Maou_Groggy_FX_357
+  - first:
+      213: 2973019174161583395
+    second: Maou_Groggy_FX_358
+  - first:
+      213: 800893634289498975
+    second: Maou_Groggy_FX_359
+  - first:
+      213: 233514119740368738
+    second: Maou_Groggy_FX_360
+  - first:
+      213: 5905739310305698517
+    second: Maou_Groggy_FX_361
+  - first:
+      213: -1809329624803608270
+    second: Maou_Groggy_FX_362
+  - first:
+      213: -1920445930655094864
+    second: Maou_Groggy_FX_363
+  - first:
+      213: 21827828364558404
+    second: Maou_Groggy_FX_364
+  - first:
+      213: 6918431305337385556
+    second: Maou_Groggy_FX_365
+  - first:
+      213: 6562304899244545760
+    second: Maou_Groggy_FX_366
+  - first:
+      213: -104137945923585734
+    second: Maou_Groggy_FX_367
+  - first:
+      213: -7457926194449948966
+    second: Maou_Groggy_FX_368
+  - first:
+      213: -198534111004597909
+    second: Maou_Groggy_FX_369
+  - first:
+      213: 200667028027366186
+    second: Maou_Groggy_FX_370
+  - first:
+      213: 7282842214085483494
+    second: Maou_Groggy_FX_371
+  - first:
+      213: 8574078171402670146
+    second: Maou_Groggy_FX_372
+  - first:
+      213: 3596068881762778554
+    second: Maou_Groggy_FX_373
+  - first:
+      213: -8003103648277368281
+    second: Maou_Groggy_FX_374
+  - first:
+      213: 8014000470488054996
+    second: Maou_Groggy_FX_375
+  - first:
+      213: 720423363178701636
+    second: Maou_Groggy_FX_376
+  - first:
+      213: 1170053589614358315
+    second: Maou_Groggy_FX_377
+  - first:
+      213: -6539428157605939040
+    second: Maou_Groggy_FX_378
+  - first:
+      213: 2835820164092320313
+    second: Maou_Groggy_FX_379
+  - first:
+      213: 8268520221446630014
+    second: Maou_Groggy_FX_380
+  - first:
+      213: -6727399466553450038
+    second: Maou_Groggy_FX_381
+  - first:
+      213: 1876785309625523607
+    second: Maou_Groggy_FX_382
+  - first:
+      213: -7403729765753703394
+    second: Maou_Groggy_FX_383
+  - first:
+      213: 9023744940729255538
+    second: Maou_Groggy_FX_384
+  - first:
+      213: -4066422634171504738
+    second: Maou_Groggy_FX_385
+  - first:
+      213: -8698295085242912439
+    second: Maou_Groggy_FX_386
+  - first:
+      213: 6649031000993710091
+    second: Maou_Groggy_FX_387
+  - first:
+      213: 2667392493639763729
+    second: Maou_Groggy_FX_388
+  - first:
+      213: -693788434525237112
+    second: Maou_Groggy_FX_389
+  - first:
+      213: -8540465625241400333
+    second: Maou_Groggy_FX_390
+  - first:
+      213: 7276601149532244842
+    second: Maou_Groggy_FX_391
+  - first:
+      213: 2391272373476281722
+    second: Maou_Groggy_FX_392
+  - first:
+      213: -7492171172582967199
+    second: Maou_Groggy_FX_393
+  - first:
+      213: -5886084299827165073
+    second: Maou_Groggy_FX_394
+  - first:
+      213: 3771003834605248661
+    second: Maou_Groggy_FX_395
+  - first:
+      213: -5816302139254357159
+    second: Maou_Groggy_FX_396
+  - first:
+      213: -283118857978999165
+    second: Maou_Groggy_FX_397
+  - first:
+      213: -1717444514561387820
+    second: Maou_Groggy_FX_398
+  - first:
+      213: -2572040296387351163
+    second: Maou_Groggy_FX_399
+  - first:
+      213: -6140065759692919443
+    second: Maou_Groggy_FX_400
+  - first:
+      213: -3012339505219571279
+    second: Maou_Groggy_FX_401
+  - first:
+      213: -4516818001698955806
+    second: Maou_Groggy_FX_402
+  - first:
+      213: 2123551010517471903
+    second: Maou_Groggy_FX_403
+  - first:
+      213: -7276364739160488905
+    second: Maou_Groggy_FX_404
+  - first:
+      213: 4284720761545394988
+    second: Maou_Groggy_FX_405
+  - first:
+      213: 8682199933920368859
+    second: Maou_Groggy_FX_406
+  - first:
+      213: 4105179747173270316
+    second: Maou_Groggy_FX_407
+  - first:
+      213: -7801135816727691231
+    second: Maou_Groggy_FX_408
+  - first:
+      213: 1696015549563239205
+    second: Maou_Groggy_FX_409
+  - first:
+      213: 5530477679260946487
+    second: Maou_Groggy_FX_410
+  - first:
+      213: 7976834978653019885
+    second: Maou_Groggy_FX_411
+  - first:
+      213: -6439156042227051323
+    second: Maou_Groggy_FX_412
+  - first:
+      213: -6995580501817136159
+    second: Maou_Groggy_FX_413
+  - first:
+      213: 5269963033540548814
+    second: Maou_Groggy_FX_414
+  - first:
+      213: -5302931431620732068
+    second: Maou_Groggy_FX_415
+  - first:
+      213: 2325382512488065489
+    second: Maou_Groggy_FX_416
+  - first:
+      213: -2215916264420849392
+    second: Maou_Groggy_FX_417
+  - first:
+      213: 4092486290429563730
+    second: Maou_Groggy_FX_418
+  - first:
+      213: -3224034809009684098
+    second: Maou_Groggy_FX_419
+  - first:
+      213: 5058734968763250731
+    second: Maou_Groggy_FX_420
+  - first:
+      213: 371751304728655627
+    second: Maou_Groggy_FX_421
+  - first:
+      213: -8378956065268402645
+    second: Maou_Groggy_FX_422
+  - first:
+      213: -8467485721413478144
+    second: Maou_Groggy_FX_423
+  - first:
+      213: -70153693953528350
+    second: Maou_Groggy_FX_424
+  - first:
+      213: 3025406977775181559
+    second: Maou_Groggy_FX_425
+  - first:
+      213: 697142779550343949
+    second: Maou_Groggy_FX_426
+  - first:
+      213: 6768662370817251314
+    second: Maou_Groggy_FX_427
+  - first:
+      213: -390031715521444287
+    second: Maou_Groggy_FX_428
+  - first:
+      213: -6813640089620082657
+    second: Maou_Groggy_FX_429
+  - first:
+      213: 2897211945312804500
+    second: Maou_Groggy_FX_430
+  - first:
+      213: 6747098255369580414
+    second: Maou_Groggy_FX_431
+  - first:
+      213: -3091206057617070521
+    second: Maou_Groggy_FX_432
+  - first:
+      213: -8092625859572996954
+    second: Maou_Groggy_FX_433
+  - first:
+      213: -8281795489566588390
+    second: Maou_Groggy_FX_434
+  - first:
+      213: -5082681924440301019
+    second: Maou_Groggy_FX_435
+  - first:
+      213: -1393175778733381565
+    second: Maou_Groggy_FX_436
+  - first:
+      213: 7806680320999794703
+    second: Maou_Groggy_FX_437
+  - first:
+      213: 3226058096146341138
+    second: Maou_Groggy_FX_438
+  - first:
+      213: -3084408470790722412
+    second: Maou_Groggy_FX_439
+  - first:
+      213: -1798660728285155860
+    second: Maou_Groggy_FX_440
+  - first:
+      213: 5206975969069949818
+    second: Maou_Groggy_FX_441
+  - first:
+      213: 3138410479878049134
+    second: Maou_Groggy_FX_442
+  - first:
+      213: -4411405273347016911
+    second: Maou_Groggy_FX_443
+  - first:
+      213: -224779920307240683
+    second: Maou_Groggy_FX_444
+  - first:
+      213: -2166988912342480729
+    second: Maou_Groggy_FX_445
+  - first:
+      213: -6884735231207068362
+    second: Maou_Groggy_FX_446
+  - first:
+      213: -6287664125190072357
+    second: Maou_Groggy_FX_447
+  - first:
+      213: 1566699076858233816
+    second: Maou_Groggy_FX_448
+  - first:
+      213: -2260814552943720608
+    second: Maou_Groggy_FX_449
+  - first:
+      213: -5084285133741983469
+    second: Maou_Groggy_FX_450
+  - first:
+      213: 4525689944445001373
+    second: Maou_Groggy_FX_451
+  - first:
+      213: 1657310791586675450
+    second: Maou_Groggy_FX_452
+  - first:
+      213: -3101803998228815826
+    second: Maou_Groggy_FX_453
+  - first:
+      213: -357293402133495528
+    second: Maou_Groggy_FX_454
+  - first:
+      213: -418835623173817071
+    second: Maou_Groggy_FX_455
+  - first:
+      213: 6736813298622482678
+    second: Maou_Groggy_FX_456
+  - first:
+      213: 7623137993077272248
+    second: Maou_Groggy_FX_457
+  - first:
+      213: 2291764983438687173
+    second: Maou_Groggy_FX_458
+  - first:
+      213: -5073722769620115375
+    second: Maou_Groggy_FX_459
+  - first:
+      213: 6439611204395073649
+    second: Maou_Groggy_FX_460
+  - first:
+      213: 4969136322161542228
+    second: Maou_Groggy_FX_461
+  - first:
+      213: 1065149758747826090
+    second: Maou_Groggy_FX_462
+  - first:
+      213: -6814974786317635704
+    second: Maou_Groggy_FX_463
+  - first:
+      213: -6522416182624787762
+    second: Maou_Groggy_FX_464
+  - first:
+      213: 4652744016373390225
+    second: Maou_Groggy_FX_465
+  - first:
+      213: -1318781596573027745
+    second: Maou_Groggy_FX_466
+  - first:
+      213: 2890990170641613980
+    second: Maou_Groggy_FX_467
+  - first:
+      213: 8091822400964767687
+    second: Maou_Groggy_FX_468
+  - first:
+      213: 6506635025425925087
+    second: Maou_Groggy_FX_469
+  - first:
+      213: 3018287867806260761
+    second: Maou_Groggy_FX_470
+  - first:
+      213: -6263045307007460086
+    second: Maou_Groggy_FX_471
+  - first:
+      213: -4040025599176091192
+    second: Maou_Groggy_FX_472
+  - first:
+      213: -8586897001461444958
+    second: Maou_Groggy_FX_473
+  - first:
+      213: 488926182837465181
+    second: Maou_Groggy_FX_474
+  - first:
+      213: -2703824014177600369
+    second: Maou_Groggy_FX_475
+  - first:
+      213: 4784045680783659211
+    second: Maou_Groggy_FX_476
+  - first:
+      213: 823303917377701226
+    second: Maou_Groggy_FX_477
+  - first:
+      213: -8124970933460890389
+    second: Maou_Groggy_FX_478
+  - first:
+      213: 2473386824863420962
+    second: Maou_Groggy_FX_479
+  - first:
+      213: 396742236647312903
+    second: Maou_Groggy_FX_480
+  - first:
+      213: -5628164623372732519
+    second: Maou_Groggy_FX_481
+  - first:
+      213: -3894235037838842726
+    second: Maou_Groggy_FX_482
+  - first:
+      213: 3573662732099099560
+    second: Maou_Groggy_FX_483
+  - first:
+      213: -8763439394459002226
+    second: Maou_Groggy_FX_484
+  - first:
+      213: -2564095706020534370
+    second: Maou_Groggy_FX_485
+  - first:
+      213: 2581085743724047523
+    second: Maou_Groggy_FX_486
+  - first:
+      213: 2439541289813460416
+    second: Maou_Groggy_FX_487
+  - first:
+      213: -1555145285770297358
+    second: Maou_Groggy_FX_488
+  - first:
+      213: 8423812712646249423
+    second: Maou_Groggy_FX_489
+  - first:
+      213: -5982286405755072523
+    second: Maou_Groggy_FX_490
+  - first:
+      213: -781575846869974304
+    second: Maou_Groggy_FX_491
+  - first:
+      213: 7454557520647676812
+    second: Maou_Groggy_FX_492
+  - first:
+      213: 4344531824424779
+    second: Maou_Groggy_FX_493
+  - first:
+      213: 6949923197338098864
+    second: Maou_Groggy_FX_494
+  - first:
+      213: -8888744171120862890
+    second: Maou_Groggy_FX_495
+  - first:
+      213: 5194122633415204565
+    second: Maou_Groggy_FX_496
+  - first:
+      213: -9200421542975051568
+    second: Maou_Groggy_FX_497
+  - first:
+      213: 3693384387808302181
+    second: Maou_Groggy_FX_498
+  - first:
+      213: -7869938267700244096
+    second: Maou_Groggy_FX_499
+  - first:
+      213: -8301501439229454277
+    second: Maou_Groggy_FX_500
+  - first:
+      213: -5764442897000707653
+    second: Maou_Groggy_FX_501
+  - first:
+      213: 3226822618769119104
+    second: Maou_Groggy_FX_502
+  - first:
+      213: -2843909229437005125
+    second: Maou_Groggy_FX_503
+  - first:
+      213: -1572189319933148104
+    second: Maou_Groggy_FX_504
+  - first:
+      213: 3540172582031839791
+    second: Maou_Groggy_FX_505
+  - first:
+      213: -2998509488427408522
+    second: Maou_Groggy_FX_506
+  - first:
+      213: -899522176331901456
+    second: Maou_Groggy_FX_507
+  - first:
+      213: 7806226300075448064
+    second: Maou_Groggy_FX_508
+  - first:
+      213: -1618805833721018439
+    second: Maou_Groggy_FX_509
+  - first:
+      213: 6760668287841919880
+    second: Maou_Groggy_FX_510
+  - first:
+      213: 9203917244376529198
+    second: Maou_Groggy_FX_511
+  - first:
+      213: 7787882643387372783
+    second: Maou_Groggy_FX_512
+  - first:
+      213: -8995384082936045899
+    second: Maou_Groggy_FX_513
+  - first:
+      213: -7683308056042791819
+    second: Maou_Groggy_FX_514
+  - first:
+      213: 1698797177752450664
+    second: Maou_Groggy_FX_515
+  - first:
+      213: -470415611626853085
+    second: Maou_Groggy_FX_516
+  - first:
+      213: -3731319188028392060
+    second: Maou_Groggy_FX_517
+  - first:
+      213: 6415014343285319432
+    second: Maou_Groggy_FX_518
+  - first:
+      213: 4935398726305248162
+    second: Maou_Groggy_FX_519
+  - first:
+      213: 8668082943518819026
+    second: Maou_Groggy_FX_520
+  - first:
+      213: -818789802599542998
+    second: Maou_Groggy_FX_521
+  - first:
+      213: -9099630418199825898
+    second: Maou_Groggy_FX_522
+  - first:
+      213: 6937941810592888733
+    second: Maou_Groggy_FX_523
+  - first:
+      213: 6555063002778235948
+    second: Maou_Groggy_FX_524
+  - first:
+      213: 2222205715518208885
+    second: Maou_Groggy_FX_525
+  - first:
+      213: -5848367572982747455
+    second: Maou_Groggy_FX_526
+  - first:
+      213: -738970044611333636
+    second: Maou_Groggy_FX_527
+  - first:
+      213: 5615552526732819024
+    second: Maou_Groggy_FX_528
+  - first:
+      213: -3492900348037612415
+    second: Maou_Groggy_FX_529
+  - first:
+      213: -7589033099199942991
+    second: Maou_Groggy_FX_530
+  - first:
+      213: 5914715907562283946
+    second: Maou_Groggy_FX_531
+  - first:
+      213: 4231588328876077248
+    second: Maou_Groggy_FX_532
+  - first:
+      213: -199804394067752167
+    second: Maou_Groggy_FX_533
+  - first:
+      213: -4269554104345765458
+    second: Maou_Groggy_FX_534
+  - first:
+      213: -3827721452575332430
+    second: Maou_Groggy_FX_535
+  - first:
+      213: 2749079841313428012
+    second: Maou_Groggy_FX_536
+  - first:
+      213: -7480067108511791542
+    second: Maou_Groggy_FX_537
+  - first:
+      213: 5758260493267851624
+    second: Maou_Groggy_FX_538
+  - first:
+      213: 3153395414448160252
+    second: Maou_Groggy_FX_539
+  - first:
+      213: -6668923065911466240
+    second: Maou_Groggy_FX_540
+  - first:
+      213: 7291586856784945664
+    second: Maou_Groggy_FX_541
+  - first:
+      213: 3770078548280109940
+    second: Maou_Groggy_FX_542
+  - first:
+      213: 308782119854532857
+    second: Maou_Groggy_FX_543
+  - first:
+      213: -368332254758595201
+    second: Maou_Groggy_FX_544
+  - first:
+      213: 1283088806283102944
+    second: Maou_Groggy_FX_545
+  - first:
+      213: 4415314737327625691
+    second: Maou_Groggy_FX_546
+  - first:
+      213: 8294275188295695569
+    second: Maou_Groggy_FX_547
+  - first:
+      213: -2059933077093330341
+    second: Maou_Groggy_FX_548
+  - first:
+      213: -7932959526759774039
+    second: Maou_Groggy_FX_549
+  - first:
+      213: 5271239291550627523
+    second: Maou_Groggy_FX_550
+  - first:
+      213: 558731420576348242
+    second: Maou_Groggy_FX_551
+  - first:
+      213: -2997612182358413018
+    second: Maou_Groggy_FX_552
+  - first:
+      213: -5686651708410251421
+    second: Maou_Groggy_FX_553
+  - first:
+      213: -1577745774565721620
+    second: Maou_Groggy_FX_554
+  - first:
+      213: -7407637838494722476
+    second: Maou_Groggy_FX_555
+  - first:
+      213: -3743254133356949356
+    second: Maou_Groggy_FX_556
+  - first:
+      213: 4221059247671274322
+    second: Maou_Groggy_FX_557
+  - first:
+      213: 7155895225029298484
+    second: Maou_Groggy_FX_558
+  - first:
+      213: -381590443060167695
+    second: Maou_Groggy_FX_559
+  - first:
+      213: -1487214206831818448
+    second: Maou_Groggy_FX_560
+  - first:
+      213: 4341570583567521899
+    second: Maou_Groggy_FX_561
+  - first:
+      213: -4440938265596627533
+    second: Maou_Groggy_FX_562
+  - first:
+      213: 7631323900761802461
+    second: Maou_Groggy_FX_563
+  - first:
+      213: -8854723187996735961
+    second: Maou_Groggy_FX_564
+  - first:
+      213: 2385765463734908484
+    second: Maou_Groggy_FX_565
+  - first:
+      213: 1691537356836394584
+    second: Maou_Groggy_FX_566
+  - first:
+      213: 7679953214890375078
+    second: Maou_Groggy_FX_567
+  - first:
+      213: -3759697644767040137
+    second: Maou_Groggy_FX_568
+  - first:
+      213: 3635658169500422892
+    second: Maou_Groggy_FX_569
+  - first:
+      213: -5673536095272215590
+    second: Maou_Groggy_FX_570
+  - first:
+      213: -9061945139387533971
+    second: Maou_Groggy_FX_571
+  - first:
+      213: -6814700324311093331
+    second: Maou_Groggy_FX_572
+  - first:
+      213: 2853437609369527407
+    second: Maou_Groggy_FX_573
+  - first:
+      213: 4434051945089968113
+    second: Maou_Groggy_FX_574
+  - first:
+      213: 6424074412045929244
+    second: Maou_Groggy_FX_575
+  - first:
+      213: 6088147824182386891
+    second: Maou_Groggy_FX_576
+  - first:
+      213: -5706978320621381307
+    second: Maou_Groggy_FX_577
+  - first:
+      213: -3851003030022026202
+    second: Maou_Groggy_FX_578
+  - first:
+      213: -6307217027501209600
+    second: Maou_Groggy_FX_579
+  - first:
+      213: -5871478563737529807
+    second: Maou_Groggy_FX_580
+  - first:
+      213: -2129769815552920452
+    second: Maou_Groggy_FX_581
+  - first:
+      213: 2310515978244801353
+    second: Maou_Groggy_FX_582
+  - first:
+      213: -3269565309767046290
+    second: Maou_Groggy_FX_583
+  - first:
+      213: -7289043203462042521
+    second: Maou_Groggy_FX_584
+  - first:
+      213: 8782458427244463960
+    second: Maou_Groggy_FX_585
+  - first:
+      213: 4828642092374659764
+    second: Maou_Groggy_FX_586
+  - first:
+      213: -4531725758152486387
+    second: Maou_Groggy_FX_587
+  - first:
+      213: -3943517871046274980
+    second: Maou_Groggy_FX_588
+  - first:
+      213: 1841695038872115303
+    second: Maou_Groggy_FX_589
+  - first:
+      213: -6319993939219346989
+    second: Maou_Groggy_FX_590
+  - first:
+      213: -3522978757126913620
+    second: Maou_Groggy_FX_591
+  - first:
+      213: -812647417275233129
+    second: Maou_Groggy_FX_592
+  - first:
+      213: 4986197066477248434
+    second: Maou_Groggy_FX_593
+  - first:
+      213: -2637351090805948023
+    second: Maou_Groggy_FX_594
+  - first:
+      213: 4348489310408103959
+    second: Maou_Groggy_FX_595
+  - first:
+      213: 4881874810287870881
+    second: Maou_Groggy_FX_596
+  - first:
+      213: 982414928416316734
+    second: Maou_Groggy_FX_597
+  - first:
+      213: -1655802747673674062
+    second: Maou_Groggy_FX_598
+  - first:
+      213: -3852319746836915309
+    second: Maou_Groggy_FX_599
+  - first:
+      213: 3561271823820074669
+    second: Maou_Groggy_FX_600
+  - first:
+      213: 6365821002204332258
+    second: Maou_Groggy_FX_601
+  - first:
+      213: 2040886608068055069
+    second: Maou_Groggy_FX_602
+  - first:
+      213: 3752233805095866177
+    second: Maou_Groggy_FX_603
+  - first:
+      213: 3318821396634974532
+    second: Maou_Groggy_FX_604
+  - first:
+      213: -456789892210930549
+    second: Maou_Groggy_FX_605
+  - first:
+      213: -6535964992007077013
+    second: Maou_Groggy_FX_606
+  - first:
+      213: -6775228438907696475
+    second: Maou_Groggy_FX_607
+  - first:
+      213: -6117177380967948194
+    second: Maou_Groggy_FX_608
+  - first:
+      213: -2207183426871035732
+    second: Maou_Groggy_FX_609
+  - first:
+      213: 5683951770075003800
+    second: Maou_Groggy_FX_610
+  - first:
+      213: -6581028938607915129
+    second: Maou_Groggy_FX_611
+  - first:
+      213: 3443946503239183461
+    second: Maou_Groggy_FX_612
+  - first:
+      213: 3659507510719690052
+    second: Maou_Groggy_FX_613
+  - first:
+      213: -5426606546085414452
+    second: Maou_Groggy_FX_614
+  - first:
+      213: 7265361522441838084
+    second: Maou_Groggy_FX_615
+  - first:
+      213: -6054900723523949446
+    second: Maou_Groggy_FX_616
+  - first:
+      213: -3709775091238564335
+    second: Maou_Groggy_FX_617
+  - first:
+      213: -3668636533449017758
+    second: Maou_Groggy_FX_618
+  - first:
+      213: 1053954984420664267
+    second: Maou_Groggy_FX_619
+  - first:
+      213: 6457465766713440080
+    second: Maou_Groggy_FX_620
+  - first:
+      213: -3933470910540122816
+    second: Maou_Groggy_FX_621
+  - first:
+      213: -4215104015295990910
+    second: Maou_Groggy_FX_622
+  - first:
+      213: 5328384041943382835
+    second: Maou_Groggy_FX_623
+  - first:
+      213: 9145995263669929650
+    second: Maou_Groggy_FX_624
+  - first:
+      213: 6630313849403583464
+    second: Maou_Groggy_FX_625
+  - first:
+      213: -4035841835573378231
+    second: Maou_Groggy_FX_626
+  - first:
+      213: 6578875027548104049
+    second: Maou_Groggy_FX_627
+  - first:
+      213: 7603367061235648003
+    second: Maou_Groggy_FX_628
+  - first:
+      213: -903336743536705381
+    second: Maou_Groggy_FX_629
+  - first:
+      213: -3026521417740488918
+    second: Maou_Groggy_FX_630
+  - first:
+      213: 5842114885965675161
+    second: Maou_Groggy_FX_631
+  - first:
+      213: 1361434463723319409
+    second: Maou_Groggy_FX_632
+  - first:
+      213: -2357477798706519089
+    second: Maou_Groggy_FX_633
+  - first:
+      213: 988301590658323277
+    second: Maou_Groggy_FX_634
+  - first:
+      213: -1903754829801261851
+    second: Maou_Groggy_FX_635
+  - first:
+      213: -754983622588557017
+    second: Maou_Groggy_FX_636
+  - first:
+      213: 3268252348005929256
+    second: Maou_Groggy_FX_637
+  - first:
+      213: 6781035779781438491
+    second: Maou_Groggy_FX_638
+  - first:
+      213: 4060037114869326872
+    second: Maou_Groggy_FX_639
+  - first:
+      213: -4735374102793700984
+    second: Maou_Groggy_FX_640
+  - first:
+      213: 9166607407500761612
+    second: Maou_Groggy_FX_641
+  - first:
+      213: -1725092270834315559
+    second: Maou_Groggy_FX_642
+  - first:
+      213: 1720617037332835636
+    second: Maou_Groggy_FX_643
+  - first:
+      213: 5984303086278826519
+    second: Maou_Groggy_FX_644
+  - first:
+      213: -8377084910440502167
+    second: Maou_Groggy_FX_645
+  - first:
+      213: -5298218342524922355
+    second: Maou_Groggy_FX_646
+  - first:
+      213: -5583652581653901609
+    second: Maou_Groggy_FX_647
+  - first:
+      213: 5779568813427419660
+    second: Maou_Groggy_FX_648
+  - first:
+      213: 863539124887612622
+    second: Maou_Groggy_FX_649
+  - first:
+      213: -3046254889383107326
+    second: Maou_Groggy_FX_650
+  - first:
+      213: 1009397804002948857
+    second: Maou_Groggy_FX_651
+  - first:
+      213: 3893340288934264948
+    second: Maou_Groggy_FX_652
+  - first:
+      213: 8685008510672216477
+    second: Maou_Groggy_FX_653
+  - first:
+      213: -385807523240759927
+    second: Maou_Groggy_FX_654
+  - first:
+      213: 7342736511322756901
+    second: Maou_Groggy_FX_655
+  - first:
+      213: -8922658263016872633
+    second: Maou_Groggy_FX_656
+  - first:
+      213: 458554845285681674
+    second: Maou_Groggy_FX_657
+  - first:
+      213: 2918531620258479833
+    second: Maou_Groggy_FX_658
+  - first:
+      213: 6196852485506604632
+    second: Maou_Groggy_FX_659
+  - first:
+      213: -5147814240324381365
+    second: Maou_Groggy_FX_660
+  - first:
+      213: -4063464268981665689
+    second: Maou_Groggy_FX_661
+  - first:
+      213: -8371441523937793817
+    second: Maou_Groggy_FX_662
+  - first:
+      213: -501828068921668693
+    second: Maou_Groggy_FX_663
+  - first:
+      213: -9114892305676269486
+    second: Maou_Groggy_FX_664
+  - first:
+      213: 4894227378076601276
+    second: Maou_Groggy_FX_665
+  - first:
+      213: -2098394970738710271
+    second: Maou_Groggy_FX_666
+  - first:
+      213: -2644203140293654262
+    second: Maou_Groggy_FX_667
+  - first:
+      213: -664686840575181789
+    second: Maou_Groggy_FX_668
+  - first:
+      213: 483624807532834927
+    second: Maou_Groggy_FX_669
+  - first:
+      213: -4411200215142573660
+    second: Maou_Groggy_FX_670
+  - first:
+      213: 4300683370345866500
+    second: Maou_Groggy_FX_671
+  - first:
+      213: -7458951765472690622
+    second: Maou_Groggy_FX_672
+  - first:
+      213: -5578460313697614565
+    second: Maou_Groggy_FX_673
+  - first:
+      213: -355321968840132668
+    second: Maou_Groggy_FX_674
+  - first:
+      213: -3195115309601559449
+    second: Maou_Groggy_FX_675
+  - first:
+      213: -4246176227519240242
+    second: Maou_Groggy_FX_676
+  - first:
+      213: -2384675161263001681
+    second: Maou_Groggy_FX_677
+  - first:
+      213: -4989054674943090934
+    second: Maou_Groggy_FX_678
+  - first:
+      213: -855909414223657986
+    second: Maou_Groggy_FX_679
+  - first:
+      213: -8850727812864152420
+    second: Maou_Groggy_FX_680
+  - first:
+      213: -3262307033724309876
+    second: Maou_Groggy_FX_681
+  - first:
+      213: 7472704814730974448
+    second: Maou_Groggy_FX_682
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36c05e3f9e37df345ac994fe1b2b2ebe
+      internalID: 3116397517840478071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc576b2ff559a214f8668b10ef67dcf4
+      internalID: 6064414687276590503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f4326cf73d8cb4e88f3ad75e0f26df
+      internalID: -4447038696386502567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f2af30c1de49e4c96a545dda61b25b
+      internalID: -3101982230959396300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_4
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b2756e7f80b26f478004afe0a40ab69
+      internalID: 4336018187822021114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_5
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401e4f5fae8f7734491f669819d20df3
+      internalID: 6937234051421966609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_6
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c725613238f64ab4c8049429e7afaa25
+      internalID: 173596546645129911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_7
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7e01426fed2c04f8e5de60d4547657
+      internalID: 9117737354689534905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_8
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce7a41e87c8c64344b92b81a868e27c3
+      internalID: 7969410028016291276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_9
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197ba494ca85b1542a8b967909139be3
+      internalID: -5304743892510000332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b377afc95da759647a09feb2717b448d
+      internalID: 3277223252542643795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d0a853092fcd1a44a738804e5b266b8
+      internalID: 6135750339992351273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262e8be4944fc4c41b444dc59ff8e3c0
+      internalID: -277538985322337413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_13
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970a499162798ef4193550f88bd5e75b
+      internalID: 3524916245032004021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea74dc3f97c81149ab6ec082dc28ef2
+      internalID: -5006092298573011814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8169ded44b3f524fb0259ed1e54c56a
+      internalID: -3278273382883537184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_16
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c1404d4e101a744b34d87dd07510b3
+      internalID: -3869964404972198292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_17
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4468df78c6503414b8dee257123f3dbe
+      internalID: -4170597099183541836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_18
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2632465d2afecd641a130551414dbc76
+      internalID: -4234750596662975698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_19
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f270ae3929393b4085af43d8f88fa01
+      internalID: -7287388813795395473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110c3b94951e61746bf008ede14946bb
+      internalID: 2888762710413415126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d41fa8f11885044db9a7c77c9bbaafc
+      internalID: 1210195497156646097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7e0b746417ced41ae63c8d7b832b26
+      internalID: 5632728358920518037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_23
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b9cb19c2b1e744e92507d92358cf1c
+      internalID: -2294796068641812271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_24
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec02108f7ac1e8148a541142222a585f
+      internalID: -2880086957221304788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_25
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858d6e7320e61804d88b1fc620ddf9a3
+      internalID: -2089288705947605995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_26
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7e1a0452c1f95b40b928936ad4c158c
+      internalID: -6156844140033586133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_27
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57a6a338383e94e4a9c7ba08bca343e4
+      internalID: 2304890735069121059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_28
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 559f83d0204ed8747b8a09c34c4964e0
+      internalID: -8036889333169598942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_29
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8541cb5f22426d645ae95117a9733e37
+      internalID: 3045439512097792796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbba9b7f874405b46aeda00b372c95f0
+      internalID: -8461693433430129216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_31
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70fe63c11ad594b45b193dd8e2cac860
+      internalID: -722663210741453896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_32
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee0da19843d5cf44a9a599df24ff3b3e
+      internalID: 8961147629640911449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_33
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e9d4efc46dba14b914d3e3fe174480
+      internalID: 3600131276242894018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_34
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33962effef2107046b96dd64bdec11d0
+      internalID: -776878017863756697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_35
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8a3f4b471d2ee4e9d6e33807e3f4b1
+      internalID: 8464825522912090090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_36
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdb07e63c44ec74dbfb45f86cf085c2
+      internalID: 6542976513634126933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_37
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21bfdabdb0182584abcf2e3f5c387792
+      internalID: -970820216433874110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_38
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb3c2cde044148545aec3f8cb5221627
+      internalID: 8501980331936075728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_39
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbc36116ab7bb54e86c0bb3cf5b0c77
+      internalID: 7429136408180955331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fb0ca1b8d0c794f849e4b77cd77deb
+      internalID: -4818068336278181442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_41
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6754b1b5dde649845b61428cbae6b49e
+      internalID: -5379439551169172022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_42
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca214f2e01dc5c249803d98028efa8b5
+      internalID: 5662552494019472157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_43
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a23065f2dcdec8b468d7bdfd913eb1ab
+      internalID: 1848369267974836959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_44
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a398f41d407f9994fbfd1539b25c81b9
+      internalID: 4496655337868779984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_45
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86099ed14dba01149a3dc22e0a1aa6d4
+      internalID: -139904599788316617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_46
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 294f51d7f59b0604ea0a77e769b362cd
+      internalID: 5875328656702176447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_47
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e768e3b30d420f43bca3c04fe5d9514
+      internalID: -6631141425123181637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_48
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c8b31b3f043da40906fde1f1008f68
+      internalID: -6125291857773375324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_49
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79d73ab2c3f8ff4ba48e67ab921fa82
+      internalID: -6704523082253747811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4156199473e0ffc41b24e11edfc3b5b5
+      internalID: -3079485063656611694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_51
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a262165f2acf02469f66fbcba958151
+      internalID: -9091473724164513548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_52
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c0bc9d6a886694ba73b15284b4e519
+      internalID: -7673896898368879475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_53
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6069d44275aeb041b673315303a8bd3
+      internalID: -4146606245488835954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_54
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64525dbc08ba28c419fcf145c53410c2
+      internalID: 5522190950733334966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_55
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f662f83f5f1f0a14293f4cd07eccda65
+      internalID: 128190111917419292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_56
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc655a88641d4db4b80f645b6b0b9e93
+      internalID: -3129541744276834503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_57
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db9a42f575cc454e9574b91e54e397d
+      internalID: 7195906744748173181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_58
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2894c1d09b88364d94edb20d9147896
+      internalID: -5068974599934611536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_59
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58e750e17ecf6144a38a9c4c2df0b1e
+      internalID: -9095405670693242850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30fea64a3125f114ab78ed461e11af4c
+      internalID: 7080111069977921508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_61
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a7eaf5d3b3c9849bfda4f353f2ab0d
+      internalID: -4342396010250058635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_62
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e991367261ad60940b8008a604b9bcb7
+      internalID: 3356460993145534701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_63
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1db842566046824ea9dd5446f7406d9
+      internalID: -4268395758564801811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_64
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c5ff0e010135f438828cbfd0c8ac57
+      internalID: -8261025344080446978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_65
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d45704416921e64eb033f3416e26a50
+      internalID: 7936937288694913591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_66
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94055ae411a50b6488af22e62a15346e
+      internalID: -8028961894574286110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_67
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edfc34dc1a7762d498a6821d813ddfc5
+      internalID: 5756527191616228066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_68
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36436bc09491a6141bbef04c7136bc31
+      internalID: 8479627352663242430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_FX_69
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44ae526eb894a1449b98afa83ecb63c5
+      internalID: 737773380590471571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6c04ec1834615f45aafc37d30655be5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_Groggy_FX_0: 3116397517840478071
+      Maou_Groggy_FX_1: 6064414687276590503
+      Maou_Groggy_FX_10: 3277223252542643795
+      Maou_Groggy_FX_11: 6135750339992351273
+      Maou_Groggy_FX_12: -277538985322337413
+      Maou_Groggy_FX_13: 3524916245032004021
+      Maou_Groggy_FX_14: -5006092298573011814
+      Maou_Groggy_FX_15: -3278273382883537184
+      Maou_Groggy_FX_16: -3869964404972198292
+      Maou_Groggy_FX_17: -4170597099183541836
+      Maou_Groggy_FX_18: -4234750596662975698
+      Maou_Groggy_FX_19: -7287388813795395473
+      Maou_Groggy_FX_2: -4447038696386502567
+      Maou_Groggy_FX_20: 2888762710413415126
+      Maou_Groggy_FX_21: 1210195497156646097
+      Maou_Groggy_FX_22: 5632728358920518037
+      Maou_Groggy_FX_23: -2294796068641812271
+      Maou_Groggy_FX_24: -2880086957221304788
+      Maou_Groggy_FX_25: -2089288705947605995
+      Maou_Groggy_FX_26: -6156844140033586133
+      Maou_Groggy_FX_27: 2304890735069121059
+      Maou_Groggy_FX_28: -8036889333169598942
+      Maou_Groggy_FX_29: 3045439512097792796
+      Maou_Groggy_FX_3: -3101982230959396300
+      Maou_Groggy_FX_30: -8461693433430129216
+      Maou_Groggy_FX_31: -722663210741453896
+      Maou_Groggy_FX_32: 8961147629640911449
+      Maou_Groggy_FX_33: 3600131276242894018
+      Maou_Groggy_FX_34: -776878017863756697
+      Maou_Groggy_FX_35: 8464825522912090090
+      Maou_Groggy_FX_36: 6542976513634126933
+      Maou_Groggy_FX_37: -970820216433874110
+      Maou_Groggy_FX_38: 8501980331936075728
+      Maou_Groggy_FX_39: 7429136408180955331
+      Maou_Groggy_FX_4: 4336018187822021114
+      Maou_Groggy_FX_40: -4818068336278181442
+      Maou_Groggy_FX_41: -5379439551169172022
+      Maou_Groggy_FX_42: 5662552494019472157
+      Maou_Groggy_FX_43: 1848369267974836959
+      Maou_Groggy_FX_44: 4496655337868779984
+      Maou_Groggy_FX_45: -139904599788316617
+      Maou_Groggy_FX_46: 5875328656702176447
+      Maou_Groggy_FX_47: -6631141425123181637
+      Maou_Groggy_FX_48: -6125291857773375324
+      Maou_Groggy_FX_49: -6704523082253747811
+      Maou_Groggy_FX_5: 6937234051421966609
+      Maou_Groggy_FX_50: -3079485063656611694
+      Maou_Groggy_FX_51: -9091473724164513548
+      Maou_Groggy_FX_52: -7673896898368879475
+      Maou_Groggy_FX_53: -4146606245488835954
+      Maou_Groggy_FX_54: 5522190950733334966
+      Maou_Groggy_FX_55: 128190111917419292
+      Maou_Groggy_FX_56: -3129541744276834503
+      Maou_Groggy_FX_57: 7195906744748173181
+      Maou_Groggy_FX_58: -5068974599934611536
+      Maou_Groggy_FX_59: -9095405670693242850
+      Maou_Groggy_FX_6: 173596546645129911
+      Maou_Groggy_FX_60: 7080111069977921508
+      Maou_Groggy_FX_61: -4342396010250058635
+      Maou_Groggy_FX_62: 3356460993145534701
+      Maou_Groggy_FX_63: -4268395758564801811
+      Maou_Groggy_FX_64: -8261025344080446978
+      Maou_Groggy_FX_65: 7936937288694913591
+      Maou_Groggy_FX_66: -8028961894574286110
+      Maou_Groggy_FX_67: 5756527191616228066
+      Maou_Groggy_FX_68: 8479627352663242430
+      Maou_Groggy_FX_69: 737773380590471571
+      Maou_Groggy_FX_7: 9117737354689534905
+      Maou_Groggy_FX_8: 7969410028016291276
+      Maou_Groggy_FX_9: -5304743892510000332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

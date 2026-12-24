@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: b4f708c260f1dd24186d47a21f6f71d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8606082609976211366
+    second: Maou_GroundSlam_Cast_0
+  - first:
+      213: -1289637792486505303
+    second: Maou_GroundSlam_Cast_1
+  - first:
+      213: 7068389815144551054
+    second: Maou_GroundSlam_Cast_2
+  - first:
+      213: -2479888989850517046
+    second: Maou_GroundSlam_Cast_3
+  - first:
+      213: 4189202333002714150
+    second: Maou_GroundSlam_Cast_4
+  - first:
+      213: 2367322833410985043
+    second: Maou_GroundSlam_Cast_5
+  - first:
+      213: 6745575848764087466
+    second: Maou_GroundSlam_Cast_6
+  - first:
+      213: 6174117136348549317
+    second: Maou_GroundSlam_Cast_7
+  - first:
+      213: 5321807891866525572
+    second: Maou_GroundSlam_Cast_8
+  - first:
+      213: 995221823144817116
+    second: Maou_GroundSlam_Cast_9
+  - first:
+      213: 7540362790713867839
+    second: Maou_GroundSlam_Cast_10
+  - first:
+      213: 7874095426365247661
+    second: Maou_GroundSlam_Cast_11
+  - first:
+      213: 1301343398639826523
+    second: Maou_GroundSlam_Cast_12
+  - first:
+      213: -121282290623712105
+    second: Maou_GroundSlam_Cast_13
+  - first:
+      213: -8979592198255396165
+    second: Maou_GroundSlam_Cast_14
+  - first:
+      213: 1528915248483000089
+    second: Maou_GroundSlam_Cast_15
+  - first:
+      213: 3777325615381976379
+    second: Maou_GroundSlam_Cast_16
+  - first:
+      213: -7172407476241298505
+    second: Maou_GroundSlam_Cast_17
+  - first:
+      213: -2996125484314723990
+    second: Maou_GroundSlam_Cast_18
+  - first:
+      213: 6822709538342558326
+    second: Maou_GroundSlam_Cast_19
+  - first:
+      213: 6633097454828440397
+    second: Maou_GroundSlam_Cast_20
+  - first:
+      213: -3392893783783408935
+    second: Maou_GroundSlam_Cast_21
+  - first:
+      213: 5046426470285097000
+    second: Maou_GroundSlam_Cast_22
+  - first:
+      213: -1606867785007720246
+    second: Maou_GroundSlam_Cast_23
+  - first:
+      213: -1047515019681212605
+    second: Maou_GroundSlam_Cast_24
+  - first:
+      213: 538877647981494626
+    second: Maou_GroundSlam_Cast_25
+  - first:
+      213: -3348636243913636746
+    second: Maou_GroundSlam_Cast_26
+  - first:
+      213: -3538292100414387807
+    second: Maou_GroundSlam_Cast_27
+  - first:
+      213: -2135160782169818697
+    second: Maou_GroundSlam_Cast_28
+  - first:
+      213: 5122966435220801191
+    second: Maou_GroundSlam_Cast_29
+  - first:
+      213: -6611584397594329739
+    second: Maou_GroundSlam_Cast_30
+  - first:
+      213: 6538896751130469069
+    second: Maou_GroundSlam_Cast_31
+  - first:
+      213: -926100039199020778
+    second: Maou_GroundSlam_Cast_32
+  - first:
+      213: 1931869253091536560
+    second: Maou_GroundSlam_Cast_33
+  - first:
+      213: -4598080544277916642
+    second: Maou_GroundSlam_Cast_34
+  - first:
+      213: 6426533570996468915
+    second: Maou_GroundSlam_Cast_35
+  - first:
+      213: -3310127870154450935
+    second: Maou_GroundSlam_Cast_36
+  - first:
+      213: -3161186300263335704
+    second: Maou_GroundSlam_Cast_37
+  - first:
+      213: 8053482846531279941
+    second: Maou_GroundSlam_Cast_38
+  - first:
+      213: 8974414919214946821
+    second: Maou_GroundSlam_Cast_39
+  - first:
+      213: -1733950530025187714
+    second: Maou_GroundSlam_Cast_40
+  - first:
+      213: 2350464989327265028
+    second: Maou_GroundSlam_Cast_41
+  - first:
+      213: -2826026848556680224
+    second: Maou_GroundSlam_Cast_42
+  - first:
+      213: -8702934201217569009
+    second: Maou_GroundSlam_Cast_43
+  - first:
+      213: 464079478224939892
+    second: Maou_GroundSlam_Cast_44
+  - first:
+      213: -7750920243589891972
+    second: Maou_GroundSlam_Cast_45
+  - first:
+      213: 6399832189351145865
+    second: Maou_GroundSlam_Cast_46
+  - first:
+      213: -8698110908002589458
+    second: Maou_GroundSlam_Cast_47
+  - first:
+      213: -3387426696644478969
+    second: Maou_GroundSlam_Cast_48
+  - first:
+      213: 5591090999757231758
+    second: Maou_GroundSlam_Cast_49
+  - first:
+      213: -4546791927549217500
+    second: Maou_GroundSlam_Cast_50
+  - first:
+      213: 8060217510873343657
+    second: Maou_GroundSlam_Cast_51
+  - first:
+      213: 8255220153645827178
+    second: Maou_GroundSlam_Cast_52
+  - first:
+      213: -3057606973207770466
+    second: Maou_GroundSlam_Cast_53
+  - first:
+      213: 2362881636136243894
+    second: Maou_GroundSlam_Cast_54
+  - first:
+      213: 1640216158572958620
+    second: Maou_GroundSlam_Cast_55
+  - first:
+      213: 7560130899422650339
+    second: Maou_GroundSlam_Cast_56
+  - first:
+      213: 2796528381357384835
+    second: Maou_GroundSlam_Cast_57
+  - first:
+      213: 3046985495213924714
+    second: Maou_GroundSlam_Cast_58
+  - first:
+      213: -6038944350751315048
+    second: Maou_GroundSlam_Cast_59
+  - first:
+      213: 7997543602415068755
+    second: Maou_GroundSlam_Cast_60
+  - first:
+      213: -2207693454156968118
+    second: Maou_GroundSlam_Cast_61
+  - first:
+      213: 5523613721239439898
+    second: Maou_GroundSlam_Cast_62
+  - first:
+      213: -85247031415689732
+    second: Maou_GroundSlam_Cast_63
+  - first:
+      213: 2704718350876445321
+    second: Maou_GroundSlam_Cast_64
+  - first:
+      213: -2712169124840575020
+    second: Maou_GroundSlam_Cast_65
+  - first:
+      213: -6579264084049186002
+    second: Maou_GroundSlam_Cast_66
+  - first:
+      213: -6408622117517322233
+    second: Maou_GroundSlam_Cast_67
+  - first:
+      213: -3507628332288189553
+    second: Maou_GroundSlam_Cast_68
+  - first:
+      213: 4679794004424939746
+    second: Maou_GroundSlam_Cast_69
+  - first:
+      213: 4235653785203521028
+    second: Maou_GroundSlam_Cast_70
+  - first:
+      213: -8456356048774089623
+    second: Maou_GroundSlam_Cast_71
+  - first:
+      213: 8266737912647340068
+    second: Maou_GroundSlam_Cast_72
+  - first:
+      213: -3166737133400096395
+    second: Maou_GroundSlam_Cast_73
+  - first:
+      213: 5630968675421220420
+    second: Maou_GroundSlam_Cast_74
+  - first:
+      213: 4437259960584463985
+    second: Maou_GroundSlam_Cast_75
+  - first:
+      213: 4662520747928490878
+    second: Maou_GroundSlam_Cast_76
+  - first:
+      213: 6414876318408384711
+    second: Maou_GroundSlam_Cast_77
+  - first:
+      213: 1198274161983705926
+    second: Maou_GroundSlam_Cast_78
+  - first:
+      213: 282060042222955104
+    second: Maou_GroundSlam_Cast_79
+  - first:
+      213: -7083279301940474037
+    second: Maou_GroundSlam_Cast_80
+  - first:
+      213: 4379369826050187896
+    second: Maou_GroundSlam_Cast_81
+  - first:
+      213: -1860778120572373539
+    second: Maou_GroundSlam_Cast_82
+  - first:
+      213: -7365003411199939857
+    second: Maou_GroundSlam_Cast_83
+  - first:
+      213: 972068941468457911
+    second: Maou_GroundSlam_Cast_84
+  - first:
+      213: 3438021190023050113
+    second: Maou_GroundSlam_Cast_85
+  - first:
+      213: -4764557614418241576
+    second: Maou_GroundSlam_Cast_86
+  - first:
+      213: -173557755464591734
+    second: Maou_GroundSlam_Cast_87
+  - first:
+      213: 945506336917909080
+    second: Maou_GroundSlam_Cast_88
+  - first:
+      213: -205734841437481152
+    second: Maou_GroundSlam_Cast_89
+  - first:
+      213: 6195130990266587322
+    second: Maou_GroundSlam_Cast_90
+  - first:
+      213: 6944128072458138692
+    second: Maou_GroundSlam_Cast_91
+  - first:
+      213: -4519396289429490046
+    second: Maou_GroundSlam_Cast_92
+  - first:
+      213: 6953156325478008048
+    second: Maou_GroundSlam_Cast_93
+  - first:
+      213: 9117004451973744726
+    second: Maou_GroundSlam_Cast_94
+  - first:
+      213: -6456500416008226921
+    second: Maou_GroundSlam_Cast_95
+  - first:
+      213: -6554896769341065194
+    second: Maou_GroundSlam_Cast_96
+  - first:
+      213: 613377705145922824
+    second: Maou_GroundSlam_Cast_97
+  - first:
+      213: 7303945966460724254
+    second: Maou_GroundSlam_Cast_98
+  - first:
+      213: -2038672969439299527
+    second: Maou_GroundSlam_Cast_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c47d8f64bc408414bb22600c00de5727
+      internalID: 8606082609976211366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aacd8017715b6840b67ac55a1c3e4df
+      internalID: -1289637792486505303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ff185d1aa34614f9af4f834171d026
+      internalID: 7068389815144551054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea066bdbedf9c564e86556740a8edf52
+      internalID: -2479888989850517046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d292cedcdbf9c2e41a8fabb91281de00
+      internalID: 4189202333002714150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86b0294e3dc8b94ca6f453ce18df4b6
+      internalID: 2367322833410985043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e23a5016a48c824ea1c58d557a3c3d9
+      internalID: 6745575848764087466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 485919dfce79c33468a8d901c0313694
+      internalID: 6174117136348549317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_8
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87ba7a418d648514baa3025d5934ad80
+      internalID: 5321807891866525572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_9
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c3a3b55a91baf43ac6fa10f10529c7
+      internalID: 995221823144817116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c80ba77460d15184b97384e0cfa413e7
+      internalID: 7540362790713867839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea8a6b02f7da22e42881c70aa7d1708f
+      internalID: 7874095426365247661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a051d794df1a7d64cb009c7976d024f3
+      internalID: 1301343398639826523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36bb38b4f35c1914ba0858cd86ab4361
+      internalID: -121282290623712105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c04cc8b41cf394695f19db213a96a6
+      internalID: -8979592198255396165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_15
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea30c3bc4455414c959072324129f11
+      internalID: 1528915248483000089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_16
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1856b0129e18fef4cb531d2e6c6d2cd9
+      internalID: 3777325615381976379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_17
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cee80e7d9c5184dab83c94512a7df9
+      internalID: -7172407476241298505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_18
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7bbb608a9255934aae67ddd2da64dc0
+      internalID: -2996125484314723990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_19
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2048
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0911a76d254b9d44781e65fb5b9bb04c
+      internalID: 6822709538342558326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2946d0a23d9a44c4188feba6b60c6dcc
+      internalID: 6633097454828440397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483d28758a2607b4f948bb55f8ccbfa4
+      internalID: -3392893783783408935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 159d613a024916a4b902ae2322336325
+      internalID: 5046426470285097000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 493c585eb20f75a4f8bd0f43a7192a81
+      internalID: -1606867785007720246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3435ae9166711204db9f670c434b0058
+      internalID: -1047515019681212605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_25
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db438449a03f3e144a1a6cc4a7ba3bb4
+      internalID: 538877647981494626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_26
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 639fbd61d18ec95488be375f38e56246
+      internalID: -3348636243913636746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_27
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae2a5d5fde72c8642b085e2f422f14a8
+      internalID: -3538292100414387807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_28
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bffa7d27b9add754ab3af409bec250e6
+      internalID: -2135160782169818697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_29
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1792
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d5bc759f2e79a46ad450875c0041a3
+      internalID: 5122966435220801191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c349acc0f889eb646a4894bd5962dcb4
+      internalID: -6611584397594329739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_31
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9adbdbf55e784845963a41b121a0fb9
+      internalID: 6538896751130469069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_32
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e565cb785914f154390f6d1d26037b42
+      internalID: -926100039199020778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_33
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3bd61bfa384f7840a6e3a659ee8ce1d
+      internalID: 1931869253091536560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_34
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb1f9e7459ca2544b93f4bb06b870d2
+      internalID: -4598080544277916642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_35
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98bc150a2731e6b4a81afce833b7981d
+      internalID: 6426533570996468915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_36
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad2b580e74db74e468c8e919cee717ba
+      internalID: -3310127870154450935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_37
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1670b2d9ec560c2408de09fe7aca7167
+      internalID: -3161186300263335704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_38
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb16c0928c2ba4f4192c6fc25a3f5184
+      internalID: 8053482846531279941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_39
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc53c590b2cc6fc49bed88f75d2347cf
+      internalID: 8974414919214946821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d88078a10a60df4bb3f088d8cbe0eeb
+      internalID: -1733950530025187714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 530683a28b93f814190e243be4588bd7
+      internalID: 2350464989327265028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_42
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8f295eb2b7eff4989785ce89caba4a
+      internalID: -2826026848556680224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_43
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11dc86c1ac2d6cb4b9d425f6cd09fe49
+      internalID: -8702934201217569009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_44
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bdeacd0138ea4b4bbbe87ca06cadd49
+      internalID: 464079478224939892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_45
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e08866f41c438244eba08e822c30c1e3
+      internalID: -7750920243589891972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_46
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07a3f0130c9913549b5d4c828d1cfa75
+      internalID: 6399832189351145865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_47
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a338adedc616d4583b6bf6b7b6ce7d
+      internalID: -8698110908002589458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_48
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0fb12d3857aa64bb875e2dbe823d85
+      internalID: -3387426696644478969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_49
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4875c1e174d762f428104b9b2375bdb5
+      internalID: 5591090999757231758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d7187a36e4505040aa077dc6d0cd62a
+      internalID: -4546791927549217500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_51
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b75ff3b4b7e6b4cb7b35dde0aa7274
+      internalID: 8060217510873343657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_52
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f590ec821e989e4787e4c9326580b96
+      internalID: 8255220153645827178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_53
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95707a60019025340a4766a36f3262cc
+      internalID: -3057606973207770466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_54
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46015c191ef53d14e8e131a90e4f88f9
+      internalID: 2362881636136243894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_55
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8aaf0e0af814f74b8b8d6ce599ed118
+      internalID: 1640216158572958620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_56
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db1cf6533801f5143a1d92f3768454a9
+      internalID: 7560130899422650339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_57
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d65809296bba24d8c26d05e6c6e836
+      internalID: 2796528381357384835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_58
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1290d3ab6a49db64c961c7563ae2968f
+      internalID: 3046985495213924714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_59
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98de4947625247441a9eda015f2617d3
+      internalID: -6038944350751315048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9dd2d300fb105041b7f837ad5c209cd
+      internalID: 7997543602415068755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_61
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ccca1f70d0dc4458a96d40727bdebe
+      internalID: -2207693454156968118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_62
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655a38a9185818c468ea3f03f00f8a2e
+      internalID: 5523613721239439898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_63
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4290005dd2ab4b243bb742d2736133a2
+      internalID: -85247031415689732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_64
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65766cad1c278ef478911950e20ff3ef
+      internalID: 2704718350876445321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_65
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7507d069713afc24293712ad5dc66ec7
+      internalID: -2712169124840575020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_66
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f6e70bc141aa1438c56a8734606137
+      internalID: -6579264084049186002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_67
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5476fbeb0f8ec2a4294c1b4840628de1
+      internalID: -6408622117517322233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_68
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c38dfea5e0590d41ac42b6181feb7ad
+      internalID: -3507628332288189553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_69
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 123e742b94efe0041adcb1c6eb0354b0
+      internalID: 4679794004424939746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e71ba8aa5a6c445bade2901f6792c3
+      internalID: 4235653785203521028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_71
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f04230e50b06e64ebaba42f5158cfa6
+      internalID: -8456356048774089623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_72
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7640baf66681cc4cb60f89f4228ac9b
+      internalID: 8266737912647340068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_73
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33cb27a03f05e0243b76761f7f553693
+      internalID: -3166737133400096395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_74
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38de32a31f9ca594896188a3eb9933eb
+      internalID: 5630968675421220420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_75
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554e994517378a844846681e703769e6
+      internalID: 4437259960584463985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_76
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3409e91ac7ed0049a95339167859c14
+      internalID: 4662520747928490878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_77
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3fef5eb85f6a44cb7aeec5df8dadad
+      internalID: 6414876318408384711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_78
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7222c93e4546e174f9491bd7ebd00744
+      internalID: 1198274161983705926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_79
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5692c69f8b9fee9428a8d0ba3ebd9ed8
+      internalID: 282060042222955104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dc54c9c22404614eb7bbcbf2bb27518
+      internalID: -7083279301940474037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_81
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 096fc609f39197d4fa7c5031bd6c6932
+      internalID: 4379369826050187896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_82
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b87ec80dc19da439a21fcee965725b
+      internalID: -1860778120572373539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_83
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca4c6d7a7763f14daac04ce123c5b00
+      internalID: -7365003411199939857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_84
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168a1ab33a6a95545a1c20034bf8d58b
+      internalID: 972068941468457911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_85
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14bfd08c3a64d244e9c77773288b224e
+      internalID: 3438021190023050113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_86
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 342f1bb11d9c63b44babcd1ddd7c1534
+      internalID: -4764557614418241576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_87
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b014e989e92f48447b07ad66f4cd337e
+      internalID: -173557755464591734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_88
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8773268c2c5c87146952c43452c98363
+      internalID: 945506336917909080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_89
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c142bc649d7fc3e4bbe45fb9e741deba
+      internalID: -205734841437481152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57916bd055165e140b6104cb7dd6936b
+      internalID: 6195130990266587322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_91
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbd8af17bc8bb86419056b4fd33a8982
+      internalID: 6944128072458138692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_92
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b31ff9b873d88a4b8ee2c9c1c58e613
+      internalID: -4519396289429490046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_93
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f043cb5c641724d43a1162b98e823ba8
+      internalID: 6953156325478008048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_94
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3151d584ceffe3a48b4e4d6223c58037
+      internalID: 9117004451973744726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_95
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4396db823c91f48b91dce990f5c6b5
+      internalID: -6456500416008226921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_96
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c28b9fdf290f5f48a800a32f1fba193
+      internalID: -6554896769341065194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_97
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c7f77832c4c53458de8f196ad11743
+      internalID: 613377705145922824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_98
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8606a14d0feb4c449a7b541aaa522e62
+      internalID: 7303945966460724254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Cast_99
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20117188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77ca6e0f0e7386b42842379928c27521
+      internalID: -2038672969439299527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 496de5afab6335c43861e736d28fe002
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_GroundSlam_Cast_0: 8606082609976211366
+      Maou_GroundSlam_Cast_1: -1289637792486505303
+      Maou_GroundSlam_Cast_10: 7540362790713867839
+      Maou_GroundSlam_Cast_11: 7874095426365247661
+      Maou_GroundSlam_Cast_12: 1301343398639826523
+      Maou_GroundSlam_Cast_13: -121282290623712105
+      Maou_GroundSlam_Cast_14: -8979592198255396165
+      Maou_GroundSlam_Cast_15: 1528915248483000089
+      Maou_GroundSlam_Cast_16: 3777325615381976379
+      Maou_GroundSlam_Cast_17: -7172407476241298505
+      Maou_GroundSlam_Cast_18: -2996125484314723990
+      Maou_GroundSlam_Cast_19: 6822709538342558326
+      Maou_GroundSlam_Cast_2: 7068389815144551054
+      Maou_GroundSlam_Cast_20: 6633097454828440397
+      Maou_GroundSlam_Cast_21: -3392893783783408935
+      Maou_GroundSlam_Cast_22: 5046426470285097000
+      Maou_GroundSlam_Cast_23: -1606867785007720246
+      Maou_GroundSlam_Cast_24: -1047515019681212605
+      Maou_GroundSlam_Cast_25: 538877647981494626
+      Maou_GroundSlam_Cast_26: -3348636243913636746
+      Maou_GroundSlam_Cast_27: -3538292100414387807
+      Maou_GroundSlam_Cast_28: -2135160782169818697
+      Maou_GroundSlam_Cast_29: 5122966435220801191
+      Maou_GroundSlam_Cast_3: -2479888989850517046
+      Maou_GroundSlam_Cast_30: -6611584397594329739
+      Maou_GroundSlam_Cast_31: 6538896751130469069
+      Maou_GroundSlam_Cast_32: -926100039199020778
+      Maou_GroundSlam_Cast_33: 1931869253091536560
+      Maou_GroundSlam_Cast_34: -4598080544277916642
+      Maou_GroundSlam_Cast_35: 6426533570996468915
+      Maou_GroundSlam_Cast_36: -3310127870154450935
+      Maou_GroundSlam_Cast_37: -3161186300263335704
+      Maou_GroundSlam_Cast_38: 8053482846531279941
+      Maou_GroundSlam_Cast_39: 8974414919214946821
+      Maou_GroundSlam_Cast_4: 4189202333002714150
+      Maou_GroundSlam_Cast_40: -1733950530025187714
+      Maou_GroundSlam_Cast_41: 2350464989327265028
+      Maou_GroundSlam_Cast_42: -2826026848556680224
+      Maou_GroundSlam_Cast_43: -8702934201217569009
+      Maou_GroundSlam_Cast_44: 464079478224939892
+      Maou_GroundSlam_Cast_45: -7750920243589891972
+      Maou_GroundSlam_Cast_46: 6399832189351145865
+      Maou_GroundSlam_Cast_47: -8698110908002589458
+      Maou_GroundSlam_Cast_48: -3387426696644478969
+      Maou_GroundSlam_Cast_49: 5591090999757231758
+      Maou_GroundSlam_Cast_5: 2367322833410985043
+      Maou_GroundSlam_Cast_50: -4546791927549217500
+      Maou_GroundSlam_Cast_51: 8060217510873343657
+      Maou_GroundSlam_Cast_52: 8255220153645827178
+      Maou_GroundSlam_Cast_53: -3057606973207770466
+      Maou_GroundSlam_Cast_54: 2362881636136243894
+      Maou_GroundSlam_Cast_55: 1640216158572958620
+      Maou_GroundSlam_Cast_56: 7560130899422650339
+      Maou_GroundSlam_Cast_57: 2796528381357384835
+      Maou_GroundSlam_Cast_58: 3046985495213924714
+      Maou_GroundSlam_Cast_59: -6038944350751315048
+      Maou_GroundSlam_Cast_6: 6745575848764087466
+      Maou_GroundSlam_Cast_60: 7997543602415068755
+      Maou_GroundSlam_Cast_61: -2207693454156968118
+      Maou_GroundSlam_Cast_62: 5523613721239439898
+      Maou_GroundSlam_Cast_63: -85247031415689732
+      Maou_GroundSlam_Cast_64: 2704718350876445321
+      Maou_GroundSlam_Cast_65: -2712169124840575020
+      Maou_GroundSlam_Cast_66: -6579264084049186002
+      Maou_GroundSlam_Cast_67: -6408622117517322233
+      Maou_GroundSlam_Cast_68: -3507628332288189553
+      Maou_GroundSlam_Cast_69: 4679794004424939746
+      Maou_GroundSlam_Cast_7: 6174117136348549317
+      Maou_GroundSlam_Cast_70: 4235653785203521028
+      Maou_GroundSlam_Cast_71: -8456356048774089623
+      Maou_GroundSlam_Cast_72: 8266737912647340068
+      Maou_GroundSlam_Cast_73: -3166737133400096395
+      Maou_GroundSlam_Cast_74: 5630968675421220420
+      Maou_GroundSlam_Cast_75: 4437259960584463985
+      Maou_GroundSlam_Cast_76: 4662520747928490878
+      Maou_GroundSlam_Cast_77: 6414876318408384711
+      Maou_GroundSlam_Cast_78: 1198274161983705926
+      Maou_GroundSlam_Cast_79: 282060042222955104
+      Maou_GroundSlam_Cast_8: 5321807891866525572
+      Maou_GroundSlam_Cast_80: -7083279301940474037
+      Maou_GroundSlam_Cast_81: 4379369826050187896
+      Maou_GroundSlam_Cast_82: -1860778120572373539
+      Maou_GroundSlam_Cast_83: -7365003411199939857
+      Maou_GroundSlam_Cast_84: 972068941468457911
+      Maou_GroundSlam_Cast_85: 3438021190023050113
+      Maou_GroundSlam_Cast_86: -4764557614418241576
+      Maou_GroundSlam_Cast_87: -173557755464591734
+      Maou_GroundSlam_Cast_88: 945506336917909080
+      Maou_GroundSlam_Cast_89: -205734841437481152
+      Maou_GroundSlam_Cast_9: 995221823144817116
+      Maou_GroundSlam_Cast_90: 6195130990266587322
+      Maou_GroundSlam_Cast_91: 6944128072458138692
+      Maou_GroundSlam_Cast_92: -4519396289429490046
+      Maou_GroundSlam_Cast_93: 6953156325478008048
+      Maou_GroundSlam_Cast_94: 9117004451973744726
+      Maou_GroundSlam_Cast_95: -6456500416008226921
+      Maou_GroundSlam_Cast_96: -6554896769341065194
+      Maou_GroundSlam_Cast_97: 613377705145922824
+      Maou_GroundSlam_Cast_98: 7303945966460724254
+      Maou_GroundSlam_Cast_99: -2038672969439299527
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

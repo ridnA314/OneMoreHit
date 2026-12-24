@@ -49,4 +49,13 @@ public enum SfxType
     // 강화 화면에서 대장장이 리벳을 눌렀을 때의 타격음과 목소리
     RivetHit,
     RivetHitVoice,
+
+    // 마왕의 충격파. Charge는 기를 모으는 동안 이어지고, Crack은 그동안 맞을 때마다 난다
+    ShockWaveCharge,
+    ShockWaveCrack,
+    ShockWaveBurst,
+
+    // 마왕의 그로기. 모으던 기가 깨지는 소리와 무릎을 꿇는 소리
+    MawangShatter,
+    MawangKneel,
 }

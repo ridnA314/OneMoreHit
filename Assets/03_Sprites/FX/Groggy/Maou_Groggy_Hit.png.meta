@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: e6fbaddf38bc4f544adb8a05665fbee1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 546211164460785324
+    second: Maou_Groggy_Hit_0
+  - first:
+      213: 660369845327703185
+    second: Maou_Groggy_Hit_1
+  - first:
+      213: -6990629268129077661
+    second: Maou_Groggy_Hit_2
+  - first:
+      213: -2286692676014512247
+    second: Maou_Groggy_Hit_3
+  - first:
+      213: 5222074590081960767
+    second: Maou_Groggy_Hit_4
+  - first:
+      213: -3918138539635879070
+    second: Maou_Groggy_Hit_5
+  - first:
+      213: 8725084410387565303
+    second: Maou_Groggy_Hit_6
+  - first:
+      213: -8451741061680312283
+    second: Maou_Groggy_Hit_7
+  - first:
+      213: 2745927866766526143
+    second: Maou_Groggy_Hit_8
+  - first:
+      213: 2208132380519075525
+    second: Maou_Groggy_Hit_9
+  - first:
+      213: 7937914070094504098
+    second: Maou_Groggy_Hit_10
+  - first:
+      213: 7364360505069085411
+    second: Maou_Groggy_Hit_11
+  - first:
+      213: -2259377872216877845
+    second: Maou_Groggy_Hit_12
+  - first:
+      213: -3763759040845484827
+    second: Maou_Groggy_Hit_13
+  - first:
+      213: -3939088640959767421
+    second: Maou_Groggy_Hit_14
+  - first:
+      213: 8851482810024410550
+    second: Maou_Groggy_Hit_15
+  - first:
+      213: -8046039695898521115
+    second: Maou_Groggy_Hit_16
+  - first:
+      213: 6691432188284493388
+    second: Maou_Groggy_Hit_17
+  - first:
+      213: 2670342830827885237
+    second: Maou_Groggy_Hit_18
+  - first:
+      213: 4214460756994511113
+    second: Maou_Groggy_Hit_19
+  - first:
+      213: -2008867766093050849
+    second: Maou_Groggy_Hit_20
+  - first:
+      213: 226708451512543367
+    second: Maou_Groggy_Hit_21
+  - first:
+      213: 8735390311825666928
+    second: Maou_Groggy_Hit_22
+  - first:
+      213: 3494482718140621565
+    second: Maou_Groggy_Hit_23
+  - first:
+      213: -57297635408310904
+    second: Maou_Groggy_Hit_24
+  - first:
+      213: -4312090897535200528
+    second: Maou_Groggy_Hit_25
+  - first:
+      213: 2938249448110173306
+    second: Maou_Groggy_Hit_26
+  - first:
+      213: 8969252589445418820
+    second: Maou_Groggy_Hit_27
+  - first:
+      213: 7613442931496462888
+    second: Maou_Groggy_Hit_28
+  - first:
+      213: -254868330935417181
+    second: Maou_Groggy_Hit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3527b03e6cb68248813d3b881541601
+      internalID: 546211164460785324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 342d0111dc1c91144ab86cff7afcb937
+      internalID: 660369845327703185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20d80f8ee808f04183332d1857ccc65
+      internalID: -6990629268129077661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a458aeab9a758a4d842a07efccd413a
+      internalID: -2286692676014512247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16d416f4da8d3784d9b056f7976d1d0e
+      internalID: 5222074590081960767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb9b69516ef9324ea28954bf8fe58a0
+      internalID: -3918138539635879070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Groggy_Hit_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048227dfa4c9a71438b7d1e4df4f4833
+      internalID: 8725084410387565303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e774a08f34ae6a40842f7c3ae7f831f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_Groggy_Hit_0: 546211164460785324
+      Maou_Groggy_Hit_1: 660369845327703185
+      Maou_Groggy_Hit_2: -6990629268129077661
+      Maou_Groggy_Hit_3: -2286692676014512247
+      Maou_Groggy_Hit_4: 5222074590081960767
+      Maou_Groggy_Hit_5: -3918138539635879070
+      Maou_Groggy_Hit_6: 8725084410387565303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

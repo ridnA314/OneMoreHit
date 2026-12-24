@@ -1,0 +1,3253 @@
+fileFormatVersion: 2
+guid: cac276fc611a78a4e9888fe0a318b914
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5933436762549797153
+    second: Maou_GroundSlam_Field_0
+  - first:
+      213: 8620436949267951927
+    second: Maou_GroundSlam_Field_1
+  - first:
+      213: -1795639060016228270
+    second: Maou_GroundSlam_Field_2
+  - first:
+      213: 5152016536221490060
+    second: Maou_GroundSlam_Field_3
+  - first:
+      213: -2839655070854318882
+    second: Maou_GroundSlam_Field_4
+  - first:
+      213: 905704953050023477
+    second: Maou_GroundSlam_Field_5
+  - first:
+      213: -2955969052146938447
+    second: Maou_GroundSlam_Field_6
+  - first:
+      213: 3669718208008624395
+    second: Maou_GroundSlam_Field_7
+  - first:
+      213: 3269244333856946456
+    second: Maou_GroundSlam_Field_8
+  - first:
+      213: 802558006544394995
+    second: Maou_GroundSlam_Field_9
+  - first:
+      213: -8592044425472960350
+    second: Maou_GroundSlam_Field_10
+  - first:
+      213: 4705187334192038719
+    second: Maou_GroundSlam_Field_11
+  - first:
+      213: -5126782455391884986
+    second: Maou_GroundSlam_Field_12
+  - first:
+      213: -7044691516790868604
+    second: Maou_GroundSlam_Field_13
+  - first:
+      213: -7699018918364303158
+    second: Maou_GroundSlam_Field_14
+  - first:
+      213: 7160497909768781121
+    second: Maou_GroundSlam_Field_15
+  - first:
+      213: 59056928439614187
+    second: Maou_GroundSlam_Field_16
+  - first:
+      213: 1588293917683870037
+    second: Maou_GroundSlam_Field_17
+  - first:
+      213: -2713456539593003597
+    second: Maou_GroundSlam_Field_18
+  - first:
+      213: -7602045576377099176
+    second: Maou_GroundSlam_Field_19
+  - first:
+      213: -899159320724381567
+    second: Maou_GroundSlam_Field_20
+  - first:
+      213: -294546473808566494
+    second: Maou_GroundSlam_Field_21
+  - first:
+      213: -1013617996917722825
+    second: Maou_GroundSlam_Field_22
+  - first:
+      213: 5062396053193464596
+    second: Maou_GroundSlam_Field_23
+  - first:
+      213: 1294944267794747947
+    second: Maou_GroundSlam_Field_24
+  - first:
+      213: -1348199142584924500
+    second: Maou_GroundSlam_Field_25
+  - first:
+      213: 2493058893978916895
+    second: Maou_GroundSlam_Field_26
+  - first:
+      213: 963696440967398540
+    second: Maou_GroundSlam_Field_27
+  - first:
+      213: 2959163186083805387
+    second: Maou_GroundSlam_Field_28
+  - first:
+      213: 2423046429976386492
+    second: Maou_GroundSlam_Field_29
+  - first:
+      213: 794471340029034486
+    second: Maou_GroundSlam_Field_30
+  - first:
+      213: 5348124290087446747
+    second: Maou_GroundSlam_Field_31
+  - first:
+      213: 843229665283674043
+    second: Maou_GroundSlam_Field_32
+  - first:
+      213: -3430702761569913689
+    second: Maou_GroundSlam_Field_33
+  - first:
+      213: -7900729132640219984
+    second: Maou_GroundSlam_Field_34
+  - first:
+      213: -4092777449754227427
+    second: Maou_GroundSlam_Field_35
+  - first:
+      213: -2450024009040760802
+    second: Maou_GroundSlam_Field_36
+  - first:
+      213: 6619297040674613612
+    second: Maou_GroundSlam_Field_37
+  - first:
+      213: -885008762458526659
+    second: Maou_GroundSlam_Field_38
+  - first:
+      213: 95116938022318632
+    second: Maou_GroundSlam_Field_39
+  - first:
+      213: -7534230515775650258
+    second: Maou_GroundSlam_Field_40
+  - first:
+      213: -4275391803302996596
+    second: Maou_GroundSlam_Field_41
+  - first:
+      213: 8204700274058842302
+    second: Maou_GroundSlam_Field_42
+  - first:
+      213: -2472956712388716478
+    second: Maou_GroundSlam_Field_43
+  - first:
+      213: 5318344817505342684
+    second: Maou_GroundSlam_Field_44
+  - first:
+      213: -5337671774115842193
+    second: Maou_GroundSlam_Field_45
+  - first:
+      213: 3923770012577927331
+    second: Maou_GroundSlam_Field_46
+  - first:
+      213: 6620312039506352471
+    second: Maou_GroundSlam_Field_47
+  - first:
+      213: -8849821541162889848
+    second: Maou_GroundSlam_Field_48
+  - first:
+      213: -9214540822390586349
+    second: Maou_GroundSlam_Field_49
+  - first:
+      213: 6957117325209296633
+    second: Maou_GroundSlam_Field_50
+  - first:
+      213: 6293236494460443122
+    second: Maou_GroundSlam_Field_51
+  - first:
+      213: -6324931905329247848
+    second: Maou_GroundSlam_Field_52
+  - first:
+      213: -4337909686816788869
+    second: Maou_GroundSlam_Field_53
+  - first:
+      213: 7616630218406829759
+    second: Maou_GroundSlam_Field_54
+  - first:
+      213: 8248060182541323849
+    second: Maou_GroundSlam_Field_55
+  - first:
+      213: 3579742613283211785
+    second: Maou_GroundSlam_Field_56
+  - first:
+      213: 5744359892232895202
+    second: Maou_GroundSlam_Field_57
+  - first:
+      213: 1620708093153261967
+    second: Maou_GroundSlam_Field_58
+  - first:
+      213: 529119561803137053
+    second: Maou_GroundSlam_Field_59
+  - first:
+      213: -3886591420714644854
+    second: Maou_GroundSlam_Field_60
+  - first:
+      213: 4916595356006602102
+    second: Maou_GroundSlam_Field_61
+  - first:
+      213: -7841157585151758973
+    second: Maou_GroundSlam_Field_62
+  - first:
+      213: -7377856568878640800
+    second: Maou_GroundSlam_Field_63
+  - first:
+      213: 9138385514006234971
+    second: Maou_GroundSlam_Field_64
+  - first:
+      213: -5957206045536405876
+    second: Maou_GroundSlam_Field_65
+  - first:
+      213: -8598835957193575016
+    second: Maou_GroundSlam_Field_66
+  - first:
+      213: 118156967594442248
+    second: Maou_GroundSlam_Field_67
+  - first:
+      213: 2237863418010580496
+    second: Maou_GroundSlam_Field_68
+  - first:
+      213: 6384085186653204980
+    second: Maou_GroundSlam_Field_69
+  - first:
+      213: 2938473255468359838
+    second: Maou_GroundSlam_Field_70
+  - first:
+      213: -2611276883590115767
+    second: Maou_GroundSlam_Field_71
+  - first:
+      213: 6747484659944723022
+    second: Maou_GroundSlam_Field_72
+  - first:
+      213: -4706460932932595041
+    second: Maou_GroundSlam_Field_73
+  - first:
+      213: -3506364185890743350
+    second: Maou_GroundSlam_Field_74
+  - first:
+      213: -1217978486711474654
+    second: Maou_GroundSlam_Field_75
+  - first:
+      213: 8422259982212053376
+    second: Maou_GroundSlam_Field_76
+  - first:
+      213: -678986249303968259
+    second: Maou_GroundSlam_Field_77
+  - first:
+      213: -5338636378377577668
+    second: Maou_GroundSlam_Field_78
+  - first:
+      213: 4890664642901971147
+    second: Maou_GroundSlam_Field_79
+  - first:
+      213: -5693261883396600406
+    second: Maou_GroundSlam_Field_80
+  - first:
+      213: -7219939580277127373
+    second: Maou_GroundSlam_Field_81
+  - first:
+      213: -5424669622308338733
+    second: Maou_GroundSlam_Field_82
+  - first:
+      213: 780031957326367338
+    second: Maou_GroundSlam_Field_83
+  - first:
+      213: -2285175162933143387
+    second: Maou_GroundSlam_Field_84
+  - first:
+      213: 2455910537108006168
+    second: Maou_GroundSlam_Field_85
+  - first:
+      213: -1373463559739540563
+    second: Maou_GroundSlam_Field_86
+  - first:
+      213: -3159675117478855244
+    second: Maou_GroundSlam_Field_87
+  - first:
+      213: -9012531441250847352
+    second: Maou_GroundSlam_Field_88
+  - first:
+      213: 3493237393029962230
+    second: Maou_GroundSlam_Field_89
+  - first:
+      213: -1886970421890141796
+    second: Maou_GroundSlam_Field_90
+  - first:
+      213: -7716092274060339762
+    second: Maou_GroundSlam_Field_91
+  - first:
+      213: -3728437454754385717
+    second: Maou_GroundSlam_Field_92
+  - first:
+      213: 2946868241594470437
+    second: Maou_GroundSlam_Field_93
+  - first:
+      213: 7739304086342984139
+    second: Maou_GroundSlam_Field_94
+  - first:
+      213: 4110448850120186391
+    second: Maou_GroundSlam_Field_95
+  - first:
+      213: 992890474819388944
+    second: Maou_GroundSlam_Field_96
+  - first:
+      213: -8931905459676151341
+    second: Maou_GroundSlam_Field_97
+  - first:
+      213: 2083656132531202721
+    second: Maou_GroundSlam_Field_98
+  - first:
+      213: -1892245974040095630
+    second: Maou_GroundSlam_Field_99
+  - first:
+      213: 281614712583804234
+    second: Maou_GroundSlam_Field_100
+  - first:
+      213: 6947948973032140991
+    second: Maou_GroundSlam_Field_101
+  - first:
+      213: -463195553733896649
+    second: Maou_GroundSlam_Field_102
+  - first:
+      213: 8170125097291180229
+    second: Maou_GroundSlam_Field_103
+  - first:
+      213: 9042939463025575548
+    second: Maou_GroundSlam_Field_104
+  - first:
+      213: -8421269821861129720
+    second: Maou_GroundSlam_Field_105
+  - first:
+      213: 6568941000747389219
+    second: Maou_GroundSlam_Field_106
+  - first:
+      213: 4038130313191421984
+    second: Maou_GroundSlam_Field_107
+  - first:
+      213: 4839322539568404842
+    second: Maou_GroundSlam_Field_108
+  - first:
+      213: -2746335171718495333
+    second: Maou_GroundSlam_Field_109
+  - first:
+      213: 3220807325734073876
+    second: Maou_GroundSlam_Field_110
+  - first:
+      213: 3567104123972775644
+    second: Maou_GroundSlam_Field_111
+  - first:
+      213: -5705564185045977208
+    second: Maou_GroundSlam_Field_112
+  - first:
+      213: 1881667051820756800
+    second: Maou_GroundSlam_Field_113
+  - first:
+      213: 3194240164982074241
+    second: Maou_GroundSlam_Field_114
+  - first:
+      213: 2965690668833363777
+    second: Maou_GroundSlam_Field_115
+  - first:
+      213: -3122470848313149101
+    second: Maou_GroundSlam_Field_116
+  - first:
+      213: 4000535475524663064
+    second: Maou_GroundSlam_Field_117
+  - first:
+      213: -6110301141264786133
+    second: Maou_GroundSlam_Field_118
+  - first:
+      213: 8200830338534495783
+    second: Maou_GroundSlam_Field_119
+  - first:
+      213: -3723594977070906271
+    second: Maou_GroundSlam_Field_120
+  - first:
+      213: -8168975228592009059
+    second: Maou_GroundSlam_Field_121
+  - first:
+      213: -3424132904428778676
+    second: Maou_GroundSlam_Field_122
+  - first:
+      213: 6771849625159499413
+    second: Maou_GroundSlam_Field_123
+  - first:
+      213: -5671953031328871312
+    second: Maou_GroundSlam_Field_124
+  - first:
+      213: 6758259601203915863
+    second: Maou_GroundSlam_Field_125
+  - first:
+      213: 465127376425144976
+    second: Maou_GroundSlam_Field_126
+  - first:
+      213: 6525586085268411386
+    second: Maou_GroundSlam_Field_127
+  - first:
+      213: 8574419550062733342
+    second: Maou_GroundSlam_Field_128
+  - first:
+      213: 7107429045842678750
+    second: Maou_GroundSlam_Field_129
+  - first:
+      213: -8026118375260787567
+    second: Maou_GroundSlam_Field_130
+  - first:
+      213: 1478071613082912616
+    second: Maou_GroundSlam_Field_131
+  - first:
+      213: 8052465621455096363
+    second: Maou_GroundSlam_Field_132
+  - first:
+      213: 683131697845903373
+    second: Maou_GroundSlam_Field_133
+  - first:
+      213: 3640907632684458101
+    second: Maou_GroundSlam_Field_134
+  - first:
+      213: 8103824697721103635
+    second: Maou_GroundSlam_Field_135
+  - first:
+      213: 1435966607351690
+    second: Maou_GroundSlam_Field_136
+  - first:
+      213: 5525827651840630229
+    second: Maou_GroundSlam_Field_137
+  - first:
+      213: 1965934354929512262
+    second: Maou_GroundSlam_Field_138
+  - first:
+      213: 811589327458640056
+    second: Maou_GroundSlam_Field_139
+  - first:
+      213: 8197833695277921394
+    second: Maou_GroundSlam_Field_140
+  - first:
+      213: -2774651377809697209
+    second: Maou_GroundSlam_Field_141
+  - first:
+      213: -2147163927157355803
+    second: Maou_GroundSlam_Field_142
+  - first:
+      213: 3594191530071170750
+    second: Maou_GroundSlam_Field_143
+  - first:
+      213: -4703583170622223727
+    second: Maou_GroundSlam_Field_144
+  - first:
+      213: 8622783575001095644
+    second: Maou_GroundSlam_Field_145
+  - first:
+      213: -4247946016435660248
+    second: Maou_GroundSlam_Field_146
+  - first:
+      213: -2622395902157552491
+    second: Maou_GroundSlam_Field_147
+  - first:
+      213: -1899136554657216028
+    second: Maou_GroundSlam_Field_148
+  - first:
+      213: -3896559608050815308
+    second: Maou_GroundSlam_Field_149
+  - first:
+      213: -1375813220561528236
+    second: Maou_GroundSlam_Field_150
+  - first:
+      213: 163415752107548700
+    second: Maou_GroundSlam_Field_151
+  - first:
+      213: 6686399439914743866
+    second: Maou_GroundSlam_Field_152
+  - first:
+      213: -2764983946481073223
+    second: Maou_GroundSlam_Field_153
+  - first:
+      213: 384604629557161619
+    second: Maou_GroundSlam_Field_154
+  - first:
+      213: 4317202832132560144
+    second: Maou_GroundSlam_Field_155
+  - first:
+      213: 7104103760923906329
+    second: Maou_GroundSlam_Field_156
+  - first:
+      213: -3038070972633156820
+    second: Maou_GroundSlam_Field_157
+  - first:
+      213: -361722619700710692
+    second: Maou_GroundSlam_Field_158
+  - first:
+      213: 5963618815750980414
+    second: Maou_GroundSlam_Field_159
+  - first:
+      213: -3635690584960920415
+    second: Maou_GroundSlam_Field_160
+  - first:
+      213: 6752924856154944150
+    second: Maou_GroundSlam_Field_161
+  - first:
+      213: -1549334035708844080
+    second: Maou_GroundSlam_Field_162
+  - first:
+      213: 2546498845051480579
+    second: Maou_GroundSlam_Field_163
+  - first:
+      213: 6520364788795424505
+    second: Maou_GroundSlam_Field_164
+  - first:
+      213: -7989339576385895162
+    second: Maou_GroundSlam_Field_165
+  - first:
+      213: 3069875569586848598
+    second: Maou_GroundSlam_Field_166
+  - first:
+      213: 2048249542996210378
+    second: Maou_GroundSlam_Field_167
+  - first:
+      213: -3799678614759170222
+    second: Maou_GroundSlam_Field_168
+  - first:
+      213: 832378079399701670
+    second: Maou_GroundSlam_Field_169
+  - first:
+      213: -6790503910807278623
+    second: Maou_GroundSlam_Field_170
+  - first:
+      213: -6749675477445831268
+    second: Maou_GroundSlam_Field_171
+  - first:
+      213: 218531725579231599
+    second: Maou_GroundSlam_Field_172
+  - first:
+      213: -5290286625742722837
+    second: Maou_GroundSlam_Field_173
+  - first:
+      213: -6109622377866911003
+    second: Maou_GroundSlam_Field_174
+  - first:
+      213: -8435152296498854438
+    second: Maou_GroundSlam_Field_175
+  - first:
+      213: -3985570974587931933
+    second: Maou_GroundSlam_Field_176
+  - first:
+      213: 904906888644128513
+    second: Maou_GroundSlam_Field_177
+  - first:
+      213: 5034585217674643480
+    second: Maou_GroundSlam_Field_178
+  - first:
+      213: -4304438932261822273
+    second: Maou_GroundSlam_Field_179
+  - first:
+      213: 1666603560501902127
+    second: Maou_GroundSlam_Field_180
+  - first:
+      213: 8460598028643737085
+    second: Maou_GroundSlam_Field_181
+  - first:
+      213: -1280208139678076276
+    second: Maou_GroundSlam_Field_182
+  - first:
+      213: -2170297152788336645
+    second: Maou_GroundSlam_Field_183
+  - first:
+      213: -4044697063759044414
+    second: Maou_GroundSlam_Field_184
+  - first:
+      213: 7712995301162049034
+    second: Maou_GroundSlam_Field_185
+  - first:
+      213: -8376936286670745421
+    second: Maou_GroundSlam_Field_186
+  - first:
+      213: 3850361892321108120
+    second: Maou_GroundSlam_Field_187
+  - first:
+      213: 1644618670575175162
+    second: Maou_GroundSlam_Field_188
+  - first:
+      213: -7447748201631769675
+    second: Maou_GroundSlam_Field_189
+  - first:
+      213: 2606117851996269983
+    second: Maou_GroundSlam_Field_190
+  - first:
+      213: -3603793291376221432
+    second: Maou_GroundSlam_Field_191
+  - first:
+      213: 6127903730161320948
+    second: Maou_GroundSlam_Field_192
+  - first:
+      213: 2331902744013443683
+    second: Maou_GroundSlam_Field_193
+  - first:
+      213: 8458578866137790628
+    second: Maou_GroundSlam_Field_194
+  - first:
+      213: 5961029657250519718
+    second: Maou_GroundSlam_Field_195
+  - first:
+      213: 991553221612393753
+    second: Maou_GroundSlam_Field_196
+  - first:
+      213: 2693107970107578212
+    second: Maou_GroundSlam_Field_197
+  - first:
+      213: 6912040229749767410
+    second: Maou_GroundSlam_Field_198
+  - first:
+      213: 1654714797681218678
+    second: Maou_GroundSlam_Field_199
+  - first:
+      213: 6468476185609990546
+    second: Maou_GroundSlam_Field_200
+  - first:
+      213: 2902394900271990650
+    second: Maou_GroundSlam_Field_201
+  - first:
+      213: 651921441657081968
+    second: Maou_GroundSlam_Field_202
+  - first:
+      213: -5702698620467652033
+    second: Maou_GroundSlam_Field_203
+  - first:
+      213: -265929631754882991
+    second: Maou_GroundSlam_Field_204
+  - first:
+      213: -383408292458936265
+    second: Maou_GroundSlam_Field_205
+  - first:
+      213: 1171689156070140503
+    second: Maou_GroundSlam_Field_206
+  - first:
+      213: -1461928886185527166
+    second: Maou_GroundSlam_Field_207
+  - first:
+      213: -9107746018840678404
+    second: Maou_GroundSlam_Field_208
+  - first:
+      213: 8945354369165818983
+    second: Maou_GroundSlam_Field_209
+  - first:
+      213: 6791864718556614890
+    second: Maou_GroundSlam_Field_210
+  - first:
+      213: -9046673036750888918
+    second: Maou_GroundSlam_Field_211
+  - first:
+      213: -8014704320004834670
+    second: Maou_GroundSlam_Field_212
+  - first:
+      213: -2225071142790576462
+    second: Maou_GroundSlam_Field_213
+  - first:
+      213: 4274970864571301443
+    second: Maou_GroundSlam_Field_214
+  - first:
+      213: -359505490315811144
+    second: Maou_GroundSlam_Field_215
+  - first:
+      213: -3433062753000927373
+    second: Maou_GroundSlam_Field_216
+  - first:
+      213: 8221343269736674025
+    second: Maou_GroundSlam_Field_217
+  - first:
+      213: -7807233565503362275
+    second: Maou_GroundSlam_Field_218
+  - first:
+      213: -118263658678465845
+    second: Maou_GroundSlam_Field_219
+  - first:
+      213: -4453062134751920243
+    second: Maou_GroundSlam_Field_220
+  - first:
+      213: 5495391321605916506
+    second: Maou_GroundSlam_Field_221
+  - first:
+      213: -2290594346836045746
+    second: Maou_GroundSlam_Field_222
+  - first:
+      213: 8004222049474852029
+    second: Maou_GroundSlam_Field_223
+  - first:
+      213: -652412419510791290
+    second: Maou_GroundSlam_Field_224
+  - first:
+      213: -7456121878311895426
+    second: Maou_GroundSlam_Field_225
+  - first:
+      213: -9222136287019794973
+    second: Maou_GroundSlam_Field_226
+  - first:
+      213: 7315863600146411091
+    second: Maou_GroundSlam_Field_227
+  - first:
+      213: 677999673828722261
+    second: Maou_GroundSlam_Field_228
+  - first:
+      213: 4169274514420601773
+    second: Maou_GroundSlam_Field_229
+  - first:
+      213: 6722837575537180658
+    second: Maou_GroundSlam_Field_230
+  - first:
+      213: 8074910778037427457
+    second: Maou_GroundSlam_Field_231
+  - first:
+      213: -5886598983727044318
+    second: Maou_GroundSlam_Field_232
+  - first:
+      213: -2024190485051729375
+    second: Maou_GroundSlam_Field_233
+  - first:
+      213: 676446680791757779
+    second: Maou_GroundSlam_Field_234
+  - first:
+      213: 3656462865166798534
+    second: Maou_GroundSlam_Field_235
+  - first:
+      213: 7321325806417053241
+    second: Maou_GroundSlam_Field_236
+  - first:
+      213: -2876439157931791012
+    second: Maou_GroundSlam_Field_237
+  - first:
+      213: 805900651130166172
+    second: Maou_GroundSlam_Field_238
+  - first:
+      213: -2929996555087059420
+    second: Maou_GroundSlam_Field_239
+  - first:
+      213: 6613513305849102115
+    second: Maou_GroundSlam_Field_240
+  - first:
+      213: 5928316483065498216
+    second: Maou_GroundSlam_Field_241
+  - first:
+      213: 7581479770976082073
+    second: Maou_GroundSlam_Field_242
+  - first:
+      213: -6648620710376848777
+    second: Maou_GroundSlam_Field_243
+  - first:
+      213: -343284962941994938
+    second: Maou_GroundSlam_Field_244
+  - first:
+      213: -7270637453688676997
+    second: Maou_GroundSlam_Field_245
+  - first:
+      213: -4914680415980013068
+    second: Maou_GroundSlam_Field_246
+  - first:
+      213: 8556236214506046408
+    second: Maou_GroundSlam_Field_247
+  - first:
+      213: 8788353129351737635
+    second: Maou_GroundSlam_Field_248
+  - first:
+      213: 8143392284248375630
+    second: Maou_GroundSlam_Field_249
+  - first:
+      213: -6196166775970465912
+    second: Maou_GroundSlam_Field_250
+  - first:
+      213: -2193435486381618081
+    second: Maou_GroundSlam_Field_251
+  - first:
+      213: 9171057987073897354
+    second: Maou_GroundSlam_Field_252
+  - first:
+      213: -7885477718792976725
+    second: Maou_GroundSlam_Field_253
+  - first:
+      213: -2330375020583000216
+    second: Maou_GroundSlam_Field_254
+  - first:
+      213: -9175743964486671938
+    second: Maou_GroundSlam_Field_255
+  - first:
+      213: -6845387561779047433
+    second: Maou_GroundSlam_Field_256
+  - first:
+      213: -1404759154590191188
+    second: Maou_GroundSlam_Field_257
+  - first:
+      213: 478310846355100925
+    second: Maou_GroundSlam_Field_258
+  - first:
+      213: -3063970387582189270
+    second: Maou_GroundSlam_Field_259
+  - first:
+      213: 47013091838517243
+    second: Maou_GroundSlam_Field_260
+  - first:
+      213: -4283292175045448865
+    second: Maou_GroundSlam_Field_261
+  - first:
+      213: 8461992560750594061
+    second: Maou_GroundSlam_Field_262
+  - first:
+      213: -3055244253841715429
+    second: Maou_GroundSlam_Field_263
+  - first:
+      213: -2736353953374894158
+    second: Maou_GroundSlam_Field_264
+  - first:
+      213: -7500864198247347701
+    second: Maou_GroundSlam_Field_265
+  - first:
+      213: -6910287629300373504
+    second: Maou_GroundSlam_Field_266
+  - first:
+      213: -1958041375924775964
+    second: Maou_GroundSlam_Field_267
+  - first:
+      213: 4117709890876061909
+    second: Maou_GroundSlam_Field_268
+  - first:
+      213: -5985100868505809275
+    second: Maou_GroundSlam_Field_269
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a732c7b8277aa4fa02d7e49d6667e4
+      internalID: 5933436762549797153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d193e204e4e624a438709154c5b3c676
+      internalID: 8620436949267951927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_2
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14316e4ec78f8f642a62e40e34e0d8f0
+      internalID: -1795639060016228270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_3
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c68bc5315f17870449dd531bb8f84515
+      internalID: 5152016536221490060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_4
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89769588e876a20489caa9d7f706d1b7
+      internalID: -2839655070854318882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_5
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c75406ea376d8b4ab739c9b54b467ab
+      internalID: 905704953050023477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_6
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad17a2c1aafe68f45989c632a7085522
+      internalID: -2955969052146938447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_7
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03b65e4605858984da3795c57d303bef
+      internalID: 3669718208008624395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_8
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64ae2d1a3af4207489312f48ce4a4895
+      internalID: 3269244333856946456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_9
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88ae2e5088d7724cb268ae3cd3e2ca1
+      internalID: 802558006544394995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: debad0ff0d0e61846973f13b5e94de09
+      internalID: -8592044425472960350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_11
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c4e4de66f3867143b61b17461e3ff28
+      internalID: 4705187334192038719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_12
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcc1e888d633aa448346d9efb28e15e
+      internalID: -5126782455391884986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_13
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0156766eb995624587e269f460388d6
+      internalID: -7044691516790868604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_14
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1625bf23b25744143a0a520a21006f8b
+      internalID: -7699018918364303158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_15
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b559a57e32dba554f9f1f75f81941801
+      internalID: 7160497909768781121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_16
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cceca05df0f8548a9b7ea6776c1383
+      internalID: 59056928439614187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_17
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c803df50d4986e04f8c70e89c8010e8b
+      internalID: 1588293917683870037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_18
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ccffda29650244aa393dc786e9b177
+      internalID: -2713456539593003597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_19
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad338095c6c22fb40a2ffa575d508c3f
+      internalID: -7602045576377099176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec80d85b66a770c4a9103608a3bca014
+      internalID: -899159320724381567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_21
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23671bc5d3f9594589c7a9cfd1c85b7
+      internalID: -294546473808566494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_22
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d98fcd5d394c04ea8d7cfaa8eddeaa
+      internalID: -1013617996917722825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_23
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1959f8da900ed904a8239fed57a5b4a9
+      internalID: 5062396053193464596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_24
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316e46112fe621c4ba3e744bb76f4400
+      internalID: 1294944267794747947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_25
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d9519629e4217245bf6fdd372825674
+      internalID: -1348199142584924500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_26
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be3d6082f2bedbb4882c4c7626bb9281
+      internalID: 2493058893978916895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_27
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c018b2d050b846f498ac5920f21ca4b7
+      internalID: 963696440967398540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_28
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83865e907a4413d4bbbe5ba4260c5660
+      internalID: 2959163186083805387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_29
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 2800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df8801734bad184ea379b074771ab5c
+      internalID: 2423046429976386492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 183b81ca9dc731b40a9ae926e5ec4d7c
+      internalID: 794471340029034486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_31
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ecf9f16616e47d43be8515e97186064
+      internalID: 5348124290087446747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_32
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4157f96b4b937e34b82d09cf141787e6
+      internalID: 843229665283674043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_33
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fc0e1f7c883bb14aac9b2ab96e0c890
+      internalID: -3430702761569913689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_34
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999e989a5a7f9ff438a8cea7580ee19d
+      internalID: -7900729132640219984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_35
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051d44a2c7796ff478a4fe608257c283
+      internalID: -4092777449754227427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_36
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc24e3e6cd485854baef893409da0248
+      internalID: -2450024009040760802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_37
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ecc15780b939541a4960913100835f
+      internalID: 6619297040674613612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_38
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3e51115d285eb4d94050d2bd67fad9
+      internalID: -885008762458526659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_39
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 2400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9754b9a74e222064cb121c32da7c6da2
+      internalID: 95116938022318632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1a91d8024dab54bbbb255179ad92d7
+      internalID: -7534230515775650258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_41
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e228f6315d09d50469422c3f6dae9cd8
+      internalID: -4275391803302996596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_42
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d28a287e2e8071458b51e8085b0e14b
+      internalID: 8204700274058842302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_43
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d04af02576bca4bbefea5cafd71ce2
+      internalID: -2472956712388716478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_44
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20cac522c37b187419c646b470865f92
+      internalID: 5318344817505342684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_45
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a3723823670e241a389841b13e95f7
+      internalID: -5337671774115842193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_46
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681af0fe4a8de9e49827e831817ed92a
+      internalID: 3923770012577927331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_47
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 606d3b88f5bf74d4986fd9582d0a2234
+      internalID: 6620312039506352471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_48
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eca182cb1818e54c96deeddeebef60d
+      internalID: -8849821541162889848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_49
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 2000
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310a03eb5b9c18e42b2a3442bba458b0
+      internalID: -9214540822390586349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b4a0fb69e41954c8a007f06b720f28
+      internalID: 6957117325209296633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_51
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9ace013fdb75e44a54d7904dc0b157
+      internalID: 6293236494460443122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_52
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92cc7c2c356f91f4da35ffc61d701933
+      internalID: -6324931905329247848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_53
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24bccfcb3019c714791dde494a030e60
+      internalID: -4337909686816788869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_54
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a42101ad0ed0b48ae771ffc7680637
+      internalID: 7616630218406829759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_55
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fd174298a4a4944cb60deaa976faa6c
+      internalID: 8248060182541323849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_56
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1bc560528ce784ea0cc3b5a8580af1
+      internalID: 3579742613283211785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_57
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cef8496c0fe3e643afacb53f8a51025
+      internalID: 5744359892232895202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_58
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a5a265fe227314abf4d1afc930ae94
+      internalID: 1620708093153261967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_59
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 1600
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b935e21bbfcf84b9ba95c635ae60a3
+      internalID: 529119561803137053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c9bb707716fc94797bfac1a97038ba
+      internalID: -3886591420714644854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_61
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41ec800d2664c2e4c906d41eefcd0f23
+      internalID: 4916595356006602102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_62
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e4cd7e8a811b14db4247b06cfa5997
+      internalID: -7841157585151758973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_63
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6297713799ff60c4fb731d6314b74413
+      internalID: -7377856568878640800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_64
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c104abe9e83b6e41a89bd884daf8767
+      internalID: 9138385514006234971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_65
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cd01ffa05671014999330e5c37f8b6d
+      internalID: -5957206045536405876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_66
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27e68997edc42a4ab1fb0dd8b319079
+      internalID: -8598835957193575016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_67
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e14ffc4ce5026624a9dcb656653e4868
+      internalID: 118156967594442248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_68
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dfc4b37bfbe51741b7518bad345b0da
+      internalID: 2237863418010580496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_69
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 1200
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21107d0447e03344fab39b958f0d8c7a
+      internalID: 6384085186653204980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31438ed989cd84b4b9cb878f67f65b0e
+      internalID: 2938473255468359838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_71
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb224835c6140246be5fe5a1046add8
+      internalID: -2611276883590115767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_72
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8246f5d855f924aa6213f81e7518a8
+      internalID: 6747484659944723022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_73
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 701b6bc3238655d49b7a3ac1b197dca8
+      internalID: -4706460932932595041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_74
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14bb6766e975df04f83d4a882c697eaa
+      internalID: -3506364185890743350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_75
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a06409181bfed64b8e72cd784c11dba
+      internalID: -1217978486711474654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_76
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe630e4e0751815438811fccc9a78a07
+      internalID: 8422259982212053376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_77
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde59772648293447b5d78ff8311ae24
+      internalID: -678986249303968259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_78
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de873c636114d349b5b800a88e771e2
+      internalID: -5338636378377577668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_79
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 800
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17726380f53e715438ede2c6fab97c4a
+      internalID: 4890664642901971147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b85118b2a1e64845b39c01e15dd0c18
+      internalID: -5693261883396600406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_81
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b9509a20b0149447ae1ceddc5459ba3
+      internalID: -7219939580277127373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_82
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81516d3117f6dce43b12543550838e89
+      internalID: -5424669622308338733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_83
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89e3928f7fd1bb64486127f1a70c94f2
+      internalID: 780031957326367338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_84
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c9ec262bcafeaf49bc12fe3cf882a28
+      internalID: -2285175162933143387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_85
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53aab0ba996d3314d9ff3a0aee503e1e
+      internalID: 2455910537108006168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_86
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11a23a35f778bec438a3aea72033940f
+      internalID: -1373463559739540563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_87
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d756422e0c8044a8d0dd063b51f455
+      internalID: -3159675117478855244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_88
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fcc85ea58c7e984cb1748898ab8148f
+      internalID: -9012531441250847352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_89
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 400
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970dbbd1281462b4993fa359a6612b79
+      internalID: 3493237393029962230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b3ddbce1bc4d76418d3a6880fa73192
+      internalID: -1886970421890141796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_91
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f2b8ae24ef6ba44e9cd2cd2436b64b8
+      internalID: -7716092274060339762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_92
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da58b67f9b7bdcb41ba55b2334054b70
+      internalID: -3728437454754385717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_93
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d638b2f582f7f824c9ab2866175a820c
+      internalID: 2946868241594470437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_94
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6a4c4ff4de66649b9e88dfea1b5142
+      internalID: 7739304086342984139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_95
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4788eba0399aaae43a560e8898f3bc07
+      internalID: 4110448850120186391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_96
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9341dab1cb57444a800a0d3a1db577
+      internalID: 992890474819388944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_97
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d64075033e7511b4bababac03e7376e1
+      internalID: -8931905459676151341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_98
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8325f5adf48c7de46b239855bd72f154
+      internalID: 2083656132531202721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_GroundSlam_Field_99
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 0
+        width: 400
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc79aaa859a6fd45b2730c09ace2e67
+      internalID: -1892245974040095630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ffcf53eb517f8b943af8142e844cbca7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_GroundSlam_Field_0: 5933436762549797153
+      Maou_GroundSlam_Field_1: 8620436949267951927
+      Maou_GroundSlam_Field_10: -8592044425472960350
+      Maou_GroundSlam_Field_11: 4705187334192038719
+      Maou_GroundSlam_Field_12: -5126782455391884986
+      Maou_GroundSlam_Field_13: -7044691516790868604
+      Maou_GroundSlam_Field_14: -7699018918364303158
+      Maou_GroundSlam_Field_15: 7160497909768781121
+      Maou_GroundSlam_Field_16: 59056928439614187
+      Maou_GroundSlam_Field_17: 1588293917683870037
+      Maou_GroundSlam_Field_18: -2713456539593003597
+      Maou_GroundSlam_Field_19: -7602045576377099176
+      Maou_GroundSlam_Field_2: -1795639060016228270
+      Maou_GroundSlam_Field_20: -899159320724381567
+      Maou_GroundSlam_Field_21: -294546473808566494
+      Maou_GroundSlam_Field_22: -1013617996917722825
+      Maou_GroundSlam_Field_23: 5062396053193464596
+      Maou_GroundSlam_Field_24: 1294944267794747947
+      Maou_GroundSlam_Field_25: -1348199142584924500
+      Maou_GroundSlam_Field_26: 2493058893978916895
+      Maou_GroundSlam_Field_27: 963696440967398540
+      Maou_GroundSlam_Field_28: 2959163186083805387
+      Maou_GroundSlam_Field_29: 2423046429976386492
+      Maou_GroundSlam_Field_3: 5152016536221490060
+      Maou_GroundSlam_Field_30: 794471340029034486
+      Maou_GroundSlam_Field_31: 5348124290087446747
+      Maou_GroundSlam_Field_32: 843229665283674043
+      Maou_GroundSlam_Field_33: -3430702761569913689
+      Maou_GroundSlam_Field_34: -7900729132640219984
+      Maou_GroundSlam_Field_35: -4092777449754227427
+      Maou_GroundSlam_Field_36: -2450024009040760802
+      Maou_GroundSlam_Field_37: 6619297040674613612
+      Maou_GroundSlam_Field_38: -885008762458526659
+      Maou_GroundSlam_Field_39: 95116938022318632
+      Maou_GroundSlam_Field_4: -2839655070854318882
+      Maou_GroundSlam_Field_40: -7534230515775650258
+      Maou_GroundSlam_Field_41: -4275391803302996596
+      Maou_GroundSlam_Field_42: 8204700274058842302
+      Maou_GroundSlam_Field_43: -2472956712388716478
+      Maou_GroundSlam_Field_44: 5318344817505342684
+      Maou_GroundSlam_Field_45: -5337671774115842193
+      Maou_GroundSlam_Field_46: 3923770012577927331
+      Maou_GroundSlam_Field_47: 6620312039506352471
+      Maou_GroundSlam_Field_48: -8849821541162889848
+      Maou_GroundSlam_Field_49: -9214540822390586349
+      Maou_GroundSlam_Field_5: 905704953050023477
+      Maou_GroundSlam_Field_50: 6957117325209296633
+      Maou_GroundSlam_Field_51: 6293236494460443122
+      Maou_GroundSlam_Field_52: -6324931905329247848
+      Maou_GroundSlam_Field_53: -4337909686816788869
+      Maou_GroundSlam_Field_54: 7616630218406829759
+      Maou_GroundSlam_Field_55: 8248060182541323849
+      Maou_GroundSlam_Field_56: 3579742613283211785
+      Maou_GroundSlam_Field_57: 5744359892232895202
+      Maou_GroundSlam_Field_58: 1620708093153261967
+      Maou_GroundSlam_Field_59: 529119561803137053
+      Maou_GroundSlam_Field_6: -2955969052146938447
+      Maou_GroundSlam_Field_60: -3886591420714644854
+      Maou_GroundSlam_Field_61: 4916595356006602102
+      Maou_GroundSlam_Field_62: -7841157585151758973
+      Maou_GroundSlam_Field_63: -7377856568878640800
+      Maou_GroundSlam_Field_64: 9138385514006234971
+      Maou_GroundSlam_Field_65: -5957206045536405876
+      Maou_GroundSlam_Field_66: -8598835957193575016
+      Maou_GroundSlam_Field_67: 118156967594442248
+      Maou_GroundSlam_Field_68: 2237863418010580496
+      Maou_GroundSlam_Field_69: 6384085186653204980
+      Maou_GroundSlam_Field_7: 3669718208008624395
+      Maou_GroundSlam_Field_70: 2938473255468359838
+      Maou_GroundSlam_Field_71: -2611276883590115767
+      Maou_GroundSlam_Field_72: 6747484659944723022
+      Maou_GroundSlam_Field_73: -4706460932932595041
+      Maou_GroundSlam_Field_74: -3506364185890743350
+      Maou_GroundSlam_Field_75: -1217978486711474654
+      Maou_GroundSlam_Field_76: 8422259982212053376
+      Maou_GroundSlam_Field_77: -678986249303968259
+      Maou_GroundSlam_Field_78: -5338636378377577668
+      Maou_GroundSlam_Field_79: 4890664642901971147
+      Maou_GroundSlam_Field_8: 3269244333856946456
+      Maou_GroundSlam_Field_80: -5693261883396600406
+      Maou_GroundSlam_Field_81: -7219939580277127373
+      Maou_GroundSlam_Field_82: -5424669622308338733
+      Maou_GroundSlam_Field_83: 780031957326367338
+      Maou_GroundSlam_Field_84: -2285175162933143387
+      Maou_GroundSlam_Field_85: 2455910537108006168
+      Maou_GroundSlam_Field_86: -1373463559739540563
+      Maou_GroundSlam_Field_87: -3159675117478855244
+      Maou_GroundSlam_Field_88: -9012531441250847352
+      Maou_GroundSlam_Field_89: 3493237393029962230
+      Maou_GroundSlam_Field_9: 802558006544394995
+      Maou_GroundSlam_Field_90: -1886970421890141796
+      Maou_GroundSlam_Field_91: -7716092274060339762
+      Maou_GroundSlam_Field_92: -3728437454754385717
+      Maou_GroundSlam_Field_93: 2946868241594470437
+      Maou_GroundSlam_Field_94: 7739304086342984139
+      Maou_GroundSlam_Field_95: 4110448850120186391
+      Maou_GroundSlam_Field_96: 992890474819388944
+      Maou_GroundSlam_Field_97: -8931905459676151341
+      Maou_GroundSlam_Field_98: 2083656132531202721
+      Maou_GroundSlam_Field_99: -1892245974040095630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

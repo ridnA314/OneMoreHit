@@ -227,3 +227,33 @@ MonoBehaviour:
     StartTime: 0.16
     MinInterval: 0.5
     PitchVariation: 0.06
+  - Type: 33
+    Clip: {fileID: 8300000, guid: 7d5efc4fc81a0624892a9df1ef58a6c3, type: 3}
+    Volume: 0.35
+    StartTime: 0
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 34
+    Clip: {fileID: 8300000, guid: 7b183aec71b6ecb4db37de48d772cc58, type: 3}
+    Volume: 0.4
+    StartTime: 0
+    MinInterval: 0.05
+    PitchVariation: 0
+  - Type: 35
+    Clip: {fileID: 8300000, guid: 56eb2742c4807044ca8b61cebf480d2c, type: 3}
+    Volume: 0.85
+    StartTime: 0
+    MinInterval: 0
+    PitchVariation: 0.04
+  - Type: 36
+    Clip: {fileID: 8300000, guid: 8fce15c38fba6144db701833271066fc, type: 3}
+    Volume: 0.75
+    StartTime: 0
+    MinInterval: 0
+    PitchVariation: 0
+  - Type: 37
+    Clip: {fileID: 8300000, guid: 1c195d677e552844bb117ca999bedd12, type: 3}
+    Volume: 0.5
+    StartTime: 0
+    MinInterval: 0
+    PitchVariation: 0.04

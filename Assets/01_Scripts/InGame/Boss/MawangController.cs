@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 마왕의 유한 상태 머신. 쫓아가기 → (전조) → 패턴 → 쫓아가기를 되풀이한다.
+// 마왕의 유한 상태 머신. 쫓아가기 → (전조) → 패턴 → 쫓아가기를 되풀이한다. 패턴이 끊기면 그로기를 거쳐 쫓아간다.
 // 패턴을 추가하려면 BossPatternType과 boss_patterns 테이블에 넣고, MawangPatternState를 상속해 _patternStates에 등록한다
 [RequireComponent(typeof(Mawang))]
 public class MawangController : MonoBehaviour
@@ -16,6 +16,13 @@ public class MawangController : MonoBehaviour
     [SerializeField] private AreaWarning _warningPrefab;
     [SerializeField] private Meteor _meteorPrefab;
     [SerializeField] private NovaBeam _novaBeam;
+    [SerializeField] private ShockWave _shockWavePrefab;
+
+    // 기를 모으는 마왕을 때렸을 때 튀는 불꽃
+    [SerializeField] private HitSpark _chargeCrackPrefab;
+
+    // 마왕의 몸 바로 앞에 그리는 효과(손에 모이는 기운, 그로기의 파편과 별). 그림은 마왕의 클립이 바꾼다
+    [SerializeField] private SpriteRenderer _frontEffect;
     [SerializeField] private CameraShaker _cameraShaker;
 
     // 발이 닿을 수 있는 바닥(월드 좌표)
@@ -35,6 +42,7 @@ public class MawangController : MonoBehaviour
     private SpriteRenderer _spriteRenderer;
     private MawangChaseState _chaseState;
     private MawangWindupState _windupState;
+    private MawangGroggyState _groggyState;
     private MawangDeadState _deadState;
     private MawangState _current;
 
@@ -44,6 +52,8 @@ public class MawangController : MonoBehaviour
     public SpriteTint Tint => _tint;
     public Meteor MeteorPrefab => _meteorPrefab;
     public NovaBeam NovaBeam => _novaBeam;
+    public ShockWave ShockWavePrefab => _shockWavePrefab;
+    public HitSpark ChargeCrackPrefab => _chargeCrackPrefab;
     public SpriteRenderer SpriteRenderer => _spriteRenderer;
     public float DeathDuration => _deathDuration;
 
@@ -69,21 +79,25 @@ public class MawangController : MonoBehaviour
 
         _chaseState = new MawangChaseState(this);
         _windupState = new MawangWindupState(this);
+        _groggyState = new MawangGroggyState(this);
         _deadState = new MawangDeadState(this);
         _patternStates[BossPatternType.Attack] = new MawangAttackState(this);
         _patternStates[BossPatternType.Stomp] = new MawangStompState(this);
         _patternStates[BossPatternType.MeteorFall] = new MawangMeteorFallState(this);
         _patternStates[BossPatternType.Breaker] = new MawangBreakerState(this);
         _patternStates[BossPatternType.Nova] = new MawangNovaState(this);
+        _patternStates[BossPatternType.ShockWave] = new MawangShockWaveState(this);
     }
 
     private void OnEnable()
     {
+        Mawang.Damaged += OnDamaged;
         Mawang.Died += Die;
     }
 
     private void OnDisable()
     {
+        Mawang.Damaged -= OnDamaged;
         Mawang.Died -= Die;
     }
 
@@ -112,6 +126,13 @@ public class MawangController : MonoBehaviour
     public void Chase()
     {
         ChangeState(_chaseState);
+    }
+
+    // 쓰던 패턴을 끊고 한동안 움직이지 못하게 한다
+    public void Stagger(float duration)
+    {
+        _groggyState.SetDuration(duration);
+        ChangeState(_groggyState);
     }
 
     // 전조가 있는 패턴은 먼저 멈춰 서서 힘을 모은다
@@ -201,6 +222,11 @@ public class MawangController : MonoBehaviour
         return !_readyTimes.TryGetValue(pattern, out float readyTime) || Time.time >= readyTime;
     }
 
+    private void OnDamaged()
+    {
+        _current?.OnDamaged();
+    }
+
     private void Die()
     {
         ChangeState(_deadState);
@@ -212,5 +238,6 @@ public class MawangController : MonoBehaviour
     private void SortWithLooty()
     {
         _spriteRenderer.sortingOrder = IsBehind(_looty.GroundPosition) ? FrontOrder : BackOrder;
+        _frontEffect.sortingOrder = _spriteRenderer.sortingOrder + 1;
     }
 }

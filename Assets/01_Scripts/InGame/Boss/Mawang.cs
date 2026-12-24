@@ -20,6 +20,9 @@ public class Mawang : MonoBehaviour, IHealth, IHittable
     public float ActionInterval => _status.ActionInterval;
 
     public event Action HealthChanged;
+
+    // 맞고도 쓰러지지 않았을 때만 알린다
+    public event Action Damaged;
     public event Action Died;
 
     private void Awake()
@@ -45,5 +48,6 @@ public class Mawang : MonoBehaviour, IHealth, IHittable
         CurrentHealth = Mathf.Max(0f, CurrentHealth - (float)clickInfo.Damage);
         HealthChanged?.Invoke();
         if (CurrentHealth <= 0f) Died?.Invoke();
+        else Damaged?.Invoke();
     }
 }

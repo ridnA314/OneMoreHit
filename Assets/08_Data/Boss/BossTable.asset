@@ -27,6 +27,8 @@ MonoBehaviour:
     Cooldown: 0
     Weight: 50
     HealthThreshold: 0
+    BreakHits: 0
+    GroggyDuration: 0
   - Pattern: 1
     DamageMultiplier: 1.5
     MinRange: 0
@@ -36,6 +38,8 @@ MonoBehaviour:
     Cooldown: 6
     Weight: 30
     HealthThreshold: 0
+    BreakHits: 0
+    GroggyDuration: 0
   - Pattern: 2
     DamageMultiplier: 2
     MinRange: 2
@@ -45,6 +49,8 @@ MonoBehaviour:
     Cooldown: 9
     Weight: 30
     HealthThreshold: 0
+    BreakHits: 0
+    GroggyDuration: 0
   - Pattern: 3
     DamageMultiplier: 3
     MinRange: 2
@@ -54,6 +60,8 @@ MonoBehaviour:
     Cooldown: 14
     Weight: 20
     HealthThreshold: 0
+    BreakHits: 0
+    GroggyDuration: 0
   - Pattern: 4
     DamageMultiplier: 3
     MinRange: 0
@@ -63,3 +71,16 @@ MonoBehaviour:
     Cooldown: 15
     Weight: 40
     HealthThreshold: 0.3
+    BreakHits: 0
+    GroggyDuration: 0
+  - Pattern: 5
+    DamageMultiplier: 3
+    MinRange: 0
+    MaxRange: 6.5
+    HitRange: 6.5
+    Windup: 0
+    Cooldown: 18
+    Weight: 25
+    HealthThreshold: 0
+    BreakHits: 10
+    GroggyDuration: 2.4

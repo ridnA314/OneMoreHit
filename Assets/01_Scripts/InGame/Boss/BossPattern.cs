@@ -27,4 +27,10 @@ public struct BossPattern
 
     // 남은 체력의 비율이 이 값 이하일 때만 고른다. 0이면 체력과 상관없이 고른다
     public float HealthThreshold;
+
+    // 기를 모으는 동안 이만큼 맞으면 패턴이 끊기고 그로기에 빠진다. 0이면 끊기지 않는다
+    public int BreakHits;
+
+    // 그로기에 빠져 무릎을 꿇고 있는 시간(초). 쓰러지고 일어나는 동작은 더해진다
+    public float GroggyDuration;
 }
