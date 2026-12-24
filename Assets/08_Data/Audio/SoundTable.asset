@@ -96,7 +96,7 @@ MonoBehaviour:
     MinInterval: 0.06
     PitchVariation: 0.08
   - Type: 11
-    Clip: {fileID: 8300000, guid: d9b51f06e96086a45b531337d934a528, type: 3}
+    Clip: {fileID: 0}
     Volume: 0.5
     StartTime: 0.09
     MinInterval: 1.2
