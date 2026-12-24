@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-// 배운 스킬의 레벨을 보관하고, 환생 포인트를 받아 레벨을 올린다. 스킬은 환생해도 남는다
+// 배운 스킬의 레벨을 보관하고, 환생 포인트를 받아 레벨을 올리거나 모두 되돌린다. 스킬은 환생해도 남는다
 [DefaultExecutionOrder(-100)]
 public class SkillManager : SingletonBehaviour<SkillManager>
 {
@@ -81,6 +81,26 @@ public class SkillManager : SingletonBehaviour<SkillManager>
         if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();
 
         return true;
+    }
+
+    // 배운 스킬에 쓴 포인트의 합. 산 뒤에 비용이 바뀌었으면 지금 비용으로 센다
+    public int GetSpentPoint()
+    {
+        return _specs.Where(spec => spec.Level <= GetLevel(spec.Type)).Sum(spec => spec.Cost);
+    }
+
+    // 배운 스킬을 모두 지우고 쓴 포인트를 돌려준다
+    public void ResetAll()
+    {
+        int refund = GetSpentPoint();
+        if (refund == 0 || CurrencyManager.Instance == null) return;
+
+        _levels.Clear();
+        CurrencyManager.Instance.AddSkillPoint(refund);
+        Changed?.Invoke();
+
+        // 배울 때와 같이 포인트와 스킬을 함께 저장한다
+        if (PlayerDataManager.Instance != null) PlayerDataManager.Instance.Save();
     }
 
     // 지금 레벨의 수치. 배우지 않았으면 0

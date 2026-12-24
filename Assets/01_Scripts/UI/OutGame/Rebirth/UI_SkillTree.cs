@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 // 배치 데이터로 노드와 연결선을 만들고, 스킬이나 포인트가 바뀌면 다시 그린다
 public class UI_SkillTree : MonoBehaviour
@@ -14,6 +15,8 @@ public class UI_SkillTree : MonoBehaviour
     [SerializeField] private UI_SkillLink _linkPrefab;
     [SerializeField] private UI_SkillTooltip _tooltip;
     [SerializeField] private UI_SkillConfirm _confirm;
+    [SerializeField] private Button _resetButton;
+    [SerializeField] private UI_SkillResetConfirm _resetConfirm;
 
     // 가장자리 노드의 중심에서 트리 끝까지의 여백
     [SerializeField] private Vector2 _padding = new Vector2(100f, 120f);
@@ -22,6 +25,11 @@ public class UI_SkillTree : MonoBehaviour
     private readonly Dictionary<SkillType, UI_SkillLink> _links = new Dictionary<SkillType, UI_SkillLink>();
     private UI_SkillNode _star;
     private UI_SkillNode _hovered;
+
+    private void Awake()
+    {
+        _resetButton.onClick.AddListener(_resetConfirm.Open);
+    }
 
     private void Start()
     {
@@ -87,6 +95,9 @@ public class UI_SkillTree : MonoBehaviour
             pair.Key.Show(state, $"{skills.GetLevel(pair.Value)} / {skills.GetMaxLevel(pair.Value)}");
             _links[pair.Value].Show(state);
         }
+
+        // 배운 스킬이 없으면 돌려받을 포인트도 없다
+        _resetButton.interactable = skills.GetSpentPoint() > 0;
 
         if (_hovered != null) ShowTooltip(_hovered);
     }
