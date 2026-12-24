@@ -11,11 +11,14 @@ public class UI_SpeechBubble : MonoBehaviour
     // 튀어나올 때 원래 크기를 넘는 정도
     private const float Overshoot = 0.25f;
 
+    // 씬을 막 불러온 프레임은 길어서, 그대로 더하면 튀어나오기도 전에 사라질 수 있다
+    private const float MaxStep = 0.05f;
+
     private float _elapsed;
 
     private void Update()
     {
-        _elapsed += Time.unscaledDeltaTime;
+        _elapsed += Mathf.Min(Time.unscaledDeltaTime, MaxStep);
         if (_elapsed >= _showDuration)
         {
             Hide();

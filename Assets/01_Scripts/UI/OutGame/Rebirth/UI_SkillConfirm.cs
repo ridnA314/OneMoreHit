@@ -36,6 +36,9 @@ public class UI_SkillConfirm : MonoBehaviour
 
     private SkillType _type;
 
+    // 스킬을 배우거나 레벨을 올린 뒤에 알린다
+    public event Action<SkillType> Learned;
+
     private void Awake()
     {
         _cancelButton.onClick.AddListener(Close);
@@ -79,7 +82,7 @@ public class UI_SkillConfirm : MonoBehaviour
     private void Confirm()
     {
         Close();
-        SkillManager.Instance.TryLearn(_type);
+        if (SkillManager.Instance.TryLearn(_type)) Learned?.Invoke(_type);
     }
 
     private void SetMode(Mode mode)

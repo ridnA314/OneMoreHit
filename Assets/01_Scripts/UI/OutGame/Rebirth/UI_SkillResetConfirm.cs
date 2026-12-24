@@ -1,3 +1,4 @@
+using System;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
@@ -12,6 +13,9 @@ public class UI_SkillResetConfirm : MonoBehaviour
     [SerializeField] private TextMeshProUGUI _pointAfterText;
     [SerializeField] private Button _cancelButton;
     [SerializeField] private Button _confirmButton;
+
+    // 스킬을 되돌린 뒤에 알린다
+    public event Action Confirmed;
 
     private void Awake()
     {
@@ -45,5 +49,6 @@ public class UI_SkillResetConfirm : MonoBehaviour
     {
         Close();
         SkillManager.Instance.ResetAll();
+        Confirmed?.Invoke();
     }
 }

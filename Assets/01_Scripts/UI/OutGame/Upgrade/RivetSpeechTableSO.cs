@@ -1,5 +1,3 @@
-using System;
-using System.Collections.Generic;
 using UnityEngine;
 
 public enum RivetSituation
@@ -20,30 +18,8 @@ public enum RivetSituation
     Locked,
 }
 
-// 상황별 리벳의 대사. 여러 줄이면 그중 하나를 무작위로 고른다
+// 상황별 리벳의 대사
 [CreateAssetMenu(fileName = "RivetSpeechTable", menuName = "OneMoreHit/Rivet Speech Table")]
-public class RivetSpeechTableSO : ScriptableObject
+public class RivetSpeechTableSO : SpeechTableSO<RivetSituation>
 {
-    [Serializable]
-    private struct Entry
-    {
-        public RivetSituation Situation;
-        [TextArea] public string[] Lines;
-    }
-
-    [SerializeField] private List<Entry> _entries = new List<Entry>();
-
-    public bool TryPickLine(RivetSituation situation, out string line)
-    {
-        line = null;
-        foreach (Entry entry in _entries)
-        {
-            if (entry.Situation != situation || entry.Lines == null || entry.Lines.Length == 0) continue;
-
-            line = entry.Lines[UnityEngine.Random.Range(0, entry.Lines.Length)];
-            return true;
-        }
-
-        return false;
-    }
 }

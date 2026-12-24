@@ -1,8 +1,9 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
-// 배치 데이터로 노드와 연결선을 만들고, 스킬이나 포인트가 바뀌면 다시 그린다
+// 배치 데이터로 노드와 연결선을 만들고, 스킬이나 포인트가 바뀌면 다시 그린다. 결과는 오른쪽의 여신에게 전한다
 public class UI_SkillTree : MonoBehaviour
 {
     [SerializeField] private UI_SkillTreeViewport _viewport;
@@ -17,6 +18,7 @@ public class UI_SkillTree : MonoBehaviour
     [SerializeField] private UI_SkillConfirm _confirm;
     [SerializeField] private Button _resetButton;
     [SerializeField] private UI_SkillResetConfirm _resetConfirm;
+    [SerializeField] private UI_Goddess _goddess;
 
     // 가장자리 노드의 중심에서 트리 끝까지의 여백
     [SerializeField] private Vector2 _padding = new Vector2(100f, 120f);
@@ -29,6 +31,8 @@ public class UI_SkillTree : MonoBehaviour
     private void Awake()
     {
         _resetButton.onClick.AddListener(_resetConfirm.Open);
+        _confirm.Learned += OnLearned;
+        _resetConfirm.Confirmed += OnReset;
     }
 
     private void Start()
@@ -38,6 +42,7 @@ public class UI_SkillTree : MonoBehaviour
         _viewport.Moved += HideTooltip;
         Refresh();
         _viewport.Fit();
+        _goddess.Say(GetGreeting());
     }
 
     private void OnDestroy()
@@ -105,11 +110,54 @@ public class UI_SkillTree : MonoBehaviour
     private void OpenConfirm(UI_SkillNode node)
     {
         SkillType type = _types[node];
-        if (SkillManager.Instance.GetState(type) == SkillState.Locked) return;
+        if (SkillManager.Instance.GetState(type) == SkillState.Locked)
+        {
+            _goddess.Say(GoddessSituation.Locked);
+            return;
+        }
+
         if (!SkillManager.Instance.TryGetNext(type, out SkillSpec next)) return;
 
         HideTooltip();
         _confirm.Open(type, next, node);
+        if (!IsAffordable(type)) _goddess.Say(GoddessSituation.NotEnoughPoint);
+    }
+
+    private void OnLearned(SkillType type)
+    {
+        _goddess.Say(GetPraise(type));
+    }
+
+    private void OnReset()
+    {
+        _goddess.Say(GoddessSituation.Reset);
+    }
+
+    private GoddessSituation GetGreeting()
+    {
+        if (IsAllCompleted()) return GoddessSituation.AllCompleted;
+
+        return _types.Values.Any(IsAffordable) ? GoddessSituation.GreetAffordable : GoddessSituation.GreetPoor;
+    }
+
+    private GoddessSituation GetPraise(SkillType type)
+    {
+        if (IsAllCompleted()) return GoddessSituation.AllCompleted;
+        if (SkillManager.Instance.GetState(type) == SkillState.Max) return GoddessSituation.Completed;
+
+        return SkillManager.Instance.GetLevel(type) == 1 ? GoddessSituation.Learned : GoddessSituation.Upgraded;
+    }
+
+    private bool IsAllCompleted()
+    {
+        return _types.Values.All(type => SkillManager.Instance.GetState(type) == SkillState.Max);
+    }
+
+    private static bool IsAffordable(SkillType type)
+    {
+        return SkillManager.Instance.GetState(type) != SkillState.Locked
+            && SkillManager.Instance.TryGetNext(type, out SkillSpec next)
+            && CurrencyManager.Instance.SkillPoint >= next.Cost;
     }
 
     private void ShowTooltip(UI_SkillNode node)
