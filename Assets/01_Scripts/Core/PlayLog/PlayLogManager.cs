@@ -67,6 +67,12 @@ public class PlayLogManager : SingletonBehaviour<PlayLogManager>
         Run = run;
     }
 
+    // 새로 시작하면 회차가 1로 돌아가므로, 예전 1회차의 기록에 이어서 적지 않게 한다
+    public void ClearRun()
+    {
+        Run = null;
+    }
+
     // 실패하면 다음 저장 때 최신 값으로 다시 보낸다
     public Task Save()
     {

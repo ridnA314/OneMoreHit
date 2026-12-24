@@ -1,5 +1,6 @@
 using System.Threading.Tasks;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 // 로그인하면 기획 데이터와 진행도를 서버에서 받아 씬이 바뀌어도 들고 있고, 진행도를 다시 서버에 저장한다.
 // 각 매니저는 Awake에서 여기 있는 값을 가져가고, 저장할 때는 여기서 매니저들의 값을 모은다
@@ -19,6 +20,9 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
     private bool _isSaveRequested;
     private float _nextSaveTime;
 
+    // 새로 시작하면 지금 씬의 매니저들은 지워진 값을 들고 있으므로, 씬을 새로 열 때까지 저장하지 않는다
+    private bool _isRestarting;
+
     private bool _isQuitting;
     private bool _canQuit;
 
@@ -32,11 +36,13 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
     private void OnEnable()
     {
         Application.wantsToQuit += OnWantsToQuit;
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
     private void OnDisable()
     {
         Application.wantsToQuit -= OnWantsToQuit;
+        SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 
     private void Update()
@@ -85,10 +91,33 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
         Save();
     }
 
+    // 진행도를 지우고, 플레이 기록은 서버가 따로 옮겨 둔다. 성공하면 부른 쪽이 씬을 새로 열어야 매니저들이 처음 값을 가져간다.
+    // 서버가 지우지 못했으면 false이고, 하던 게임을 이어서 할 수 있다
+    public async Task<bool> Restart()
+    {
+        if (_progress == null || _isRestarting) return false;
+
+        // 보내던 저장이 지운 뒤에 도착하지 않게 한다
+        _isRestarting = true;
+        if (_saveTask != null) await _saveTask;
+
+        ServerResponse<PlayerProgress> response =
+            await ServerClient.Instance.Send<PlayerProgress>("POST", $"/players/{_playerId}/restart");
+        if (!response.IsSuccess)
+        {
+            _isRestarting = false;
+            return false;
+        }
+
+        _progress = response.Body;
+        if (PlayLogManager.Instance != null) PlayLogManager.Instance.ClearRun();
+        return true;
+    }
+
     // 저장 중에 다시 부르면 지금 저장이 끝난 뒤 최신 값으로 한 번 더 저장한다
     public Task Save()
     {
-        if (_progress == null) return Task.CompletedTask;
+        if (_progress == null || _isRestarting) return Task.CompletedTask;
 
         // 저장을 기다리는 사이 씬이 바뀌어 매니저가 사라져도 값을 잃지 않게 지금 모은다
         Capture();
@@ -120,6 +149,11 @@ public class PlayerDataManager : SingletonBehaviour<PlayerDataManager>
         if (GameFlowManager.Instance != null) GameFlowManager.Instance.WriteTo(_progress);
         if (SkillManager.Instance != null) SkillManager.Instance.WriteTo(_progress);
         if (RebirthManager.Instance != null) RebirthManager.Instance.WriteTo(_progress);
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        _isRestarting = false;
     }
 
     private bool OnWantsToQuit()
