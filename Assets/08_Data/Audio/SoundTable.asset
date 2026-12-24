@@ -96,9 +96,9 @@ MonoBehaviour:
     MinInterval: 0.06
     PitchVariation: 0.08
   - Type: 11
-    Clip: {fileID: 0}
+    Clip: {fileID: 8300000, guid: d9b51f06e96086a45b531337d934a528, type: 3}
     Volume: 0.5
-    StartTime: 0
+    StartTime: 0.09
     MinInterval: 1.2
     PitchVariation: 0.06
   - Type: 12
@@ -215,3 +215,15 @@ MonoBehaviour:
     StartTime: 0.048
     MinInterval: 0
     PitchVariation: 0
+  - Type: 31
+    Clip: {fileID: 8300000, guid: b5ee575afe194944b9bcacad92d95f43, type: 3}
+    Volume: 0.4
+    StartTime: 0
+    MinInterval: 0.06
+    PitchVariation: 0.08
+  - Type: 32
+    Clip: {fileID: 8300000, guid: c385dda694ce6154bb04537b276dfb62, type: 3}
+    Volume: 0.5
+    StartTime: 0.16
+    MinInterval: 0.5
+    PitchVariation: 0.06

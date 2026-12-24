@@ -45,4 +45,8 @@ public enum SfxType
     GameOver,
     GameClear,
     Rebirth,
+
+    // 강화 화면에서 대장장이 리벳을 눌렀을 때의 타격음과 목소리
+    RivetHit,
+    RivetHitVoice,
 }
