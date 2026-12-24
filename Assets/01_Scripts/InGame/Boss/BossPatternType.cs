@@ -12,4 +12,7 @@ public enum BossPatternType
 
     // 양단. Looty가 있던 자리로 뛰어올라 검으로 내려친다
     Breaker,
+
+    // 발악. 체력이 얼마 남지 않으면 에너지포를 쏘며 한 바퀴 돈다
+    Nova,
 }

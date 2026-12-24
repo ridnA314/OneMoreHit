@@ -1,0 +1,2482 @@
+fileFormatVersion: 2
+guid: 10d1ef9d9054dc340bf895cd21e0a3cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7333860275745693989
+    second: Maou_Nova_Beam_0
+  - first:
+      213: -6260397929622529681
+    second: Maou_Nova_Beam_1
+  - first:
+      213: 6003714689099465108
+    second: Maou_Nova_Beam_2
+  - first:
+      213: 8499400536887588023
+    second: Maou_Nova_Beam_3
+  - first:
+      213: -4082988730169815430
+    second: Maou_Nova_Beam_4
+  - first:
+      213: -1436667837310529725
+    second: Maou_Nova_Beam_5
+  - first:
+      213: 4712997830608364587
+    second: Maou_Nova_Beam_6
+  - first:
+      213: 3181635234035247006
+    second: Maou_Nova_Beam_7
+  - first:
+      213: 5090357271682642635
+    second: Maou_Nova_Beam_8
+  - first:
+      213: 5924422796868548514
+    second: Maou_Nova_Beam_9
+  - first:
+      213: 1155453525424793564
+    second: Maou_Nova_Beam_10
+  - first:
+      213: 7610028117375366243
+    second: Maou_Nova_Beam_11
+  - first:
+      213: -2693112209423930703
+    second: Maou_Nova_Beam_12
+  - first:
+      213: -6601328950040125575
+    second: Maou_Nova_Beam_13
+  - first:
+      213: 568721785028956951
+    second: Maou_Nova_Beam_14
+  - first:
+      213: -7113447405245773170
+    second: Maou_Nova_Beam_15
+  - first:
+      213: -9021627597716225921
+    second: Maou_Nova_Beam_16
+  - first:
+      213: 6302764085292864951
+    second: Maou_Nova_Beam_17
+  - first:
+      213: 8569561369534625625
+    second: Maou_Nova_Beam_18
+  - first:
+      213: -8204236938544553603
+    second: Maou_Nova_Beam_19
+  - first:
+      213: -3645269346696513726
+    second: Maou_Nova_Beam_20
+  - first:
+      213: 7746593975988382191
+    second: Maou_Nova_Beam_21
+  - first:
+      213: -7037679832232494960
+    second: Maou_Nova_Beam_22
+  - first:
+      213: 8650598869303137797
+    second: Maou_Nova_Beam_23
+  - first:
+      213: 5393324310320542498
+    second: Maou_Nova_Beam_24
+  - first:
+      213: -9136032415292450909
+    second: Maou_Nova_Beam_25
+  - first:
+      213: -6912388531139549515
+    second: Maou_Nova_Beam_26
+  - first:
+      213: 2346209586421484721
+    second: Maou_Nova_Beam_27
+  - first:
+      213: -1296843414131252553
+    second: Maou_Nova_Beam_28
+  - first:
+      213: -4330687582966610415
+    second: Maou_Nova_Beam_29
+  - first:
+      213: 463622470743568663
+    second: Maou_Nova_Beam_30
+  - first:
+      213: 1685608572734396117
+    second: Maou_Nova_Beam_31
+  - first:
+      213: -4906513321521844319
+    second: Maou_Nova_Beam_32
+  - first:
+      213: -6290627123499996342
+    second: Maou_Nova_Beam_33
+  - first:
+      213: -1297144732309460217
+    second: Maou_Nova_Beam_34
+  - first:
+      213: -1093917864160118520
+    second: Maou_Nova_Beam_35
+  - first:
+      213: 1958940988185247502
+    second: Maou_Nova_Beam_36
+  - first:
+      213: 8002670287733182357
+    second: Maou_Nova_Beam_37
+  - first:
+      213: 7714306374441639704
+    second: Maou_Nova_Beam_38
+  - first:
+      213: -5015060855957367871
+    second: Maou_Nova_Beam_39
+  - first:
+      213: -4026287864103486909
+    second: Maou_Nova_Beam_40
+  - first:
+      213: -1089654200289660637
+    second: Maou_Nova_Beam_41
+  - first:
+      213: 3197983578586100728
+    second: Maou_Nova_Beam_42
+  - first:
+      213: -1029972842874483962
+    second: Maou_Nova_Beam_43
+  - first:
+      213: -6234816548342780428
+    second: Maou_Nova_Beam_44
+  - first:
+      213: -6657908454013211221
+    second: Maou_Nova_Beam_45
+  - first:
+      213: -8316525765946746802
+    second: Maou_Nova_Beam_46
+  - first:
+      213: -4398595338432229189
+    second: Maou_Nova_Beam_47
+  - first:
+      213: -8567267534452605373
+    second: Maou_Nova_Beam_48
+  - first:
+      213: -4846007104322324306
+    second: Maou_Nova_Beam_49
+  - first:
+      213: 555146644230607121
+    second: Maou_Nova_Beam_50
+  - first:
+      213: -2878301411432738117
+    second: Maou_Nova_Beam_51
+  - first:
+      213: -400843022176526003
+    second: Maou_Nova_Beam_52
+  - first:
+      213: -4060582599314586381
+    second: Maou_Nova_Beam_53
+  - first:
+      213: -6174738853560005153
+    second: Maou_Nova_Beam_54
+  - first:
+      213: 7124440003311729953
+    second: Maou_Nova_Beam_55
+  - first:
+      213: -8398362562129882416
+    second: Maou_Nova_Beam_56
+  - first:
+      213: 471132788659737654
+    second: Maou_Nova_Beam_57
+  - first:
+      213: 7698797316488441974
+    second: Maou_Nova_Beam_58
+  - first:
+      213: -2764017718853023250
+    second: Maou_Nova_Beam_59
+  - first:
+      213: -4447940649052371531
+    second: Maou_Nova_Beam_60
+  - first:
+      213: -4569605920009022651
+    second: Maou_Nova_Beam_61
+  - first:
+      213: -216893491518579891
+    second: Maou_Nova_Beam_62
+  - first:
+      213: -3183653070902367482
+    second: Maou_Nova_Beam_63
+  - first:
+      213: -3320136874481271063
+    second: Maou_Nova_Beam_64
+  - first:
+      213: 8022431623315070173
+    second: Maou_Nova_Beam_65
+  - first:
+      213: -5578309838989604694
+    second: Maou_Nova_Beam_66
+  - first:
+      213: -2467797164484002595
+    second: Maou_Nova_Beam_67
+  - first:
+      213: 2842020201664462391
+    second: Maou_Nova_Beam_68
+  - first:
+      213: -4768476762960748183
+    second: Maou_Nova_Beam_69
+  - first:
+      213: 205536906520031103
+    second: Maou_Nova_Beam_70
+  - first:
+      213: 7917271543772635422
+    second: Maou_Nova_Beam_71
+  - first:
+      213: 3303441088376079711
+    second: Maou_Nova_Beam_72
+  - first:
+      213: -1347209469129851841
+    second: Maou_Nova_Beam_73
+  - first:
+      213: -6215255699363105560
+    second: Maou_Nova_Beam_74
+  - first:
+      213: 4726435690295972692
+    second: Maou_Nova_Beam_75
+  - first:
+      213: 2766369597841093693
+    second: Maou_Nova_Beam_76
+  - first:
+      213: 9168074158599531665
+    second: Maou_Nova_Beam_77
+  - first:
+      213: -1529773741176418323
+    second: Maou_Nova_Beam_78
+  - first:
+      213: 5184470382056043168
+    second: Maou_Nova_Beam_79
+  - first:
+      213: 2873998598933601277
+    second: Maou_Nova_Beam_80
+  - first:
+      213: 195918390186343416
+    second: Maou_Nova_Beam_81
+  - first:
+      213: 3908493383733243789
+    second: Maou_Nova_Beam_82
+  - first:
+      213: 1894718019482063933
+    second: Maou_Nova_Beam_83
+  - first:
+      213: 9063145763759751418
+    second: Maou_Nova_Beam_84
+  - first:
+      213: -7090185021457855095
+    second: Maou_Nova_Beam_85
+  - first:
+      213: 4699087057297903147
+    second: Maou_Nova_Beam_86
+  - first:
+      213: 1929048579011141644
+    second: Maou_Nova_Beam_87
+  - first:
+      213: 8746582483527984493
+    second: Maou_Nova_Beam_88
+  - first:
+      213: 9007914856429674713
+    second: Maou_Nova_Beam_89
+  - first:
+      213: -4739037602568874700
+    second: Maou_Nova_Beam_90
+  - first:
+      213: 4594114072522436520
+    second: Maou_Nova_Beam_91
+  - first:
+      213: 8685659487805352425
+    second: Maou_Nova_Beam_92
+  - first:
+      213: -694145512643611788
+    second: Maou_Nova_Beam_93
+  - first:
+      213: 3267285322073680949
+    second: Maou_Nova_Beam_94
+  - first:
+      213: 2844154202156621178
+    second: Maou_Nova_Beam_95
+  - first:
+      213: -4814521726730009305
+    second: Maou_Nova_Beam_96
+  - first:
+      213: -6397591103603800667
+    second: Maou_Nova_Beam_97
+  - first:
+      213: -3629175822143117720
+    second: Maou_Nova_Beam_98
+  - first:
+      213: -6278326719391163365
+    second: Maou_Nova_Beam_99
+  - first:
+      213: 7070554351794763359
+    second: Maou_Nova_Beam_100
+  - first:
+      213: -128019617192475069
+    second: Maou_Nova_Beam_101
+  - first:
+      213: -3343304478063109287
+    second: Maou_Nova_Beam_102
+  - first:
+      213: -1362730598400528090
+    second: Maou_Nova_Beam_103
+  - first:
+      213: 4226975688077304796
+    second: Maou_Nova_Beam_104
+  - first:
+      213: -1075224659827215734
+    second: Maou_Nova_Beam_105
+  - first:
+      213: 7200017975314174546
+    second: Maou_Nova_Beam_106
+  - first:
+      213: -573527069436307440
+    second: Maou_Nova_Beam_107
+  - first:
+      213: 3035185063014234026
+    second: Maou_Nova_Beam_108
+  - first:
+      213: -882068162446658965
+    second: Maou_Nova_Beam_109
+  - first:
+      213: 9146154792962187526
+    second: Maou_Nova_Beam_110
+  - first:
+      213: 982568495895993137
+    second: Maou_Nova_Beam_111
+  - first:
+      213: 4275606309875708115
+    second: Maou_Nova_Beam_112
+  - first:
+      213: 7003843007710961945
+    second: Maou_Nova_Beam_113
+  - first:
+      213: 3379597028762085325
+    second: Maou_Nova_Beam_114
+  - first:
+      213: -3783952044166435100
+    second: Maou_Nova_Beam_115
+  - first:
+      213: 7463209627971323074
+    second: Maou_Nova_Beam_116
+  - first:
+      213: 967584332468222038
+    second: Maou_Nova_Beam_117
+  - first:
+      213: 2369687458237896589
+    second: Maou_Nova_Beam_118
+  - first:
+      213: -6923708465798198120
+    second: Maou_Nova_Beam_119
+  - first:
+      213: -5375291758803224812
+    second: Maou_Nova_Beam_120
+  - first:
+      213: 7870759080612282861
+    second: Maou_Nova_Beam_121
+  - first:
+      213: -5716893807046457847
+    second: Maou_Nova_Beam_122
+  - first:
+      213: -3319716136939670321
+    second: Maou_Nova_Beam_123
+  - first:
+      213: -148958182998029931
+    second: Maou_Nova_Beam_124
+  - first:
+      213: 8720336490710480691
+    second: Maou_Nova_Beam_125
+  - first:
+      213: 8715659105595796079
+    second: Maou_Nova_Beam_126
+  - first:
+      213: 6467609602277743581
+    second: Maou_Nova_Beam_127
+  - first:
+      213: 8520088261234087115
+    second: Maou_Nova_Beam_128
+  - first:
+      213: -3653657777366825734
+    second: Maou_Nova_Beam_129
+  - first:
+      213: -3300974242323200486
+    second: Maou_Nova_Beam_130
+  - first:
+      213: 6347734326542031728
+    second: Maou_Nova_Beam_131
+  - first:
+      213: -5262423792852726156
+    second: Maou_Nova_Beam_132
+  - first:
+      213: -711157242974955012
+    second: Maou_Nova_Beam_133
+  - first:
+      213: -2940751698773727442
+    second: Maou_Nova_Beam_134
+  - first:
+      213: -609030327608872961
+    second: Maou_Nova_Beam_135
+  - first:
+      213: -8410435871527026823
+    second: Maou_Nova_Beam_136
+  - first:
+      213: -7461082381599322036
+    second: Maou_Nova_Beam_137
+  - first:
+      213: 7435409570656816983
+    second: Maou_Nova_Beam_138
+  - first:
+      213: 3155577232954050115
+    second: Maou_Nova_Beam_139
+  - first:
+      213: 8874644539456522326
+    second: Maou_Nova_Beam_140
+  - first:
+      213: 8762577313320823860
+    second: Maou_Nova_Beam_141
+  - first:
+      213: -2069879845512659587
+    second: Maou_Nova_Beam_142
+  - first:
+      213: 8184266624236944756
+    second: Maou_Nova_Beam_143
+  - first:
+      213: 7251508335818030180
+    second: Maou_Nova_Beam_144
+  - first:
+      213: 1948341091989469032
+    second: Maou_Nova_Beam_145
+  - first:
+      213: 775647974274460054
+    second: Maou_Nova_Beam_146
+  - first:
+      213: -7437170245192546963
+    second: Maou_Nova_Beam_147
+  - first:
+      213: 4745747614786705278
+    second: Maou_Nova_Beam_148
+  - first:
+      213: -5663642187639155204
+    second: Maou_Nova_Beam_149
+  - first:
+      213: -1588485905937175463
+    second: Maou_Nova_Beam_150
+  - first:
+      213: -1467877374206397403
+    second: Maou_Nova_Beam_151
+  - first:
+      213: -5906754974613455410
+    second: Maou_Nova_Beam_152
+  - first:
+      213: -1884983584846550373
+    second: Maou_Nova_Beam_153
+  - first:
+      213: 5181724355009295710
+    second: Maou_Nova_Beam_154
+  - first:
+      213: -8143738339449943135
+    second: Maou_Nova_Beam_155
+  - first:
+      213: 8762381254006397775
+    second: Maou_Nova_Beam_156
+  - first:
+      213: -1851599018908172259
+    second: Maou_Nova_Beam_157
+  - first:
+      213: 2085509837703370945
+    second: Maou_Nova_Beam_158
+  - first:
+      213: -7425361451810694494
+    second: Maou_Nova_Beam_159
+  - first:
+      213: 4378010874781307630
+    second: Maou_Nova_Beam_160
+  - first:
+      213: -1466152443377209154
+    second: Maou_Nova_Beam_161
+  - first:
+      213: -6033125293839976048
+    second: Maou_Nova_Beam_162
+  - first:
+      213: -7175743297799367994
+    second: Maou_Nova_Beam_163
+  - first:
+      213: 4553440795313972025
+    second: Maou_Nova_Beam_164
+  - first:
+      213: -4552653400825404603
+    second: Maou_Nova_Beam_165
+  - first:
+      213: 5799948771150968363
+    second: Maou_Nova_Beam_166
+  - first:
+      213: 2853100051706672527
+    second: Maou_Nova_Beam_167
+  - first:
+      213: 7685049187730788681
+    second: Maou_Nova_Beam_168
+  - first:
+      213: 4331221182411490778
+    second: Maou_Nova_Beam_169
+  - first:
+      213: 9060566281012351918
+    second: Maou_Nova_Beam_170
+  - first:
+      213: 3874445589153445622
+    second: Maou_Nova_Beam_171
+  - first:
+      213: 6414257797892212138
+    second: Maou_Nova_Beam_172
+  - first:
+      213: 8191216827826738571
+    second: Maou_Nova_Beam_173
+  - first:
+      213: -1533443720943679463
+    second: Maou_Nova_Beam_174
+  - first:
+      213: -3089929985987086500
+    second: Maou_Nova_Beam_175
+  - first:
+      213: -8087922221557503927
+    second: Maou_Nova_Beam_176
+  - first:
+      213: -6624915922652999438
+    second: Maou_Nova_Beam_177
+  - first:
+      213: 1695443505254278867
+    second: Maou_Nova_Beam_178
+  - first:
+      213: 2372148084707537785
+    second: Maou_Nova_Beam_179
+  - first:
+      213: 7725109134617900945
+    second: Maou_Nova_Beam_180
+  - first:
+      213: -7881161548150057919
+    second: Maou_Nova_Beam_181
+  - first:
+      213: -749449509314128014
+    second: Maou_Nova_Beam_182
+  - first:
+      213: 7821868252089028457
+    second: Maou_Nova_Beam_183
+  - first:
+      213: 6994551555511426776
+    second: Maou_Nova_Beam_184
+  - first:
+      213: 2564658067383552112
+    second: Maou_Nova_Beam_185
+  - first:
+      213: -5953329872932147445
+    second: Maou_Nova_Beam_186
+  - first:
+      213: -1587047070323317216
+    second: Maou_Nova_Beam_187
+  - first:
+      213: 7882216654767203980
+    second: Maou_Nova_Beam_188
+  - first:
+      213: -8163748726790979764
+    second: Maou_Nova_Beam_189
+  - first:
+      213: -5048381498437796904
+    second: Maou_Nova_Beam_190
+  - first:
+      213: -5202556626689815505
+    second: Maou_Nova_Beam_191
+  - first:
+      213: -5538100129080859584
+    second: Maou_Nova_Beam_192
+  - first:
+      213: -7668025600799144676
+    second: Maou_Nova_Beam_193
+  - first:
+      213: 590618046931049195
+    second: Maou_Nova_Beam_194
+  - first:
+      213: -3993741041440213085
+    second: Maou_Nova_Beam_195
+  - first:
+      213: 9133656319347271031
+    second: Maou_Nova_Beam_196
+  - first:
+      213: -853890951080185830
+    second: Maou_Nova_Beam_197
+  - first:
+      213: -8882533464518536832
+    second: Maou_Nova_Beam_198
+  - first:
+      213: 5113928442815821653
+    second: Maou_Nova_Beam_199
+  - first:
+      213: -1335698104620347642
+    second: Maou_Nova_Beam_200
+  - first:
+      213: -1125794176726384126
+    second: Maou_Nova_Beam_201
+  - first:
+      213: 8506026060686391893
+    second: Maou_Nova_Beam_202
+  - first:
+      213: 5142906608665282790
+    second: Maou_Nova_Beam_203
+  - first:
+      213: 1142413872079124996
+    second: Maou_Nova_Beam_204
+  - first:
+      213: 4790566781584898946
+    second: Maou_Nova_Beam_205
+  - first:
+      213: 427991566840553800
+    second: Maou_Nova_Beam_206
+  - first:
+      213: 8235656512918666215
+    second: Maou_Nova_Beam_207
+  - first:
+      213: 1168600744541487192
+    second: Maou_Nova_Beam_208
+  - first:
+      213: -4113850996233200243
+    second: Maou_Nova_Beam_209
+  - first:
+      213: 1262264653939497686
+    second: Maou_Nova_Beam_210
+  - first:
+      213: -8162098063441000162
+    second: Maou_Nova_Beam_211
+  - first:
+      213: 8110018424760694217
+    second: Maou_Nova_Beam_212
+  - first:
+      213: 628344017378095112
+    second: Maou_Nova_Beam_213
+  - first:
+      213: -7951266008270166598
+    second: Maou_Nova_Beam_214
+  - first:
+      213: 7686721931784729920
+    second: Maou_Nova_Beam_215
+  - first:
+      213: -8996394469978375730
+    second: Maou_Nova_Beam_216
+  - first:
+      213: -2055612636419780892
+    second: Maou_Nova_Beam_217
+  - first:
+      213: 7936751915141626839
+    second: Maou_Nova_Beam_218
+  - first:
+      213: -2532743636266383912
+    second: Maou_Nova_Beam_219
+  - first:
+      213: -377979217830555931
+    second: Maou_Nova_Beam_220
+  - first:
+      213: -4531384048729200035
+    second: Maou_Nova_Beam_221
+  - first:
+      213: 6374611231126651337
+    second: Maou_Nova_Beam_222
+  - first:
+      213: -5360112280922223903
+    second: Maou_Nova_Beam_223
+  - first:
+      213: 7203820798676222346
+    second: Maou_Nova_Beam_224
+  - first:
+      213: -4623613307901775833
+    second: Maou_Nova_Beam_225
+  - first:
+      213: -5024606720514614633
+    second: Maou_Nova_Beam_226
+  - first:
+      213: 1682155747439959591
+    second: Maou_Nova_Beam_227
+  - first:
+      213: -2654644550330927374
+    second: Maou_Nova_Beam_228
+  - first:
+      213: 4992494568901569646
+    second: Maou_Nova_Beam_229
+  - first:
+      213: -5930802481218988167
+    second: Maou_Nova_Beam_230
+  - first:
+      213: 5076912549647190579
+    second: Maou_Nova_Beam_231
+  - first:
+      213: 7783430158519566128
+    second: Maou_Nova_Beam_232
+  - first:
+      213: -1649639829324330675
+    second: Maou_Nova_Beam_233
+  - first:
+      213: -4833143118987247736
+    second: Maou_Nova_Beam_234
+  - first:
+      213: -1037355781551552890
+    second: Maou_Nova_Beam_235
+  - first:
+      213: -3613802703792696195
+    second: Maou_Nova_Beam_236
+  - first:
+      213: 4973106092644426024
+    second: Maou_Nova_Beam_237
+  - first:
+      213: -4421894335154888157
+    second: Maou_Nova_Beam_238
+  - first:
+      213: 5303915994378829150
+    second: Maou_Nova_Beam_239
+  - first:
+      213: 4221769395523465629
+    second: Maou_Nova_Beam_240
+  - first:
+      213: 1402237392498260316
+    second: Maou_Nova_Beam_241
+  - first:
+      213: 9075363736778027880
+    second: Maou_Nova_Beam_242
+  - first:
+      213: 5279087404864483756
+    second: Maou_Nova_Beam_243
+  - first:
+      213: 2040323934216557214
+    second: Maou_Nova_Beam_244
+  - first:
+      213: 7548664936285240230
+    second: Maou_Nova_Beam_245
+  - first:
+      213: 7779250315700707335
+    second: Maou_Nova_Beam_246
+  - first:
+      213: -6190484459268333062
+    second: Maou_Nova_Beam_247
+  - first:
+      213: 536863641742324861
+    second: Maou_Nova_Beam_248
+  - first:
+      213: -4546269291037268354
+    second: Maou_Nova_Beam_249
+  - first:
+      213: 2286412184363094119
+    second: Maou_Nova_Beam_250
+  - first:
+      213: -5374917740318104420
+    second: Maou_Nova_Beam_251
+  - first:
+      213: -4602569380027376210
+    second: Maou_Nova_Beam_252
+  - first:
+      213: -2892740398640441609
+    second: Maou_Nova_Beam_253
+  - first:
+      213: -655238463511551915
+    second: Maou_Nova_Beam_254
+  - first:
+      213: -5953674818483407186
+    second: Maou_Nova_Beam_255
+  - first:
+      213: 4392867521067670076
+    second: Maou_Nova_Beam_256
+  - first:
+      213: 233400765548338276
+    second: Maou_Nova_Beam_257
+  - first:
+      213: 1886942673497416092
+    second: Maou_Nova_Beam_258
+  - first:
+      213: 512912107903141581
+    second: Maou_Nova_Beam_259
+  - first:
+      213: -8157041049311115843
+    second: Maou_Nova_Beam_260
+  - first:
+      213: -2917628672632213667
+    second: Maou_Nova_Beam_261
+  - first:
+      213: -3642915219875246907
+    second: Maou_Nova_Beam_262
+  - first:
+      213: 76957629536018319
+    second: Maou_Nova_Beam_263
+  - first:
+      213: 5539617541802023174
+    second: Maou_Nova_Beam_264
+  - first:
+      213: 923206225027612913
+    second: Maou_Nova_Beam_265
+  - first:
+      213: -6990517008274672601
+    second: Maou_Nova_Beam_266
+  - first:
+      213: -1967913390683566231
+    second: Maou_Nova_Beam_267
+  - first:
+      213: 8295198042477808266
+    second: Maou_Nova_Beam_268
+  - first:
+      213: 143727925773202458
+    second: Maou_Nova_Beam_269
+  - first:
+      213: -84251153440660591
+    second: Maou_Nova_Beam_270
+  - first:
+      213: 7418940977564978637
+    second: Maou_Nova_Beam_271
+  - first:
+      213: -3314270419918477726
+    second: Maou_Nova_Beam_272
+  - first:
+      213: 7998168616126751993
+    second: Maou_Nova_Beam_273
+  - first:
+      213: -4597383613280610461
+    second: Maou_Nova_Beam_274
+  - first:
+      213: 2649938123489197370
+    second: Maou_Nova_Beam_275
+  - first:
+      213: -1986689601638024018
+    second: Maou_Nova_Beam_276
+  - first:
+      213: -5887932071511689593
+    second: Maou_Nova_Beam_277
+  - first:
+      213: -3359184554684739749
+    second: Maou_Nova_Beam_278
+  - first:
+      213: -922686417557896126
+    second: Maou_Nova_Beam_279
+  - first:
+      213: 2313188725396852048
+    second: Maou_Nova_Beam_280
+  - first:
+      213: 1429845014467420256
+    second: Maou_Nova_Beam_281
+  - first:
+      213: 4195498243382633989
+    second: Maou_Nova_Beam_282
+  - first:
+      213: -253905283721370099
+    second: Maou_Nova_Beam_283
+  - first:
+      213: -4363402698504211160
+    second: Maou_Nova_Beam_284
+  - first:
+      213: -4923786744854722562
+    second: Maou_Nova_Beam_285
+  - first:
+      213: -3335347863916082330
+    second: Maou_Nova_Beam_286
+  - first:
+      213: 3380995142698356406
+    second: Maou_Nova_Beam_287
+  - first:
+      213: 250024879704895281
+    second: Maou_Nova_Beam_288
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8565b3c03741e4d4a838de0e4ae139cd
+      internalID: -7333860275745693989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859045e9d19583e4ca2773e87e0f6ae3
+      internalID: -6260397929622529681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf3ebaa43309654ca5624c8bf5eb274
+      internalID: 6003714689099465108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797bd79d43d6b54409c24f14daadd4e3
+      internalID: 8499400536887588023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f390904f220bc3747a73618e36536e0c
+      internalID: -4082988730169815430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87b32d3f1b069b4b811bdd77078e4ed
+      internalID: -1436667837310529725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36cbc4ddaf58ee94f8a45f307045b3ed
+      internalID: 4712997830608364587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1344
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a55f7ecc23deb464ca7f4f6c447f490e
+      internalID: 3181635234035247006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c0c28c1e9e9bf4e84e32b4914a7e8b
+      internalID: 5090357271682642635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b5cff9fb91ade746b4a768cfb4f0e9c
+      internalID: 5924422796868548514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8255f1db39ddc144ba51033a9e82f260
+      internalID: 1155453525424793564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1efb412f65ec1d34abd9f744e7d98e5c
+      internalID: 7610028117375366243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_12
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8423bb5a4f858c346983a609c22683bb
+      internalID: -2693112209423930703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_13
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a56413385515c941a2d5d0cad133a39
+      internalID: -6601328950040125575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_14
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d129e29eec038ef44864354e93a164cd
+      internalID: 568721785028956951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_15
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1152
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be31a68d37c05db458d5dba30b603f8f
+      internalID: -7113447405245773170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7cfc2a6e1b70c4b8a57e281eea5ea9
+      internalID: -9021627597716225921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c480829752caec4ca353a80b057b401
+      internalID: 6302764085292864951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f44658c17dd2e4bbfbeb68d9d3f398
+      internalID: 8569561369534625625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_19
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ec454b860986344b90a5ec1203df8f
+      internalID: -8204236938544553603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_20
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9a9f7f7919ebd4aa634d03c31c58ca
+      internalID: -3645269346696513726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_21
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde11039d6a8d2943867faa8caec9fd0
+      internalID: 7746593975988382191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_22
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfead6932d520e341bebf18d67988bc7
+      internalID: -7037679832232494960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_23
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 960
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 577b56cd037192b408e58dfa9179555e
+      internalID: 8650598869303137797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af06bfc9925b54a4683fe0b899ada37b
+      internalID: 5393324310320542498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a801264e7cc3c4b45bcc77631b5811da
+      internalID: -9136032415292450909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_26
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84694a3976f4cd246bf057314437473b
+      internalID: -6912388531139549515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_27
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9021641b432bbd4699d6839edfd3ee4
+      internalID: 2346209586421484721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_28
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42cdd6d14fe34bb42b0ae2f363371552
+      internalID: -1296843414131252553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_29
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bfe10ad30c179944bbbc958e172bd5c
+      internalID: -4330687582966610415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_30
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed48344ea7ff024abcbf568d9595109
+      internalID: 463622470743568663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_31
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 768
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c4a6fedd3b10a4196bcca81c9d35ef
+      internalID: 1685608572734396117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0cc1e8b59b78234d9042e5fefc955e2
+      internalID: -4906513321521844319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_33
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7ca79ec8f8f8e43bcd57a908d188d6
+      internalID: -6290627123499996342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_34
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d0fc6b643e26cd4b8441779e82a88bc
+      internalID: -1297144732309460217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_35
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63807bc5b32a3df4fb4c19e4a3262eba
+      internalID: -1093917864160118520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_36
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f8617095e7f122409b698ca74d6a30b
+      internalID: 1958940988185247502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_37
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4573911f4bdb50419b311cacd0ddc78
+      internalID: 8002670287733182357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_38
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 018fa312d769d4a4e9c89b3a22ea4940
+      internalID: 7714306374441639704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_39
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 576
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f46d0ad189209469eaa3d8831f1267
+      internalID: -5015060855957367871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d797d3ec986a247bfdb401dadeb1f7
+      internalID: -4026287864103486909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_41
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 344eb59046ffd46488451ff59a8cc6a3
+      internalID: -1089654200289660637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_42
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a4581ff014b1ee41aa230ee09953250
+      internalID: 3197983578586100728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_43
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f01c11e945ad74f99f1dda87512fd8
+      internalID: -1029972842874483962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_44
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf9f6d2d0e2fb54dbd2c798d3a514e4
+      internalID: -6234816548342780428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_45
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f6b516ea3f29aa469135189b2d2112e
+      internalID: -6657908454013211221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_46
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433be700edac6b84da49fff0d6acca1b
+      internalID: -8316525765946746802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_47
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 384
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd7f73f73403f447ade54780f49e9de
+      internalID: -4398595338432229189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156cab9cbdb977c46b14b08d26149d0d
+      internalID: -8567267534452605373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_49
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0aa4405e3b7e274ba184315f81a5085
+      internalID: -4846007104322324306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_50
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35d191250af9cad4ab4b85fc0fd265a1
+      internalID: 555146644230607121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_51
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260aa8f6a27a38844812219f9ab2d733
+      internalID: -2878301411432738117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_52
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a406b6631d2ad64c83ab612e81ebc47
+      internalID: -400843022176526003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_53
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f0ccb2391d815e41bf46c7da1ccbe2a
+      internalID: -4060582599314586381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_54
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7bbab0c233feb4fac54e76324d3f90
+      internalID: -6174738853560005153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_55
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 192
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cebcbbba672aec4fad7ff552fa7638d
+      internalID: 7124440003311729953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2af51187796e73418de781e5af4420e
+      internalID: -8398362562129882416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_57
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a98794fce7a6346a9f9cdcdea38bea
+      internalID: 471132788659737654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_58
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12816dbc2804c6c47b41ef4fb86da45e
+      internalID: 7698797316488441974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_59
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e05113101ce96645ad09866a3d94bd4
+      internalID: -2764017718853023250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_60
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34dcf88673eaa274587237d87daf1cc2
+      internalID: -4447940649052371531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_61
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e550a14ed71854d47a0b47de4259e25f
+      internalID: -4569605920009022651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_62
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c8c836071df674d9bd898efbcb202d
+      internalID: -216893491518579891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maou_Nova_Beam_63
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 192
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9b7342ac95bdf449f728736f00d8a6
+      internalID: -3183653070902367482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5f9b88acb608da24499bb9c260a31fc4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maou_Nova_Beam_0: -7333860275745693989
+      Maou_Nova_Beam_1: -6260397929622529681
+      Maou_Nova_Beam_10: 1155453525424793564
+      Maou_Nova_Beam_11: 7610028117375366243
+      Maou_Nova_Beam_12: -2693112209423930703
+      Maou_Nova_Beam_13: -6601328950040125575
+      Maou_Nova_Beam_14: 568721785028956951
+      Maou_Nova_Beam_15: -7113447405245773170
+      Maou_Nova_Beam_16: -9021627597716225921
+      Maou_Nova_Beam_17: 6302764085292864951
+      Maou_Nova_Beam_18: 8569561369534625625
+      Maou_Nova_Beam_19: -8204236938544553603
+      Maou_Nova_Beam_2: 6003714689099465108
+      Maou_Nova_Beam_20: -3645269346696513726
+      Maou_Nova_Beam_21: 7746593975988382191
+      Maou_Nova_Beam_22: -7037679832232494960
+      Maou_Nova_Beam_23: 8650598869303137797
+      Maou_Nova_Beam_24: 5393324310320542498
+      Maou_Nova_Beam_25: -9136032415292450909
+      Maou_Nova_Beam_26: -6912388531139549515
+      Maou_Nova_Beam_27: 2346209586421484721
+      Maou_Nova_Beam_28: -1296843414131252553
+      Maou_Nova_Beam_29: -4330687582966610415
+      Maou_Nova_Beam_3: 8499400536887588023
+      Maou_Nova_Beam_30: 463622470743568663
+      Maou_Nova_Beam_31: 1685608572734396117
+      Maou_Nova_Beam_32: -4906513321521844319
+      Maou_Nova_Beam_33: -6290627123499996342
+      Maou_Nova_Beam_34: -1297144732309460217
+      Maou_Nova_Beam_35: -1093917864160118520
+      Maou_Nova_Beam_36: 1958940988185247502
+      Maou_Nova_Beam_37: 8002670287733182357
+      Maou_Nova_Beam_38: 7714306374441639704
+      Maou_Nova_Beam_39: -5015060855957367871
+      Maou_Nova_Beam_4: -4082988730169815430
+      Maou_Nova_Beam_40: -4026287864103486909
+      Maou_Nova_Beam_41: -1089654200289660637
+      Maou_Nova_Beam_42: 3197983578586100728
+      Maou_Nova_Beam_43: -1029972842874483962
+      Maou_Nova_Beam_44: -6234816548342780428
+      Maou_Nova_Beam_45: -6657908454013211221
+      Maou_Nova_Beam_46: -8316525765946746802
+      Maou_Nova_Beam_47: -4398595338432229189
+      Maou_Nova_Beam_48: -8567267534452605373
+      Maou_Nova_Beam_49: -4846007104322324306
+      Maou_Nova_Beam_5: -1436667837310529725
+      Maou_Nova_Beam_50: 555146644230607121
+      Maou_Nova_Beam_51: -2878301411432738117
+      Maou_Nova_Beam_52: -400843022176526003
+      Maou_Nova_Beam_53: -4060582599314586381
+      Maou_Nova_Beam_54: -6174738853560005153
+      Maou_Nova_Beam_55: 7124440003311729953
+      Maou_Nova_Beam_56: -8398362562129882416
+      Maou_Nova_Beam_57: 471132788659737654
+      Maou_Nova_Beam_58: 7698797316488441974
+      Maou_Nova_Beam_59: -2764017718853023250
+      Maou_Nova_Beam_6: 4712997830608364587
+      Maou_Nova_Beam_60: -4447940649052371531
+      Maou_Nova_Beam_61: -4569605920009022651
+      Maou_Nova_Beam_62: -216893491518579891
+      Maou_Nova_Beam_63: -3183653070902367482
+      Maou_Nova_Beam_7: 3181635234035247006
+      Maou_Nova_Beam_8: 5090357271682642635
+      Maou_Nova_Beam_9: 5924422796868548514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

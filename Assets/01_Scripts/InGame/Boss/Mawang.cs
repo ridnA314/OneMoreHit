@@ -14,6 +14,7 @@ public class Mawang : MonoBehaviour, IHealth, IHittable
     public IReadOnlyList<BossPattern> Patterns { get; private set; }
     public float CurrentHealth { get; private set; }
     public float MaxHealth => _status.MaxHealth;
+    public float HealthRatio => CurrentHealth / MaxHealth;
     public float AttackPower => _status.AttackPower;
     public float MoveSpeed => _status.MoveSpeed;
     public float ActionInterval => _status.ActionInterval;

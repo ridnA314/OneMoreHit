@@ -15,6 +15,7 @@ public class MawangController : MonoBehaviour
     [SerializeField] private SpriteTint _tint;
     [SerializeField] private AreaWarning _warningPrefab;
     [SerializeField] private Meteor _meteorPrefab;
+    [SerializeField] private NovaBeam _novaBeam;
     [SerializeField] private CameraShaker _cameraShaker;
 
     // 발이 닿을 수 있는 바닥(월드 좌표)
@@ -42,6 +43,7 @@ public class MawangController : MonoBehaviour
     public MawangAnimation Animation => _animation;
     public SpriteTint Tint => _tint;
     public Meteor MeteorPrefab => _meteorPrefab;
+    public NovaBeam NovaBeam => _novaBeam;
     public SpriteRenderer SpriteRenderer => _spriteRenderer;
     public float DeathDuration => _deathDuration;
 
@@ -72,6 +74,7 @@ public class MawangController : MonoBehaviour
         _patternStates[BossPatternType.Stomp] = new MawangStompState(this);
         _patternStates[BossPatternType.MeteorFall] = new MawangMeteorFallState(this);
         _patternStates[BossPatternType.Breaker] = new MawangBreakerState(this);
+        _patternStates[BossPatternType.Nova] = new MawangNovaState(this);
     }
 
     private void OnEnable()
@@ -138,7 +141,7 @@ public class MawangController : MonoBehaviour
     public bool TryPickPattern(out BossPattern pattern)
     {
         float distance = GroundArea.GetDistance(Position, _looty.GroundPosition);
-        return BossPatternPicker.TryPick(Mawang.Patterns, distance, IsReady, out pattern);
+        return BossPatternPicker.TryPick(Mawang.Patterns, distance, Mawang.HealthRatio, IsReady, out pattern);
     }
 
     // 멈출 거리까지 다가갔으면 false

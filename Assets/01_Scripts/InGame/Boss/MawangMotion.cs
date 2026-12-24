@@ -7,4 +7,7 @@ public enum MawangMotion
     Stomping,
     MeteorPulling,
     Breaking,
+
+    // 언제나 오른쪽에서 시작해 한 바퀴 돌므로 East만 있다
+    NovaCasting,
 }

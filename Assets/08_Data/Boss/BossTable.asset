@@ -26,6 +26,7 @@ MonoBehaviour:
     Windup: 0
     Cooldown: 0
     Weight: 50
+    HealthThreshold: 0
   - Pattern: 1
     DamageMultiplier: 1.5
     MinRange: 0
@@ -34,6 +35,7 @@ MonoBehaviour:
     Windup: 0.5
     Cooldown: 6
     Weight: 30
+    HealthThreshold: 0
   - Pattern: 2
     DamageMultiplier: 2
     MinRange: 2
@@ -42,6 +44,7 @@ MonoBehaviour:
     Windup: 0.4
     Cooldown: 9
     Weight: 30
+    HealthThreshold: 0
   - Pattern: 3
     DamageMultiplier: 3
     MinRange: 2
@@ -50,3 +53,13 @@ MonoBehaviour:
     Windup: 0.4
     Cooldown: 14
     Weight: 20
+    HealthThreshold: 0
+  - Pattern: 4
+    DamageMultiplier: 3
+    MinRange: 0
+    MaxRange: 7
+    HitRange: 5.5
+    Windup: 1
+    Cooldown: 15
+    Weight: 40
+    HealthThreshold: 0.3

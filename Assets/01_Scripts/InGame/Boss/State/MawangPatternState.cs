@@ -10,6 +10,9 @@ public abstract class MawangPatternState : MawangState
 
     protected abstract MawangMotion Motion { get; }
 
+    // 모션을 시작할 때 바라보는 방향
+    protected virtual FacingDirection StartFacing => Boss.GetFacingToLooty();
+
     // 모션의 길이와, 모션을 시작한 뒤 때리는 시점(초)
     protected abstract float Duration { get; }
     protected abstract float HitTime { get; }
@@ -35,7 +38,7 @@ public abstract class MawangPatternState : MawangState
     {
         _hasHit = false;
         _nextSound = 0;
-        Boss.Animation.Play(Motion, Boss.GetFacingToLooty());
+        Boss.Animation.Play(Motion, StartFacing);
     }
 
     protected override void OnTick(float deltaTime)

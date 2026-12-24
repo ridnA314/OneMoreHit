@@ -24,4 +24,7 @@ public struct BossPattern
 
     // 쓸 수 있는 패턴이 여럿이면 이 값에 비례해 고른다
     public int Weight;
+
+    // 남은 체력의 비율이 이 값 이하일 때만 고른다. 0이면 체력과 상관없이 고른다
+    public float HealthThreshold;
 }
