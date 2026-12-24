@@ -152,10 +152,7 @@ public class MawangController : MonoBehaviour
 
     public FacingDirection GetFacingToLooty()
     {
-        Vector2 offset = _looty.GroundPosition - Position;
-        if (Mathf.Abs(offset.x) >= Mathf.Abs(offset.y)) return offset.x < 0f ? FacingDirection.West : FacingDirection.East;
-
-        return offset.y < 0f ? FacingDirection.South : FacingDirection.North;
+        return (_looty.GroundPosition - Position).ToFacing();
     }
 
     // 바닥의 이 위치가 마왕의 발 뒤로 완전히 넘어갔는지
