@@ -76,5 +76,8 @@ public class UI_UpgradeSlot : MonoBehaviour
         // 살 수 없어도 누르면 리벳이 이유를 알려 주므로 버튼은 막지 않고 모양만 바꾼다
         _buyButton.image.sprite = isAffordable ? _affordableSprite : _unaffordableSprite;
         _buyButton.transition = isAffordable ? Selectable.Transition.SpriteSwap : Selectable.Transition.None;
+
+        // SpriteSwap이 누르거나 가리킬 때 덮어씌운 그림은 None으로 바꿔도 남아 있어 직접 지운다
+        if (!isAffordable) _buyButton.image.overrideSprite = null;
     }
 }
