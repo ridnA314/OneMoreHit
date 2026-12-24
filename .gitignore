@@ -105,5 +105,7 @@ $RECYCLE.BIN/
 
 # 재배포 비허용 에셋을 추가할 시, 하단에 경로 추가
 # 예시)
-#/Assets/99.ThirdParty/Feel/
-#/Assets/99.ThirdParty/Feel.meta
+#/Assets/99_ThirdParty/Feel/
+#/Assets/99_ThirdParty/Feel.meta
+/Assets/99_ThirdParty/Audio/
+/Assets/99_ThirdParty/Audio.meta
