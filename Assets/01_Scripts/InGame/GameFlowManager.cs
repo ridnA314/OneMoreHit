@@ -24,6 +24,7 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
     // 파밍 제한 시간에 다가간 비율(0~1)
     public float FarmingProgress => Mathf.Clamp01((float)(FarmingTimer / _farmingTimeLimit));
+    public double FarmingTimeLeft => Math.Max(0, _farmingTimeLimit - FarmingTimer);
     public double BossTimeLeft => Math.Max(0, _bossTimeLimit - BossTimer);
     public double ClearTime => FarmingTimer + BossTimer;
 

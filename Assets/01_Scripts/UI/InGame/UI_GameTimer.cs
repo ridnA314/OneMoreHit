@@ -2,7 +2,7 @@ using System;
 using TMPro;
 using UnityEngine;
 
-// 파밍하는 동안에는 이번 회차에 흐른 시간을, 마왕전에서는 남은 시간을 보여 준다
+// 파밍하는 동안에는 남은 파밍 시간을, 마왕전에서는 남은 마왕전 시간을 보여 준다
 public class UI_GameTimer : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI _timerText;
@@ -28,16 +28,13 @@ public class UI_GameTimer : MonoBehaviour
         GameFlowManager gameFlow = GameFlowManager.Instance;
         if (gameFlow == null) return;
 
-        if (gameFlow.IsBossBattle)
-        {
-            // 0초로 보이는 순간 시간이 다하도록 올림한다
-            _timerText.text = Format(Math.Ceiling(gameFlow.BossTimeLeft));
-            _timerText.color = _normalColor;
-            return;
-        }
+        bool isBossBattle = gameFlow.IsBossBattle;
 
-        _timerText.text = Format(gameFlow.FarmingTimer);
-        _timerText.color = Color.Lerp(_normalColor, _dangerColor, _dangerMeter.ImminentProgress);
+        // 0초로 보이는 순간 시간이 다하도록 올림한다
+        _timerText.text = Format(Math.Ceiling(isBossBattle ? gameFlow.BossTimeLeft : gameFlow.FarmingTimeLeft));
+        _timerText.color = isBossBattle
+            ? _normalColor
+            : Color.Lerp(_normalColor, _dangerColor, _dangerMeter.ImminentProgress);
     }
 
     private static string Format(double seconds)
