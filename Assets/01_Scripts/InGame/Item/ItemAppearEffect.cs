@@ -4,6 +4,7 @@ using UnityEngine;
 public class ItemAppearEffect : MonoBehaviour
 {
     [SerializeField] private Transform _visual;
+    [SerializeField] private GroundShadow _shadow;
     [SerializeField] private float _duration = 0.45f;
     [SerializeField] private float _riseHeight = 1f;
     [SerializeField] private float _floatHeight = 0.06f;
@@ -33,7 +34,9 @@ public class ItemAppearEffect : MonoBehaviour
         float height = progress < 1f
             ? 4f * _riseHeight * progress * (1f - progress)
             : _floatHeight * Mathf.Sin((_elapsed - _duration) * _floatSpeed);
-        _visual.localPosition = _restPosition + _launchOffset * (1f - progress) + Vector3.up * height;
+        Vector3 offset = _launchOffset * (1f - progress);
+        _visual.localPosition = _restPosition + offset + Vector3.up * height;
+        _shadow.Place(offset, height);
     }
 
     // 이 위치(월드 좌표)에서 튀어나와 제자리로 날아간다

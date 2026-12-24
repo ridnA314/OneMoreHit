@@ -4,6 +4,7 @@ using UnityEngine;
 public class BundleAppearEffect : MonoBehaviour
 {
     [SerializeField] private Transform _visual;
+    [SerializeField] private GroundShadow _shadow;
     [SerializeField] private float _duration = 0.7f;
     [SerializeField] private float _dropHeight = 1.2f;
     [SerializeField] private float _squash = 0.3f;
@@ -52,6 +53,7 @@ public class BundleAppearEffect : MonoBehaviour
     {
         float height = _dropHeight * (1f - EaseOutBounce(progress));
         _visual.localPosition = _restPosition + Vector3.up * height;
+        _shadow.Place(Vector2.zero, height);
 
         float pop = Mathf.SmoothStep(0f, 1f, progress / PopRatio);
         float squash = GetSquash(progress);
