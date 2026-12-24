@@ -72,7 +72,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `Assets/00_Scenes/GameScene.unity`: 플레이 씬. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `EventSystem`이 있고, 매니저는 `---Manager---`, UI는 `---UI---` 아래에 둔다.
 - `Assets/00_Scenes/RebirthScene.unity`: 환생 화면. `UI_RebirthScreen` 프리팹(배경, 여신, 스킬 트리, 확인 팝업)과, `GameScene`과 같은 매니저 중 진행도를 다루는 것들이 있다. 환생하면 `GameScene`으로 돌아간다.
 - 파밍 시간이 다 되면 `BossBattleDirector`가 암전 뒤에 `_farmingObjects`를 끄고 `_battleObjects`(`Mawang`, `Battle_Canvas`)를 켠다. 파밍 중에만 보일 오브젝트를 추가하면 `_farmingObjects`에도 넣는다. 위험 연출은 모두 `DangerMeter`의 값을 따른다.
-- 마왕 호출 버튼(`UI_BossCallButton`)은 `GameFlowManager.CallBoss()`로 파밍 시간을 제한 시간으로 건너뛰고 상태를 `BossCall`로 바꾼다. 누적 플레이 시간(`play_time`)은 건드리지 않는다. 연출은 `BossCallDirector`가 하고, 끝나면 `StartBossIntro()`로 평소의 마왕 등장 연출에 이어 붙인다. 이때 때리는 것은 `ClickType.BossCall`이라 눈물 게이지를 채우지 않는다.
+- 화면의 시간(`UI_GameTimer`)은 남은 시간이라 0으로 줄어들지만, `GameFlowManager.FarmingTimer`와 `players.run_time`, 플레이 기록은 모두 파밍한 시간이라 0에서 늘어난다. 남은 시간은 `FarmingTimeLeft`로 읽는다.
+- 마왕 호출 버튼(`UI_BossCallButton`)은 확인 팝업(`UI_BossCallConfirm`)에서 확인하면 `GameFlowManager.CallBoss()`로 파밍 시간을 제한 시간으로 건너뛰고 상태를 `BossCall`로 바꾼다. 누적 플레이 시간(`play_time`)은 건드리지 않는다. 연출은 `BossCallDirector`가 하고, 끝나면 `StartBossIntro()`로 평소의 마왕 등장 연출에 이어 붙인다. 이때 때리는 것은 `ClickType.BossCall`이라 눈물 게이지를 채우지 않는다.
 - `GameScene`의 ESC는 일시 정지 화면(`UI_PauseScreen`)이 가장 먼저 받는다. ESC로 닫는 메뉴를 추가하면 `GameFlowManager.IsPlaying`일 때만 열고 `Pause()`를 부른다. 그래야 메뉴를 닫은 ESC가 일시 정지 화면까지 열지 않는다.
 - `AccountManager` 오브젝트는 씬이 바뀌어도 남는다. `GameScene`을 바로 재생하면 없으므로 거기 붙은 매니저들의 `Instance`가 `null`일 수 있다.
 
