@@ -72,6 +72,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `Assets/00_Scenes/GameScene.unity`: 플레이 씬. 오브젝트는 `Looty`, `Mamong`(각각 SpriteRenderer + Animator), 정사영 `Main Camera`(size 5), `Global Light 2D`, `EventSystem`이 있고, 매니저는 `---Manager---`, UI는 `---UI---` 아래에 둔다.
 - `Assets/00_Scenes/RebirthScene.unity`: 환생 화면. `UI_RebirthScreen` 프리팹(배경, 여신, 스킬 트리, 확인 팝업)과, `GameScene`과 같은 매니저 중 진행도를 다루는 것들이 있다. 환생하면 `GameScene`으로 돌아간다.
 - 파밍 시간이 다 되면 `BossBattleDirector`가 암전 뒤에 `_farmingObjects`를 끄고 `_battleObjects`(`Mawang`, `Battle_Canvas`)를 켠다. 파밍 중에만 보일 오브젝트를 추가하면 `_farmingObjects`에도 넣는다. 위험 연출은 모두 `DangerMeter`의 값을 따른다.
+- 마왕 호출 버튼(`UI_BossCallButton`)은 `GameFlowManager.CallBoss()`로 파밍 시간을 제한 시간으로 건너뛰고 상태를 `BossCall`로 바꾼다. 누적 플레이 시간(`play_time`)은 건드리지 않는다. 연출은 `BossCallDirector`가 하고, 끝나면 `StartBossIntro()`로 평소의 마왕 등장 연출에 이어 붙인다. 이때 때리는 것은 `ClickType.BossCall`이라 눈물 게이지를 채우지 않는다.
 - `GameScene`의 ESC는 일시 정지 화면(`UI_PauseScreen`)이 가장 먼저 받는다. ESC로 닫는 메뉴를 추가하면 `GameFlowManager.IsPlaying`일 때만 열고 `Pause()`를 부른다. 그래야 메뉴를 닫은 ESC가 일시 정지 화면까지 열지 않는다.
 - `AccountManager` 오브젝트는 씬이 바뀌어도 남는다. `GameScene`을 바로 재생하면 없으므로 거기 붙은 매니저들의 `Instance`가 `null`일 수 있다.
 
@@ -80,7 +81,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | 오브젝트 | 스프라이트 시트 (`03_Sprites`) | 컨트롤러 (`04_Animations`) | 클립 |
 |---|---|---|---|
 | Looty | `hero_idle_4dir`, `hero_walk_4dir`, `hero_attack_4dir` | `Looty/Looty.controller` | `Looty{Idle,Walk,Attack}{U,D,L,R}` (12개) |
-| Mamong | `chibi_demon_idle`, `chibi_demon_hit`, `chibi_demon_cry` | `Mamong/Mamong.controller` | `Mamong{Idle,Hit,Cry}` |
+| Mamong | `chibi_demon_idle`, `chibi_demon_hit`, `chibi_demon_cry` | `Mamong/Mamong.controller` | `Mamong{Idle,Hit,Cry,Wail,Bawl}` |
 | Mawang | `Mawang/Maou_{idle,walk,Attack}_4dir`, `Mawang/Maou_{Stomp,Breaker}_{Left,Right,Up,Down}`, `Mawang/Maou_MeteorPull_{Left,Right,Up,Down}_WithFX` | `Mawang/Mawang.controller` | `Mawang{Idle,Walk,Attack,Stomp,MeteorPull,Breaker}{U,D,L,R}` (24개) |
 
 - 스프라이트는 모두 Multiple 모드(`spriteMode: 2`)로 슬라이스되어 있고 PPU 100이다. 마왕은 그림이 커서 `idle`, `walk`, `Stomp`가 PPU 400, `MeteorPull`과 `Breaker`가 PPU 200이다(`Attack`은 100).
