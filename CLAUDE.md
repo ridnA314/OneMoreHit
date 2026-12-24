@@ -40,7 +40,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - 효과음은 `SfxManager.Play(SfxType)`, 배경음악은 `BgmManager.Play(BgmType)`로 튼다. 둘은 `02_Prefabs/Audio/AudioManager` 프리팹에 있고, 세 씬에 모두 놓여 있어 어느 씬을 바로 재생해도 소리가 난다. 씬이 바뀌어도 하나만 남는다. 멀리서 들리는 발소리(`DangerRumble`)만 자기 `AudioSource`를 쓴다.
 - 클립, 볼륨, 재생 간격, 높낮이 폭은 `08_Data/Audio/SoundTable`에서 조정한다. MP3는 앞의 0.048초가 비어 있어 효과음의 `StartTime`으로 건너뛴다.
-- 소리를 추가하려면 `SfxType`이나 `BgmType`의 맨 뒤에 넣고 `SoundTable`에 행을 만든다. 순서를 숫자로 저장하므로 바꾸지 않는다. 클립이 빈 행은 소리를 내지 않는다. `MamongWhimper`(맞을 때의 "우엥")와 `MamongCry`(크게 우는 소리)는 아직 클립이 없다.
+- 소리를 추가하려면 `SfxType`이나 `BgmType`의 맨 뒤에 넣고 `SoundTable`에 행을 만든다. 순서를 숫자로 저장하므로 바꾸지 않는다. 클립이 빈 행은 소리를 내지 않는다. `MamongCry`(크게 우는 소리)는 아직 클립이 없다.
+- `MamongWhimper`, `RivetHit`, `RivetHitVoice`의 클립은 재배포할 수 없어 git에서 제외한 `99_ThirdParty/Audio`에 있다. 다른 PC에는 `.meta`까지 함께 복사해야 `SoundTable`의 연결이 유지되고, 없으면 그 소리만 나지 않는다.
 - 효과음과 배경음악은 `forceToMono`와 정규화를 켜고 볼륨은 표에서 줄인다. 이 설정을 끄거나 켜면 크기가 달라지므로 볼륨도 다시 맞춘다. 배경음악은 `CompressedInMemory`로 둔다.
 - 반복하는 배경음악은 WAV로 넣는다. MP3는 앞뒤에 무음이 붙어 반복할 때마다 끊긴다. 웹 빌드는 AAC로 압축되어 WAV도 10~28ms가 빈다. `OMH_Main`은 받은 파일이 MP3뿐이다.
 - 새 버튼에는 `UI_ButtonSound`를 붙이고 타이틀, 메인, 환생 중 맞는 소리를 고른다.
