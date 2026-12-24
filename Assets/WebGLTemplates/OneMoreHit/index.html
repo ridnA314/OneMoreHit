@@ -76,6 +76,17 @@
       document.addEventListener("fullscreenchange", fitCanvas);
       fitCanvas();
 
+      // 배율이 다른 모니터로 창을 옮기면 창 크기는 그대로라 resize가 오지 않는다
+      let fittedRatio = window.devicePixelRatio;
+      function watchPixelRatio() {
+        if (fittedRatio !== window.devicePixelRatio) {
+          fittedRatio = window.devicePixelRatio;
+          fitCanvas();
+        }
+        requestAnimationFrame(watchPixelRatio);
+      }
+      watchPixelRatio();
+
       const buildUrl = "Build";
       const config = {
         arguments: [],
