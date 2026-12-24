@@ -6,9 +6,19 @@ public class UI_Rivet : MonoBehaviour, IPointerClickHandler
 {
     [SerializeField] private Animator _animator;
     [SerializeField] private UI_SpeechBubble _speechBubble;
-    [SerializeField] private RivetSpeechTableSO _speechTable;
+    [SerializeField] private RivetSpeechTableSO _localSpeechTable;
 
     private static readonly int TapState = Animator.StringToHash("RivetTap");
+
+    private ISpeechTable<RivetSituation> _speechTable;
+
+    private void Awake()
+    {
+        GameData gameData = PlayerDataManager.GameData;
+        _speechTable = gameData != null && gameData.HasRivetSpeeches
+            ? gameData
+            : (ISpeechTable<RivetSituation>)_localSpeechTable;
+    }
 
     public void OnPointerClick(PointerEventData eventData)
     {
@@ -21,7 +31,7 @@ public class UI_Rivet : MonoBehaviour, IPointerClickHandler
 
     public void Say(RivetSituation situation)
     {
-        if (!_speechTable.TryPickLine(situation, out string line)) return;
+        if (!SpeechPicker.TryPick(_speechTable, situation, out string line)) return;
 
         _speechBubble.Show(line);
     }

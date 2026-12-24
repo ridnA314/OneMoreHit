@@ -5,7 +5,17 @@ using UnityEngine.EventSystems;
 public class UI_Goddess : MonoBehaviour, IPointerClickHandler
 {
     [SerializeField] private UI_SpeechBubble _speechBubble;
-    [SerializeField] private GoddessSpeechTableSO _speechTable;
+    [SerializeField] private GoddessSpeechTableSO _localSpeechTable;
+
+    private ISpeechTable<GoddessSituation> _speechTable;
+
+    private void Awake()
+    {
+        GameData gameData = PlayerDataManager.GameData;
+        _speechTable = gameData != null && gameData.HasGoddessSpeeches
+            ? gameData
+            : (ISpeechTable<GoddessSituation>)_localSpeechTable;
+    }
 
     public void OnPointerClick(PointerEventData eventData)
     {
@@ -14,7 +24,7 @@ public class UI_Goddess : MonoBehaviour, IPointerClickHandler
 
     public void Say(GoddessSituation situation)
     {
-        if (!_speechTable.TryPickLine(situation, out string line)) return;
+        if (!SpeechPicker.TryPick(_speechTable, situation, out string line)) return;
 
         _speechBubble.Show(line);
     }

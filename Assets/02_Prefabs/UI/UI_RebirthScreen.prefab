@@ -2169,7 +2169,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI_Goddess
   _speechBubble: {fileID: 1859240343161707328}
-  _speechTable: {fileID: 11400000, guid: 593dca56be8ac664eb22121a88e311e7, type: 2}
+  _localSpeechTable: {fileID: 11400000, guid: 593dca56be8ac664eb22121a88e311e7, type: 2}
 --- !u!1 &2698200923802691689
 GameObject:
   m_ObjectHideFlags: 0

@@ -455,4 +455,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI_Rivet
   _animator: {fileID: 2577922266021615942}
   _speechBubble: {fileID: 3363622398266017821}
-  _speechTable: {fileID: 11400000, guid: bb519f13fdf43204c8d6f3238ab77a94, type: 2}
+  _localSpeechTable: {fileID: 11400000, guid: bb519f13fdf43204c8d6f3238ab77a94, type: 2}
