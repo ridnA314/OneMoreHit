@@ -86,16 +86,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 |---|---|---|---|
 | Looty | `hero_idle_4dir`, `hero_walk_4dir`, `hero_attack_4dir` | `Looty/Looty.controller` | `Looty{Idle,Walk,Attack}{U,D,L,R}` (12개) |
 | Mamong | `chibi_demon_idle`, `chibi_demon_hit`, `chibi_demon_cry` | `Mamong/Mamong.controller` | `Mamong{Idle,Hit,Cry,Wail,Bawl}` |
-| Mawang | `Mawang/Maou_{idle,walk,Attack}_4dir`, `Mawang/Maou_{Stomp,Breaker}_{Left,Right,Up,Down}`, `Mawang/Maou_MeteorPull_{Left,Right,Up,Down}_WithFX`, `Mawang/Maou_Nova_Cast` | `Mawang/Mawang.controller` | `Mawang{Idle,Walk,Attack,Stomp,MeteorPull,Breaker}{U,D,L,R}` (24개), `MawangNova` |
+| Mawang | `Mawang/Maou_{idle,walk,Attack}_4dir`, `Mawang/Maou_{Stomp,Breaker}_{Left,Right,Up,Down}`, `Mawang/Maou_MeteorPull_{Left,Right,Up,Down}_WithFX`, `Mawang/Maou_{Nova,GroundSlam,Groggy}_Cast` | `Mawang/Mawang.controller` | `Mawang{Idle,Walk,Attack,Stomp,MeteorPull,Breaker}{U,D,L,R}` (24개), `MawangNova`, `MawangShockWave`, `MawangGroggy{Collapse,Loop,Recover}` |
 
-- 스프라이트는 모두 Multiple 모드(`spriteMode: 2`)로 슬라이스되어 있고 PPU 100이다. 마왕은 그림이 커서 `idle`, `walk`, `Stomp`가 PPU 400, `MeteorPull`과 `Breaker`가 PPU 200이다(`Attack`과 `Nova_Cast`는 100).
-- 방향별로 나뉜 마왕 시트 12장은 `Mawang/MawangPatterns.spriteatlasv2`로 묶어 여백만큼 메모리를 줄인다. 처음 묶거나 플랫폼을 바꾸면 몇 분 걸린다. 발악의 그림 두 장(`Maou_Nova_Cast`, `FX/Nova/Maou_Nova_Beam`)은 이 아틀라스를 다시 묶지 않도록 `MawangNova.spriteatlasv2`로 따로 묶었다.
+- 스프라이트는 모두 Multiple 모드(`spriteMode: 2`)로 슬라이스되어 있고 PPU 100이다. 마왕은 그림이 커서 `idle`, `walk`, `Stomp`가 PPU 400, `MeteorPull`과 `Breaker`가 PPU 200이다(`Attack`과 `_Cast`로 끝나는 시트는 100).
+- 방향별로 나뉜 마왕 시트 12장은 `Mawang/MawangPatterns.spriteatlasv2`로 묶어 여백만큼 메모리를 줄인다. 처음 묶거나 플랫폼을 바꾸면 몇 분 걸린다. 발악의 그림 두 장(`Maou_Nova_Cast`, `FX/Nova/Maou_Nova_Beam`)은 이 아틀라스를 다시 묶지 않도록 `MawangNova.spriteatlasv2`로, 충격파와 그로기의 그림 여섯 장은 `MawangShockWave.spriteatlasv2`로 따로 묶었다.
 - 크기는 루트의 `localScale`로 조정한다(`Looty`와 `Mamong` 0.8, `Mawang` 프리팹 1.25). 바꾸면 `LootyMove._battleArea`(몸 중심)와 `MawangController._moveArea`(발밑)를 발이 닿는 바닥이 같도록 함께 고친다.
 - 마왕전의 피격 연출은 `MawangHitFeedback`과 `LootyHitFeedback`에서 조정한다. 번쩍임은 `SpriteTint`가 `Settings/Shaders/Sprite-Lit-Flash` 머티리얼로 그린다. 마왕 그림의 위치와 크기는 `Recoil`(밀림)과 `Visual`(뛰는 높이, 배율)이 나눠 쓴다.
 - 마왕전의 앞뒤는 `MawangController.IsBehind()`(발끝에서 `_footDepth` 위로 넘어갔는지)로 정한다. `Looty` 레이어에서 Looty 0, Looty 그림자 -1, 마왕 2 또는 -2, 마왕 그림자 -4이고, 마왕 뒤에 떨어진 운석은 마왕 바로 뒤 번호를 쓴다. 그 밖의 운석은 `Effect` 레이어에서 모두의 앞에 그린다.
 - `Time.timeScale`은 `GameFlowManager`(게임 오버, 일시 정지)와 `HitStop`(역경직)만 바꾼다.
 - 마왕의 상태 전환은 Animator가 아니라 `MawangController`가 한다. 패턴을 추가하려면 `BossPatternType`(서버와 DB의 enum 포함)과 `boss_patterns`에 넣고, `MawangPatternState`를 상속한 상태를 `_patternStates`에 등록한다. 때리는 시점과 소리를 내는 시점(`Sounds`)은 각 상태에 프레임 번호로 적혀 있다. 체력이 줄어야 쓰는 패턴은 `boss_patterns`의 `health_threshold`(남은 체력 비율, 0이면 처음부터)로 정한다.
 - 발악(`Nova`)의 빔은 `Mawang` 프리팹의 `Visual/NovaBeam`이고, `MawangNova` 클립이 마왕의 몸과 빔의 그림·위치·회전을 함께 움직인다. 이름이나 위치를 바꾸면 클립이 찾지 못한다. `HitRange`는 빔의 길이이고 두께도 같은 비율로 바뀐다. 이 패턴만 `GroundArea`가 아니라 보이는 빔(`NovaBeam.Contains`)으로 맞았는지 가린다.
+- 충격파(`ShockWave`)의 바닥 그림과 피해는 `02_Prefabs/Boss/ShockWave` 프리팹이 맡는다. 원본은 세로 비율이 0.82인 타원이라 `GroundArea.HeightRatio`에 맞춰 눕혀 그린다. 기를 모으는 동안 `break_hits`만큼 맞으면 `MawangController.Stagger()`로 끊고 `MawangGroggyState`로 넘어간다. 0이면 끊기지 않는다.
+- 마왕의 몸 앞에 겹치는 효과(손의 기운, 그로기의 파편과 별)는 `Visual/FrontEffect`이고, 몸과 어긋나지 않게 같은 클립이 그림을 바꾼다. 언제나 마왕 바로 앞 번호로 그린다. 이 경로를 쓰지 않는 상태에서는 Animator의 Write Defaults가 비우므로 끄지 않는다.
 - 두 Animator Controller 모두 **파라미터와 트랜지션이 하나도 없다**. 상태만 있고 기본 상태는 `LootyIdleL`, `MamongIdle`이다. 상태 전환 로직은 아직 구현되지 않았다.
 
 ## Git
