@@ -1348,7 +1348,7 @@ MonoBehaviour:
     x: -8
     y: -3.02
     width: 16
-    height: 4.1
+    height: 4.9
 --- !u!114 &439390046
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -297,7 +297,7 @@ MonoBehaviour:
     x: -8
     y: -3.7
     width: 16
-    height: 4.1
+    height: 4.9
   _stopDistance: 2
   _footDepth: 0.4
   _deathDuration: 1.2

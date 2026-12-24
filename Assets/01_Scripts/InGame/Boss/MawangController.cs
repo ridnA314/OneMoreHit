@@ -26,7 +26,7 @@ public class MawangController : MonoBehaviour
     [SerializeField] private CameraShaker _cameraShaker;
 
     // 발이 닿을 수 있는 바닥(월드 좌표)
-    [SerializeField] private Rect _moveArea = new Rect(-8f, -3.7f, 16f, 4.1f);
+    [SerializeField] private Rect _moveArea = new Rect(-8f, -3.7f, 16f, 4.9f);
 
     // Looty에게 이만큼 다가가면 멈춘다
     [SerializeField] private float _stopDistance = 1.8f;
