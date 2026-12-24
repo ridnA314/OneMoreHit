@@ -24,12 +24,14 @@ public class ItemSpawner : MonoBehaviour
     private const float HolyPriceMultiplier = 2f;
 
     private IItemTable _itemTable;
+    private PrefabPool<Item> _items;
 
     public event Action<Item> Spawned;
 
     private void Awake()
     {
         _itemTable ??= PlayerDataManager.GameData ?? (IItemTable)_localItemTable;
+        _items = new PrefabPool<Item>(_itemPrefab);
     }
 
     private void OnEnable()
@@ -96,7 +98,7 @@ public class ItemSpawner : MonoBehaviour
             Debug.LogWarning($"ItemSpawner: {data.Id}의 스프라이트가 없습니다.");
         }
 
-        Item item = Instantiate(_itemPrefab, position, Quaternion.identity);
+        Item item = _items.Get(position);
         item.Initialize(data, sprite, isHoly);
         item.GetComponent<ItemAppearEffect>().LaunchFrom(origin);
         Spawned?.Invoke(item);

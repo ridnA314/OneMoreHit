@@ -1,6 +1,7 @@
 using UnityEngine;
 
 // 보따리가 커지면서 떨어져 바닥에서 통통 튀는 등장 연출
+[RequireComponent(typeof(Bundle))]
 public class BundleAppearEffect : MonoBehaviour
 {
     [SerializeField] private Transform _visual;
@@ -26,12 +27,7 @@ public class BundleAppearEffect : MonoBehaviour
     private void Awake()
     {
         _restPosition = _visual.localPosition;
-        Apply(0f);
-    }
-
-    private void Start()
-    {
-        SfxManager.Play(SfxType.BundleSpawn);
+        GetComponent<Bundle>().Initialized += Play;
     }
 
     private void Update()
@@ -47,6 +43,14 @@ public class BundleAppearEffect : MonoBehaviour
     {
         Apply(1f);
         enabled = false;
+    }
+
+    private void Play()
+    {
+        _elapsed = 0f;
+        Apply(0f);
+        enabled = true;
+        SfxManager.Play(SfxType.BundleSpawn);
     }
 
     private void Apply(float progress)

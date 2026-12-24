@@ -26,12 +26,13 @@ public class BundleAutoOpener : MonoBehaviour
 
     private IEnumerator OpenAfterDelay(Bundle bundle)
     {
+        int useCount = bundle.UseCount;
         yield return new WaitForSeconds(_delay);
 
         // 강화나 도감 화면을 연 동안에는 기다린다
         yield return new WaitUntil(() => GameFlowManager.Instance.IsPlaying);
 
-        // 그사이 직접 열었으면 이미 사라졌을 수 있다
-        if (bundle != null) bundle.Open();
+        // 그사이 직접 열었으면 이미 사라졌거나 다른 보따리로 다시 나왔을 수 있다
+        if (bundle != null && bundle.UseCount == useCount) bundle.Open();
     }
 }

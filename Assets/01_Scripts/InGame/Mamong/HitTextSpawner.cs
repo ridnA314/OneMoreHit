@@ -13,10 +13,14 @@ public class HitTextSpawner : MonoBehaviour, IHitReaction
     [SerializeField] private Color _bossCallColor = new Color(1f, 0.82f, 0.25f);
 
     private Collider2D _collider;
+    private PrefabPool<HitText> _hitTexts;
+    private PrefabPool<DamageText> _bossCallTexts;
 
     private void Awake()
     {
         _collider = GetComponent<Collider2D>();
+        _hitTexts = new PrefabPool<HitText>(_hitTextPrefab);
+        _bossCallTexts = new PrefabPool<DamageText>(_bossCallTextPrefab);
     }
 
     public void React(ClickInfo clickInfo)
@@ -24,12 +28,11 @@ public class HitTextSpawner : MonoBehaviour, IHitReaction
         if (clickInfo.ClickType == ClickType.BossCall)
         {
             Vector2 position = GetRandomPosition() + Vector2.up * _collider.bounds.extents.y;
-            Instantiate(_bossCallTextPrefab, position, Quaternion.identity).Show(_bossCallMessage, _bossCallColor, 1f);
+            _bossCallTexts.Get(position).Show(_bossCallMessage, _bossCallColor, 1f);
             return;
         }
 
-        HitText hitText = Instantiate(_hitTextPrefab, GetRandomPosition(), Quaternion.identity);
-        hitText.Show(_message);
+        _hitTexts.Get(GetRandomPosition()).Show(_message);
     }
 
     private Vector2 GetRandomPosition()

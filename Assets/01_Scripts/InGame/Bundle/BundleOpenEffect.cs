@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// 열린 보따리가 들썩이다가 부풀며 사라지는 연출. 끝나면 보따리를 제거한다
+// 열린 보따리가 들썩이다가 부풀며 사라지는 연출. 끝나면 보따리를 풀로 돌려보낸다
 [RequireComponent(typeof(Bundle))]
 [RequireComponent(typeof(BundleAppearEffect))]
 public class BundleOpenEffect : MonoBehaviour
@@ -22,6 +22,7 @@ public class BundleOpenEffect : MonoBehaviour
     private void Awake()
     {
         _bundle = GetComponent<Bundle>();
+        _bundle.Initialized += ResetState;
     }
 
     private void OnEnable()
@@ -42,7 +43,7 @@ public class BundleOpenEffect : MonoBehaviour
         float progress = _elapsed / _duration;
         if (progress >= 1f)
         {
-            Destroy(gameObject);
+            _bundle.Finish();
             return;
         }
 
@@ -54,6 +55,14 @@ public class BundleOpenEffect : MonoBehaviour
         {
             Burst((progress - WobbleRatio) / (1f - WobbleRatio));
         }
+    }
+
+    private void ResetState()
+    {
+        _isPlaying = false;
+        _elapsed = 0f;
+        _visual.localRotation = Quaternion.identity;
+        SetAlpha(1f);
     }
 
     private void Play(Bundle bundle)
@@ -74,9 +83,13 @@ public class BundleOpenEffect : MonoBehaviour
     {
         _visual.localRotation = Quaternion.identity;
         _visual.localScale = Vector3.one * Mathf.Lerp(1f, _burstScale, t);
+        SetAlpha(1f - t);
+    }
 
+    private void SetAlpha(float alpha)
+    {
         Color color = _spriteRenderer.color;
-        color.a = 1f - t;
+        color.a = alpha;
         _spriteRenderer.color = color;
     }
 }

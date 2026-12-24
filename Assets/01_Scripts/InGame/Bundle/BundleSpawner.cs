@@ -22,6 +22,7 @@ public class BundleSpawner : MonoBehaviour
     private const int MaxPositionTries = 20;
 
     private IBundleDropTable _dropTable;
+    private PrefabPool<Bundle> _bundles;
 
     public Rect SpawnArea => _spawnArea;
 
@@ -30,6 +31,7 @@ public class BundleSpawner : MonoBehaviour
     private void Awake()
     {
         _dropTable ??= PlayerDataManager.GameData ?? (IBundleDropTable)_localDropTable;
+        _bundles = new PrefabPool<Bundle>(_bundlePrefab);
     }
 
     private void OnEnable()
@@ -85,7 +87,7 @@ public class BundleSpawner : MonoBehaviour
             Debug.LogWarning($"BundleSpawner: {grade} 등급의 스프라이트가 없습니다.");
         }
 
-        Bundle bundle = Instantiate(_bundlePrefab, GetSpawnPosition(), Quaternion.identity);
+        Bundle bundle = _bundles.Get(GetSpawnPosition());
         bundle.Initialize(grade, sprite, Roll(SkillType.GlitchBundle), Roll(SkillType.HolyBundle));
         if (bundle.IsGlitch) bundle.Opened += SpawnExtra;
         Spawned?.Invoke(bundle);

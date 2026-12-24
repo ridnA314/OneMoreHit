@@ -20,7 +20,6 @@ public class ItemAppearEffect : MonoBehaviour
     private void Awake()
     {
         _restPosition = _visual.localPosition;
-        _visual.localScale = Vector3.zero;
     }
 
     private void Update()
@@ -43,6 +42,9 @@ public class ItemAppearEffect : MonoBehaviour
     public void LaunchFrom(Vector2 position)
     {
         _launchOffset = position - (Vector2)transform.position;
+        _elapsed = 0f;
+        _visual.localScale = Vector3.zero;
+        enabled = true;
     }
 
     public void Finish()

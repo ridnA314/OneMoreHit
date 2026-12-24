@@ -1,9 +1,10 @@
+using System;
 using TMPro;
 using UnityEngine;
 
 // 튀어나오듯 커졌다가 떠오르며 흐려지는 피해량. 복잡한 배경에서도 읽히도록 그림자를 함께 그린다.
 // 역경직이나 게임 오버로 시간이 멈춰도 끝까지 나온다
-public class DamageText : MonoBehaviour
+public class DamageText : MonoBehaviour, IPoolable<DamageText>
 {
     [SerializeField] private TextMeshPro _text;
     [SerializeField] private TextMeshPro _shadow;
@@ -20,13 +21,15 @@ public class DamageText : MonoBehaviour
     private float _scale = 1f;
     private float _elapsed;
 
+    public event Action<DamageText> Finished;
+
     private void Update()
     {
         _elapsed += Time.unscaledDeltaTime;
         float progress = _elapsed / _duration;
         if (progress >= 1f)
         {
-            Destroy(gameObject);
+            Finished?.Invoke(this);
             return;
         }
 
@@ -41,9 +44,11 @@ public class DamageText : MonoBehaviour
 
     public void Show(string message, Color color, float scale)
     {
+        _elapsed = 0f;
         _text.text = message;
         _text.color = color;
         _shadow.text = message;
+        _shadow.alpha = 1f;
         _scale = scale;
         transform.localScale = Vector3.one * (_scale * _popScale);
     }

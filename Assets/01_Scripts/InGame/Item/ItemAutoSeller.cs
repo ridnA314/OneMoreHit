@@ -26,12 +26,13 @@ public class ItemAutoSeller : MonoBehaviour
 
     private IEnumerator SellAfterDelay(Item item)
     {
+        int useCount = item.UseCount;
         yield return new WaitForSeconds(_delay);
 
         // 강화나 도감 화면을 연 동안에는 기다린다
         yield return new WaitUntil(() => GameFlowManager.Instance.IsPlaying);
 
-        // 그사이 직접 팔았으면 이미 사라졌을 수 있다
-        if (item != null) item.Sell();
+        // 그사이 직접 팔았으면 이미 사라졌거나 다른 아이템으로 다시 나왔을 수 있다
+        if (item != null && item.UseCount == useCount) item.Sell();
     }
 }

@@ -13,6 +13,13 @@ public class DamageTextSpawner : MonoBehaviour
     [SerializeField] private Color _holyColor = new Color(0.55f, 0.95f, 1f);
     [SerializeField] private float _criticalScale = 1.6f;
 
+    private PrefabPool<DamageText> _texts;
+
+    private void Awake()
+    {
+        _texts = new PrefabPool<DamageText>(_textPrefab);
+    }
+
     private void OnDrawGizmosSelected()
     {
         Gizmos.matrix = transform.localToWorldMatrix;
@@ -36,7 +43,6 @@ public class DamageTextSpawner : MonoBehaviour
     private void Spawn(string message, Color color, float scale)
     {
         Vector2 position = new Vector2(Random.Range(_area.xMin, _area.xMax), Random.Range(_area.yMin, _area.yMax));
-        DamageText text = Instantiate(_textPrefab, transform.TransformPoint(position), Quaternion.identity);
-        text.Show(message, color, scale);
+        _texts.Get(transform.TransformPoint(position)).Show(message, color, scale);
     }
 }

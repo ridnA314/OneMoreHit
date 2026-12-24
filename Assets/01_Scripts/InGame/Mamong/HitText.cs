@@ -1,15 +1,18 @@
+using System;
 using TMPro;
 using UnityEngine;
 
-// 위로 떠오르며 흐려지다가 스스로 사라지는 문자
+// 위로 떠오르며 흐려지다가 사라지는 문자. HitTextSpawner가 돌려쓴다
 [RequireComponent(typeof(TextMeshPro))]
-public class HitText : MonoBehaviour
+public class HitText : MonoBehaviour, IPoolable<HitText>
 {
     [SerializeField] private float _duration = 0.6f;
     [SerializeField] private float _riseSpeed = 1f;
 
     private TextMeshPro _text;
     private float _elapsed;
+
+    public event Action<HitText> Finished;
 
     private void Awake()
     {
@@ -21,7 +24,7 @@ public class HitText : MonoBehaviour
         _elapsed += Time.deltaTime;
         if (_elapsed >= _duration)
         {
-            Destroy(gameObject);
+            Finished?.Invoke(this);
             return;
         }
 
@@ -31,6 +34,8 @@ public class HitText : MonoBehaviour
 
     public void Show(string message)
     {
+        _elapsed = 0f;
         _text.text = message;
+        _text.alpha = 1f;
     }
 }

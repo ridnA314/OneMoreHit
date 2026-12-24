@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-// 팔린 아이템이 작아지며 사라지고, 이름 대신 판매가가 떠오르는 연출. 끝나면 아이템을 제거한다
+// 팔린 아이템이 작아지며 사라지고, 이름 대신 판매가가 떠오르는 연출. 끝나면 아이템을 풀로 돌려보낸다
 [RequireComponent(typeof(Item))]
 [RequireComponent(typeof(ItemAppearEffect))]
 public class ItemSellEffect : MonoBehaviour
@@ -20,9 +20,16 @@ public class ItemSellEffect : MonoBehaviour
     private Vector3 _spriteScale;
     private Vector3 _textPosition;
 
+    // 팔리기 전에 글자가 있던 자리
+    private Transform _textParent;
+    private Vector3 _textRestPosition;
+
     private void Awake()
     {
         _item = GetComponent<Item>();
+        _textParent = _text.transform.parent;
+        _textRestPosition = _text.transform.localPosition;
+        _item.Initialized += ResetState;
     }
 
     private void OnEnable()
@@ -43,13 +50,21 @@ public class ItemSellEffect : MonoBehaviour
         float progress = _elapsed / _duration;
         if (progress >= 1f)
         {
-            Destroy(gameObject);
+            _item.Finish();
             return;
         }
 
         _spriteRenderer.transform.localScale = _spriteScale * (1f - Mathf.Clamp01(progress / ShrinkRatio));
         _text.transform.position = _textPosition + Vector3.up * (_riseHeight * progress);
         _text.alpha = 1f - progress * progress;
+    }
+
+    private void ResetState()
+    {
+        _isPlaying = false;
+        _elapsed = 0f;
+        _text.transform.SetParent(_textParent, false);
+        _text.transform.localPosition = _textRestPosition;
     }
 
     private void Play(Item item)

@@ -13,19 +13,10 @@ public class SpecialGlow : MonoBehaviour
     private bool _isGlitch;
     private bool _isHoly;
 
-    private void Start()
+    private void Awake()
     {
-        if (TryGetComponent(out Bundle bundle))
-        {
-            _isGlitch = bundle.IsGlitch;
-            _isHoly = bundle.IsHoly;
-        }
-        else if (TryGetComponent(out Item item))
-        {
-            _isHoly = item.IsHoly;
-        }
-
-        enabled = _isGlitch || _isHoly;
+        if (TryGetComponent(out Bundle bundle)) bundle.Initialized += () => Show(bundle.IsGlitch, bundle.IsHoly);
+        else if (TryGetComponent(out Item item)) item.Initialized += () => Show(false, item.IsHoly);
     }
 
     private void LateUpdate()
@@ -36,7 +27,22 @@ public class SpecialGlow : MonoBehaviour
         if (_isGlitch) color = Mathf.Repeat(Time.time * _glitchSpeed, 2f) < 1f ? _glitchColorA : _glitchColorB;
         if (_isHoly) color = Color.Lerp(color, _holyColor, 0.65f + 0.35f * Mathf.Sin(Time.time * _holySpeed));
 
-        // 투명도는 사라지는 연출이 쓴다
+        SetColor(color);
+    }
+
+    private void Show(bool isGlitch, bool isHoly)
+    {
+        _isGlitch = isGlitch;
+        _isHoly = isHoly;
+        enabled = isGlitch || isHoly;
+
+        // 돌려쓰기 전에 물든 색을 지운다
+        SetColor(Color.white);
+    }
+
+    // 투명도는 사라지는 연출이 쓴다
+    private void SetColor(Color color)
+    {
         color.a = _spriteRenderer.color.a;
         _spriteRenderer.color = color;
     }
