@@ -18,6 +18,9 @@ public class ClickInteractor : MonoBehaviour
 
     private void Update()
     {
+        // 마왕을 부르는 연출 중에는 필드를 건드리지 못한다
+        if (GameFlowManager.Instance != null && GameFlowManager.Instance.CurrentState == GameState.BossCall) return;
+
         Pointer pointer = Pointer.current;
         if (_camera == null || pointer == null || !pointer.press.wasReleasedThisFrame) return;
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;

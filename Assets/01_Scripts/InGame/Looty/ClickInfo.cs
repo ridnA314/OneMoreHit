@@ -4,6 +4,9 @@ public enum ClickType
 {
     Manul,
     Auto,
+
+    // 마왕을 부르려고 마구 때리는 연출. 눈물 게이지를 채우지 않는다
+    BossCall,
 }
 
 public readonly struct ClickInfo

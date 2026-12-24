@@ -19,8 +19,15 @@ public class LootyMove : MonoBehaviour
     private bool _isMoving;
     private Vector2 _direction;
 
+    // 연출이 정해 준 목적지. 닿을 때까지 입력을 받지 않고 스스로 달려간다
+    private Vector2? _destination;
+    private float _runSpeed;
+
     private FacingDirection _currentFacingDirection = FacingDirection.West;
     public FacingDirection CurrentFacingDirection => _currentFacingDirection;
+
+    public bool IsRunning => _destination.HasValue;
+    public float Speed => IsRunning ? _runSpeed : _looty.MoveSpeed;
 
     public event Action<FacingDirection> StartMove;
     public event Action<FacingDirection> ChangedFacing;
@@ -39,6 +46,12 @@ public class LootyMove : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (IsRunning)
+        {
+            Run();
+            return;
+        }
+
         // 목표 속도까지 서서히 가감속한다
         Vector2 targetVelocity = _direction * _looty.MoveSpeed;
         float rate = _direction == Vector2.zero ? _deceleration : _acceleration;
@@ -52,6 +65,18 @@ public class LootyMove : MonoBehaviour
     {
         _looty = looty;
         _lootyStateMachine = lootyStateMachine;
+    }
+
+    public void RunTo(Vector2 destination, float speed)
+    {
+        _destination = destination;
+        _runSpeed = speed;
+    }
+
+    public void StopRunning()
+    {
+        _destination = null;
+        _rigidbody.linearVelocity = Vector2.zero;
     }
 
     public void EnterBattle(Vector2 position)
@@ -71,6 +96,19 @@ public class LootyMove : MonoBehaviour
         _rigidbody.linearVelocity = direction.normalized * speed;
     }
 
+    // 목적지를 지나치지 않도록 다음 물리 프레임에 갈 만큼만 속도를 준다
+    private void Run()
+    {
+        Vector2 offset = _destination.Value - _rigidbody.position;
+        if (offset.sqrMagnitude < 0.0001f)
+        {
+            StopRunning();
+            return;
+        }
+
+        _rigidbody.linearVelocity = Vector2.ClampMagnitude(offset / Time.fixedDeltaTime, _runSpeed);
+    }
+
     // 다음 물리 프레임에 영역을 벗어나지 않도록 속도를 줄인다
     private void KeepInBattleArea()
     {
@@ -87,6 +125,12 @@ public class LootyMove : MonoBehaviour
 
         direction = Vector2.zero;
         FacingDirection facingDirection = _currentFacingDirection;
+        if (IsRunning)
+        {
+            direction = (_destination.Value - _rigidbody.position).normalized;
+            return direction == Vector2.zero ? facingDirection : direction.ToFacing();
+        }
+
         if (keyboard == null) return facingDirection;
 
         // 강화 화면처럼 게임이 멈춘 동안에는 멈춰 선다

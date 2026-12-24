@@ -123,6 +123,10 @@ public class PlayRunRecorder : MonoBehaviour
 
         switch (next)
         {
+            case GameState.BossCall:
+                // 파밍 시간은 이미 제한 시간으로 건너뛰었으므로, 마지막으로 적은 시간으로 부른 시점을 남긴다
+                AddSample(run);
+                break;
             case GameState.BossIntro:
                 run.FarmingTime = GameFlowManager.Instance.FarmingTimer;
                 AddSample(run);

@@ -23,6 +23,8 @@ public class LootyAttack : MonoBehaviour
     private int _pendingHitCount;
     private float _impactTime;
 
+    public float ImpactDelay => _impactDelay;
+
     // 휘두르기 시작할 때 대상의 위치를 알린다
     public event Action<Vector2> OnAttack;
 
@@ -89,16 +91,23 @@ public class LootyAttack : MonoBehaviour
         if (hitCollider == null || !hitCollider.TryGetComponent(out IHittable target)) return false;
 
         // 때린 위치와 클릭 파워로 클릭 정보를 만들어 둔다
-        _target = target;
+        Vector2 center = hitCollider.bounds.center;
         float damage = _looty.RollDamage(out bool isCritical, out bool isHoly);
-        _clickInfo = new ClickInfo(damage, hitPosition ?? hitCollider.bounds.center, ClickType.Manul, isCritical, isHoly);
+        Swing(target, center, new ClickInfo(damage, hitPosition ?? center, ClickType.Manul, isCritical, isHoly));
+        return true;
+    }
+
+    // 대상을 향해 망치를 휘두른다. 닿는 거리인지는 부르는 쪽이 확인한다
+    public void Swing(IHittable target, Vector2 targetPosition, ClickInfo clickInfo)
+    {
+        _target = target;
+        _clickInfo = clickInfo;
         _pendingHitCount++;
 
         // 이미 내려치는 중이면 모션을 다시 시작하지 않고 같은 타격에 합친다
-        if (_pendingHitCount > 1) return true;
+        if (_pendingHitCount > 1) return;
 
         _impactTime = Time.time + _impactDelay;
-        OnAttack?.Invoke(hitCollider.bounds.center);
-        return true;
+        OnAttack?.Invoke(targetPosition);
     }
 }

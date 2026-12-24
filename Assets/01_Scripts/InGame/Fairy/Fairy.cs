@@ -34,12 +34,15 @@ public class Fairy : MonoBehaviour
 
     private void Update()
     {
-        // 강화나 도감 화면을 연 동안에는 때리지 않는다
-        if (GameFlowManager.Instance == null || !GameFlowManager.Instance.IsPlaying) return;
+        if (GameFlowManager.Instance == null) return;
+
+        // 강화나 도감 화면을 연 동안에는 멈추고, 마왕을 부르는 동안에는 때리지 않고 맴돌기만 한다
+        bool canHit = GameFlowManager.Instance.IsPlaying;
+        if (!canHit && GameFlowManager.Instance.CurrentState != GameState.BossCall) return;
 
         _angle += _orbitSpeed * Time.deltaTime;
         _timeSinceHit += Time.deltaTime;
-        _timeToHit -= Time.deltaTime;
+        if (canHit) _timeToHit -= Time.deltaTime;
         if (_timeToHit <= 0f)
         {
             _timeToHit += _interval;

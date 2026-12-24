@@ -4,6 +4,7 @@ using UnityEngine;
 public class LootyAnimation : MonoBehaviour
 {
     private Looty _looty;
+    private LootyMove _move;
 
     private const string BaseLayerName = "Base Layer";
     private Animator _animator;
@@ -55,6 +56,7 @@ public class LootyAnimation : MonoBehaviour
     public void Initialize(Looty looty, LootyMove move)
     {
         _looty = looty;
+        _move = move;
     }
 
     public void BeginInteraction()
@@ -110,7 +112,7 @@ public class LootyAnimation : MonoBehaviour
         }
 
         _animator.speed = (motion == LootyMotion.Walking) && (_looty != null && _looty.BaseMoveSpeed != 0f)
-            ? _looty.MoveSpeed / _looty.BaseMoveSpeed
+            ? _move.Speed / _looty.BaseMoveSpeed
             : 1f;
 
         // 걷는 중 방향만 바뀌면 걸음을 이어 간다

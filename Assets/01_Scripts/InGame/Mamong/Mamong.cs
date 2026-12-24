@@ -17,6 +17,9 @@ public class Mamong : MonoBehaviour, IHittable
     public event Action OnChargeTear;
     public event Action OnMaxTear;
 
+    // 마왕을 부르는 울음. 게이지가 찼을 때와 달리 보따리가 나오지 않는다
+    public event Action OnBawl;
+
     private void Awake()
     {
         _hitReactions = GetComponents<IHitReaction>();
@@ -45,7 +48,13 @@ public class Mamong : MonoBehaviour, IHittable
             hitReaction.React(clickInfo);
         }
 
-        ChargeTear();
+        if (clickInfo.ClickType != ClickType.BossCall) ChargeTear();
+    }
+
+    // 마왕전으로 바뀔 때까지 그치지 않고 크게 운다
+    public void Bawl()
+    {
+        OnBawl?.Invoke();
     }
 
     private void ChargeTear()

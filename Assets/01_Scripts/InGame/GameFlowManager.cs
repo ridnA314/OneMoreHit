@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-// 한 회차의 흐름. 파밍 시간이 다 되면 마왕전으로 넘어가고, 마왕전의 결과로 게임이 끝난다
+// 한 회차의 흐름. 파밍 시간이 다 되거나 마왕을 부르면 마왕전으로 넘어가고, 마왕전의 결과로 게임이 끝난다
 public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 {
     // 제한 시간(초). 서버의 기획 데이터가 있으면 그 값으로 바뀐다
@@ -13,7 +13,7 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
     // 계정의 누적 플레이 시간(초). 오래 쌓여도 프레임 시간이 버려지지 않도록 double로 센다
     public double GameTimer { get; private set; }
 
-    // 이번 회차에 파밍한 시간(초). 제한 시간에서 멈춘다
+    // 이번 회차에 파밍한 시간(초). 제한 시간에서 멈추고, 마왕을 부르면 곧바로 제한 시간이 된다
     public double FarmingTimer { get; private set; }
 
     // 마왕전을 진행한 시간(초)
@@ -115,6 +115,23 @@ public class GameFlowManager : SingletonBehaviour<GameFlowManager>
 
         Time.timeScale = 1f;
         ChangeState(GameState.Playing);
+    }
+
+    // 남은 파밍을 건너뛰고 마왕을 부른다. 건너뛴 시간은 누적 플레이 시간에 더하지 않는다
+    public void CallBoss()
+    {
+        if (!IsPlaying || IsBossBattle) return;
+
+        FarmingTimer = _farmingTimeLimit;
+        ChangeState(GameState.BossCall);
+    }
+
+    // 마왕을 부르는 연출이 끝나면 부른다
+    public void StartBossIntro()
+    {
+        if (CurrentState != GameState.BossCall) return;
+
+        ChangeState(GameState.BossIntro);
     }
 
     // 암전된 동안 필드와 함께 바꾼다. 시간은 StartBossBattle부터 흐른다
