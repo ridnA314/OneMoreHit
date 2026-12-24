@@ -6700,8 +6700,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c7ae7e0cc108724ea94accf2540d734, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameFlowManager
-  _farmingTimeLimit: 600
-  _bossTimeLimit: 180
+  _farmingTimeLimit: 240
+  _bossTimeLimit: 150
 --- !u!1 &1736268689
 GameObject:
   m_ObjectHideFlags: 0
