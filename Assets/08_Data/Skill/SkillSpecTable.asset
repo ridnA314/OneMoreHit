@@ -85,6 +85,10 @@ MonoBehaviour:
     Level: 3
     Cost: 9
     Value: 3
+  - Type: 4
+    Level: 4
+    Cost: 14
+    Value: 4
   - Type: 5
     Level: 1
     Cost: 2
