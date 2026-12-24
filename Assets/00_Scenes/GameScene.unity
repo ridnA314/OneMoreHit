@@ -1363,8 +1363,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Looty
   _status:
     CurrentHealth: 0
-    MaxHealth: 100
-    AttackPower: 1
+    MaxHealth: 200
+    AttackPower: 10
     MoveSpeed: 3.5
   _criticalMultiplier: 1.5
   _footCollider: {fileID: 439390053}
